@@ -1,4 +1,25 @@
+import os
+
 from objects import *
+
+def write_output(path, caches):
+    if not os.path.exists("output"):
+        os.makedirs("output")
+
+    path = "output/" + path
+
+    if os.path.exists(path):
+        open(path, 'w').close()
+
+    usedCaches = []
+    for cache in caches:
+        if len(cache.videos) > 0:
+            usedCaches.append(cache.id)
+
+    with open(path, 'w') as f:
+        f.write(str(len(usedCaches)) + "\n")
+        for cacheID in usedCaches:
+            f.write(str(cacheID) + " " + " ".join([str(video.id) for video in caches[cacheID].videos]) + "\n")
 
 def read_dataset(path):
     # Read the file and store the data
