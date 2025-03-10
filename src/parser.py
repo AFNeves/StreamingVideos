@@ -1,3 +1,5 @@
+from classes import *
+
 def read_dataset(path):
     with open(path, 'r') as f:
         # Dataset Parameters
