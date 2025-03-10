@@ -20,8 +20,8 @@ class Endpoint: # Represents an endpoint in the dataset
         self.requests = requests # A list of Request objects for this endpoint
 
 class Request: # Represents a request in the dataset
-    def __init__(self, id, video, endpoint, amount):
-        self.id = video.id # The request ID for reference
+    def __init__(self, ID, video, endpoint, amount):
+        self.id = ID # The request ID for reference
         self.video = video # The video ID for reference
         self.endpoint = endpoint # The endpoint ID for reference
         self.amount = amount # The amount of requests for this video from this endpoint

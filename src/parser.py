@@ -1,12 +1,16 @@
-from classes import *
+from objects import *
 
 def read_dataset(path):
+    # Read the file and store the data
     with open(path, 'r') as f:
         # Dataset Parameters
         nVideos, nEndpoints, nRequests, nCaches, sCaches = [int(i) for i in f.readline().split(" ")]
 
-        # Video Sizes
-        sVideos = [int(i) for i in f.readline().split(" ")]
+        # Videos
+        videos = [Video(i, int(s), [], []) for i, s in enumerate(f.readline().split(" "))]
+
+        # Caches
+        caches = [Cache(i, sCaches, [], []) for i in range(nCaches)]
 
         # Endpoints
         endpoints = []
@@ -18,13 +22,25 @@ def read_dataset(path):
             for c in range(K):
                 cacheID, cacheLatency = [int(i) for i in f.readline().split(" ")]
                 connections.append((cacheID, cacheLatency))
+                caches[cacheID].endpoints.append(e)
 
-            endpoints.append(Endpoint(e, LD, connections))
+            endpoints.append(Endpoint(e, LD, connections, []))
 
         # Requests
         requests = []
         for r in range(nRequests):
             RV, RE, RN = [int(i) for i in f.readline().split(" ")]
-            requests.append(Request(RV, RE, RN))
+            videos[RV].requests.append(r)
+            endpoints[RE].requests.append(r)
+            requests.append(Request(r, RV, RE, RN))
 
-        return nVideos, nEndpoints, nRequests, nCaches, sCaches, sVideos, endpoints, requests
+    # Build the Graph with the stored data
+
+    graph = Graph(
+        # Dataset Parameters
+        nVideos, nEndpoints, nRequests, nCaches, sCaches,
+        # Dataset Objects
+        videos, caches, requests, endpoints
+    )
+
+    return graph
