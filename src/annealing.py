@@ -22,7 +22,7 @@ def objectiveFunction(graph):
     return (total_time_saved / total_requests) * 1000 if total_requests > 0 else 0
 
 
-def generateNeighbours(graph):
+def generateNeighbour(graph):
     new_graph = copy.deepcopy(graph);
 
     cache1, cache2 = random.sample(new_graph.caches, 2)
@@ -38,3 +38,30 @@ def generateNeighbours(graph):
         cache2.videos.append(video1)
     
     return new_graph
+
+
+def simulatedAnnealing(graph, initial_temp, alpha, stopping_temp):
+    current_solution = graph
+    current_temp = initial_temp
+    best_solution = current_solution
+    best_score = objectiveFunction(current_solution)
+
+    while current_temp > stopping_temp:
+        neighbour = generateNeighbour(current_solution)
+        current_score = objectiveFunction(current_solution)
+        neighbour_score = objectiveFunction(neighbour)
+
+        if (neighbour_score > current_score):
+            current_solution = neighbour
+            if neighbour_score > best_solution:
+                best_solution = neighbour
+                best_score = neighbour_score
+        
+        else:
+            acceptance_probability = math.exp((neighbour_score - current_score) / current_temp)
+            if random.random() < acceptance_probability:
+                current_solution = neighbour
+        
+        current_temp *= alpha
+        
+    return best_solution

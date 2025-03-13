@@ -4,20 +4,17 @@ from annealing import *
 if __name__ == '__main__':
     graph = read_dataset("data/me_at_the_zoo.in")
 
+    # Populate some caches with some videos for testing
     for caches in graph.caches:
         caches.videos.append(graph.videos[0])
         caches.videos.append(graph.videos[1])
 
-    write_output("output.txt", graph.caches)
+    # Test the simulatedAnnealing function
+    initial_temp = 100
+    alpha = 0.95
+    stopping_temp = 1
 
-    new_graph = generateNeighbours(graph)
+    best_solution = simulatedAnnealing(graph, initial_temp, alpha, stopping_temp)
 
-    for cache in graph.caches:
-        for video in cache.videos:
-            print(video.id)
-        print("----")
-    print("------------------------")
-    for cache in new_graph.caches:
-        for video in cache.videos:
-            print(video.id)
-        print("----")
+    # Write the output for the best solution found
+    write_output("output.txt", best_solution.caches)
