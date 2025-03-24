@@ -9,7 +9,7 @@ class Cache: # Represents a cache server in the dataset
     def __init__(self, ID, capacity, endpoints, videos):
         self.id = ID # The Cache ID for reference
         self.capacity = capacity # The capacity of the cache in MB
-        self.endpoints = endpoints # The list of endpoints that are connected to this cache
+        self.endpoints = endpoints # A list of tuples containing the endpoint ID and the latency to that endpoint
         self.videos = videos # The list of videos that are stored in this cache
 
 class Endpoint: # Represents an endpoint in the dataset

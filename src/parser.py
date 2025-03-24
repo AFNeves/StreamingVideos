@@ -43,7 +43,7 @@ def read_dataset(path):
             for c in range(K):
                 cacheID, cacheLatency = [int(i) for i in f.readline().split(" ")]
                 connections.append((cacheID, cacheLatency))
-                caches[cacheID].endpoints.append(e)
+                caches[cacheID].endpoints.append((e, cacheLatency))
 
             endpoints.append(Endpoint(e, LD, connections, []))
 
