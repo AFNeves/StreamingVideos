@@ -1,4 +1,4 @@
-from parser import *
+from IO import *
 import math
 import random
 import copy
