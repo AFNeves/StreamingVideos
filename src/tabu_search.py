@@ -45,10 +45,10 @@ def create_random_solution(graph, cacheMinFill=0.8):
 
 def generate_neighbors(graph, current_solution, num_neighbors=5):
     neighbors = []
+    cache_ids = list(current_solution.keys())
 
     while len(neighbors) < num_neighbors:
         neighbor = deepcopy(current_solution)
-        cache_ids = list(neighbor.keys())
         operation = random.randint(0, 2)
 
         if operation == 0:  # Swap
@@ -101,7 +101,7 @@ def generate_neighbors(graph, current_solution, num_neighbors=5):
 
 def tabu_search(graph, max_iterations=100, tabu_list_size=10):
     current_solution = create_random_solution(graph)
-    best_solution = current_solution.copy()
+    best_solution = deepcopy(current_solution)
     best_score = evaluate_solution(graph, best_solution)
     tabu_list = []
 
@@ -118,14 +118,14 @@ def tabu_search(graph, max_iterations=100, tabu_list_size=10):
                     best_neighbor_score = neighbor_score
 
         if best_neighbor is None:
-            best_neighbor = min(neighbors, key=lambda neighbor: evaluate_solution(graph, neighbor))
+            best_neighbor = min(neighbors, key=lambda n: evaluate_solution(graph, n))
             best_neighbor_score = evaluate_solution(graph, best_neighbor)
 
         if best_neighbor_score > best_score:
-            best_solution = best_neighbor.copy()
+            best_solution = deepcopy(best_neighbor)
             best_score = best_neighbor_score
 
-        current_solution = best_neighbor.copy()
+        current_solution = deepcopy(best_neighbor)
         tabu_list.append(current_solution)
 
         if len(tabu_list) > tabu_list_size:
