@@ -45,12 +45,13 @@ def createRandomSolution(graph, cacheMinFill=0.8):
 
 def generateNeighbors(graph, current_solution, num_neighbors=5):
     neighbors = []
+    cache_ids = list(current_solution.keys())
 
-    for _ in range(num_neighbors):
+    while len(neighbors) < num_neighbors:
         neighbor = deepcopy(current_solution)
-        cache_ids = list(neighbor.keys())
+        operation = random.randint(0, 2)
 
-        if len(cache_ids) >= 2:
+        if operation == 0:  # Swap
             cache_id1, cache_id2 = random.sample(cache_ids, 2)
 
             if neighbor[cache_id1] and neighbor[cache_id2]:
@@ -63,7 +64,6 @@ def generateNeighbors(graph, current_solution, num_neighbors=5):
                 cache1 = next(cache for cache in graph.caches if cache.id == cache_id1)
                 cache2 = next(cache for cache in graph.caches if cache.id == cache_id2)
 
-                # Check capacity constraints
                 space1 = cache1.capacity - sum(vid.size for vid in graph.videos if vid.id in neighbor[cache_id1]) + video1_obj.size - video2_obj.size
                 space2 = cache2.capacity - sum(vid.size for vid in graph.videos if vid.id in neighbor[cache_id2]) + video2_obj.size - video1_obj.size
 
@@ -72,6 +72,28 @@ def generateNeighbors(graph, current_solution, num_neighbors=5):
                     neighbor[cache_id1].append(video2)
                     neighbor[cache_id2].remove(video2)
                     neighbor[cache_id2].append(video1)
+
+        elif operation == 1:  # Add
+            cache_id = random.choice(cache_ids)
+            cache = next(cache for cache in graph.caches if cache.id == cache_id)
+
+            available_videos = [
+                video.id
+                for video in graph.videos
+                if video.id not in neighbor[cache_id]
+                and cache.capacity >= sum(graph.videos[vid_id].size for vid_id in neighbor[cache_id]) + video.size
+            ]
+
+            if available_videos:
+                video_to_add = random.choice(available_videos)
+                neighbor[cache_id].append(video_to_add)
+
+        elif operation == 2:  # Remove
+            cache_id = random.choice(cache_ids)
+
+            if neighbor[cache_id]:
+                video_to_remove = random.choice(neighbor[cache_id])
+                neighbor[cache_id].remove(video_to_remove)
 
         neighbors.append(neighbor)
 

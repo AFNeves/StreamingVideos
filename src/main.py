@@ -3,8 +3,6 @@ import time
 
 from classes import *
 
-from IO import *
-from tabu import *
 from annealing import *
 from tabu_search import *
 
@@ -74,7 +72,19 @@ if __name__ == '__main__':
     # Build the graph from the input file
     graph = read_dataset("data/me_at_the_zoo.in")
 
-    # Test the simulatedAnnealing function
+    # ----- Simulated Annealing -----
+
+    start = time.time()
+
+    annealing_best_solution = simulatedAnnealing(graph)
+
+    end = time.time()
+
+    print("Score: " + str(evaluateSolution(graph, annealing_best_solution)))
+    print("Duration: " + str(round(end - start, 2)) + " seconds")
+
+    # ----- Tabu Search -----
+
     iterations = 100
     tabu_size = 10
     num_neighbors = 5
@@ -85,11 +95,5 @@ if __name__ == '__main__':
 
     end = time.time()
 
-    print("Score: " + str(evaluate_solution(graph, best_solution)))
+    print("Score: " + str(evaluateSolution(graph, best_solution)))
     print("Duration: " + str(round(end - start, 2)) + " seconds")
-    best_solution = simulatedAnnealing(graph)
-
-    print(evaluateSolution(graph, best_solution))
-
-    # Write the output for the best solution found
-    write_output("output.txt", best_solution)
