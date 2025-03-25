@@ -3,6 +3,8 @@ import time
 
 from classes import *
 
+from IO import *
+from tabu import *
 from annealing import *
 from tabu_search import *
 
@@ -85,3 +87,9 @@ if __name__ == '__main__':
 
     print("Score: " + str(evaluate_solution(graph, best_solution)))
     print("Duration: " + str(round(end - start, 2)) + " seconds")
+    best_solution = simulatedAnnealing(graph)
+
+    print(evaluateSolution(graph, best_solution))
+
+    # Write the output for the best solution found
+    write_output("output.txt", best_solution)
