@@ -1,8 +1,4 @@
-from IO import *
 from utils import *
-import math
-import random
-import copy
 
 def simulatedAnnealing(graph, initial_temp=100, alpha=0.99, stopping_temp=10):
     current_solution = createRandomSolution(graph)
@@ -17,7 +13,7 @@ def simulatedAnnealing(graph, initial_temp=100, alpha=0.99, stopping_temp=10):
         for neighbour in neighbours:
             neighbour_score = evaluateSolution(graph, neighbour)
 
-            if (neighbour_score > current_score):
+            if neighbour_score > current_score:
                 current_solution = neighbour
                 if neighbour_score > best_score:
                     best_solution = neighbour
