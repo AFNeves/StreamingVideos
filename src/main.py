@@ -1,8 +1,10 @@
 import os
 import time
 
-from tabu_search import *
+from classes import *
+
 from annealing import *
+from tabu_search import *
 
 def write_output(path, caches):
     if not os.path.exists("output"):
@@ -81,8 +83,5 @@ if __name__ == '__main__':
 
     end = time.time()
 
-    print(evaluate_solution(graph, best_solution))
-    print(end-start)
-
-    # Write the output for the best solution found
-    # write_output("output.txt", best_solution.caches)
+    print("Score: " + str(evaluate_solution(graph, best_solution)))
+    print("Duration: " + str(round(end - start, 2)) + " seconds")
