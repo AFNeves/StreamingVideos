@@ -86,20 +86,20 @@ def tabu_search(graph, max_iterations=100, tabu_list_size=10):
     for _ in range(max_iterations):
         neighbors = generate_neighbors(graph, current_solution)
         best_neighbor = None
-        best_neighbor_score = float('inf')
+        best_neighbor_score = float('-inf')
 
         for neighbor in neighbors:
             if neighbor not in tabu_list:
                 neighbor_score = evaluate_solution(graph, neighbor)
-                if neighbor_score < best_neighbor_score:
+                if neighbor_score > best_neighbor_score:
                     best_neighbor = neighbor
                     best_neighbor_score = neighbor_score
 
-        if best_neighbor is None: # if all neighbors are in the tabu list.
-          best_neighbor = min(neighbors, key=lambda neighbor: evaluate_solution(graph, neighbor))
-          best_neighbor_score = evaluate_solution(graph, best_neighbor)
+        if best_neighbor is None:
+            best_neighbor = min(neighbors, key=lambda neighbor: evaluate_solution(graph, neighbor))
+            best_neighbor_score = evaluate_solution(graph, best_neighbor)
 
-        if best_neighbor_score < best_score:
+        if best_neighbor_score > best_score:
             best_solution = best_neighbor.copy()
             best_score = best_neighbor_score
 
