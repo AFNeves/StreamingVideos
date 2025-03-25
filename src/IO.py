@@ -2,7 +2,7 @@ import os
 
 from objects import *
 
-def write_output(path, caches):
+def write_output(path, solution):
     if not os.path.exists("output"):
         os.makedirs("output")
 
@@ -11,15 +11,11 @@ def write_output(path, caches):
     if os.path.exists(path):
         open(path, 'w').close()
 
-    usedCaches = []
-    for cache in caches:
-        if len(cache.videos) > 0:
-            usedCaches.append(cache.id)
-
     with open(path, 'w') as f:
-        f.write(str(len(usedCaches)) + "\n")
-        for cacheID in usedCaches:
-            f.write(str(cacheID) + " " + " ".join([str(video.id) for video in caches[cacheID].videos]) + "\n")
+        f.write(f"{len(solution)}\n")
+        # Write the videos stored in each cache
+        for cache_id, videos in solution.items():
+            f.write(f"{cache_id} {' '.join(map(str, videos))}\n")
 
 def read_dataset(path):
     # Read the file and store the data
@@ -43,7 +39,7 @@ def read_dataset(path):
             for c in range(K):
                 cacheID, cacheLatency = [int(i) for i in f.readline().split(" ")]
                 connections.append((cacheID, cacheLatency))
-                caches[cacheID].endpoints.append(e)
+                caches[cacheID].endpoints.append((e, cacheLatency))
 
             endpoints.append(Endpoint(e, LD, connections, []))
 
