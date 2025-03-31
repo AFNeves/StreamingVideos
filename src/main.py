@@ -5,6 +5,8 @@ from classes import *
 
 from annealing import *
 from tabu_search import *
+from hill_climbing import *
+from local_search import *
 
 def write_output(path, caches):
     if not os.path.exists("output"):
@@ -80,8 +82,8 @@ if __name__ == '__main__':
 
     end = time.time()
 
-    print("Score: " + str(evaluateSolution(graph, annealing_best_solution)))
-    print("Duration: " + str(round(end - start, 2)) + " seconds")
+    print("Simulated Annealing Score: " + str(evaluateSolution(graph, annealing_best_solution)))
+    print("Simulated Annealing Duration: " + str(round(end - start, 2)) + " seconds")
 
     # ----- Tabu Search -----
 
@@ -95,5 +97,27 @@ if __name__ == '__main__':
 
     end = time.time()
 
-    print("Score: " + str(evaluateSolution(graph, best_solution)))
-    print("Duration: " + str(round(end - start, 2)) + " seconds")
+    print("Tabu Search Score: " + str(evaluateSolution(graph, best_solution)))
+    print("Tabu Search Duration: " + str(round(end - start, 2)) + " seconds")
+
+    # ----- Hill Climbing -----
+
+    start = time.time()
+
+    hill_climbing_best_solution = hillClimbing(graph)
+
+    end = time.time()
+
+    print("Hill Climbing Score: " + str(evaluateSolution(graph, hill_climbing_best_solution)))
+    print("Hill Climbing Duration: " + str(round(end - start, 2)) + " seconds")
+
+    # ----- Local Search -----
+
+    start = time.time()
+
+    local_search_best_solution = local_search(graph)
+
+    end = time.time()
+
+    print("Local Search Score: " + str(evaluateSolution(graph, local_search_best_solution)))
+    print("Local Search Duration: " + str(round(end - start, 2)) + " seconds")
