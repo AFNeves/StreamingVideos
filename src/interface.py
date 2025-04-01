@@ -29,7 +29,7 @@ def select_file():
     data_file_entry.delete(0, tk.END)
     data_file_entry.insert(0, file_path)
 
-def update_parameters(*args):
+def update_parameters():
     algorithm = algorithm_var.get()
 
     # Hide all parameter frames

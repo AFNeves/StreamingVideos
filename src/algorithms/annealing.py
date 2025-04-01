@@ -1,4 +1,6 @@
-from utils import *
+import math
+
+from src.utils import *
 
 def simulatedAnnealing(graph, initial_temp=100, alpha=0.99, stopping_temp=10):
     current_solution = createRandomSolution(graph)

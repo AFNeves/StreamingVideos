@@ -1,4 +1,4 @@
-from utils import *
+from src.utils import *
 
 def tabu_search(graph, max_iterations=100, tabu_list_size=10):
     current_solution = createRandomSolution(graph)
