@@ -1,4 +1,4 @@
-from utils import *
+from src.utils import *
 
 def local_search(graph, max_iterations=100):
     current_solution = createRandomSolution(graph)

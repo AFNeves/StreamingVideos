@@ -1,16 +1,14 @@
 import os
 import time
+# import interface
 
+from utils import *
 from classes import *
-
-from annealing import *
-from tabu_search import *
-from hill_climbing import *
-from local_search import *
+from algorithms import *
 
 def write_output(path, caches):
-    if not os.path.exists("output"):
-        os.makedirs("output")
+    if not os.path.exists("../output"):
+        os.makedirs("../output")
 
     path = "output/" + path
 
@@ -71,8 +69,11 @@ def read_dataset(path):
     )
 
 if __name__ == '__main__':
+    # Start the GUI
+    # interface.window.mainloop()
+
     # Build the graph from the input file
-    graph = read_dataset("data/me_at_the_zoo.in")
+    graph = read_dataset("../data/me_at_the_zoo.in")
 
     # ----- Simulated Annealing -----
 
