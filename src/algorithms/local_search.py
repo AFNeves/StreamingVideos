@@ -1,7 +1,7 @@
 from src.utils import *
 
-def local_search(graph, max_iterations=100):
-    current_solution = createRandomSolution(graph)
+def local_search(graph, initial_solution=None, max_iterations=100):
+    current_solution = createRandomSolution(graph) if initial_solution is None else initial_solution
     best_solution = deepcopy(current_solution)
     best_score = evaluateSolution(graph, best_solution)
 

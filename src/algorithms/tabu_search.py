@@ -1,7 +1,7 @@
 from src.utils import *
 
-def tabu_search(graph, max_iterations=100, tabu_list_size=10):
-    current_solution = createRandomSolution(graph)
+def tabu_search(graph, initial_solution=None, max_iterations=100, tabu_list_size=10):
+    current_solution = createRandomSolution(graph) if initial_solution is None else initial_solution
     best_solution = deepcopy(current_solution)
     best_score = evaluateSolution(graph, best_solution)
     tabu_list = []

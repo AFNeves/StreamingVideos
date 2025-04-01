@@ -4,4 +4,4 @@ from .local_search import local_search
 from .hill_climbing import hillClimbing
 from .annealing import simulatedAnnealing
 
-print("Algorithms Module Loaded")
+print("Algorithms Module Loaded\n")

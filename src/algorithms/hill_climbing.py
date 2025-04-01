@@ -1,7 +1,7 @@
 from src.utils import *
 
-def hillClimbing(graph):
-    current_solution = createRandomSolution(graph)
+def hillClimbing(graph, initial_solution=None):
+    current_solution = createRandomSolution(graph) if initial_solution is None else initial_solution
     current_score = evaluateSolution(graph, current_solution)
 
     while True:
