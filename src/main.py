@@ -83,6 +83,12 @@ if __name__ == '__main__':
     initial_temp = 100
     stopping_temp = 10
 
+    # LS w/ Random Restarts
+    num_restarts = 10
+
+    # Iterated Local Search
+    perturbation = 5
+
     # Tabu Search
     tabu_size = 10
 
@@ -91,6 +97,17 @@ if __name__ == '__main__':
 
     # Generate Initial Solution
     initial_solution = createRandomSolution(graph)
+
+    # ----- Hill Climbing -----
+
+    start = time.time()
+
+    hill_climbing_best_solution = hillClimbing(graph, initial_solution)
+
+    end = time.time()
+
+    print("Hill Climbing Score: " + str(evaluateSolution(graph, hill_climbing_best_solution)))
+    print("Hill Climbing Duration: " + str(round(end - start, 2)) + " seconds\n")
 
     # ----- Simulated Annealing -----
 
@@ -114,24 +131,35 @@ if __name__ == '__main__':
     print("Local Search Score: " + str(evaluateSolution(graph, local_search_best_solution)))
     print("Local Search Duration: " + str(round(end - start, 2)) + " seconds\n")
 
+    # ----- Local Search -----
+
+    start = time.time()
+
+    ls_rr_best_solution = ls_random_restart(graph, num_restarts, iterations)
+
+    end = time.time()
+
+    print("LS w/ Random Restarts Score: " + str(evaluateSolution(graph, ls_rr_best_solution)))
+    print("LS w/ Random Restarts Duration: " + str(round(end - start, 2)) + " seconds\n")
+
+    # ----- Iterated Local Search -----
+
+    start = time.time()
+
+    ils_best_solution = iterated_local_search(graph, initial_solution, iterations, perturbation)
+
+    end = time.time()
+
+    print("Iterated Local Search Score: " + str(evaluateSolution(graph, ils_best_solution)))
+    print("Iterated Local Search Duration: " + str(round(end - start, 2)) + " seconds\n")
+
     # ----- Tabu Search -----
 
     start = time.time()
 
-    best_solution = tabu_search(graph, initial_solution, iterations, tabu_size)
+    tabu_best_solution = tabu_search(graph, initial_solution, iterations, tabu_size)
 
     end = time.time()
 
-    print("Tabu Search Score: " + str(evaluateSolution(graph, best_solution)))
-    print("Tabu Search Duration: " + str(round(end - start, 2)) + " seconds\n")
-
-    # ----- Hill Climbing -----
-
-    start = time.time()
-
-    hill_climbing_best_solution = hillClimbing(graph, initial_solution)
-
-    end = time.time()
-
-    print("Hill Climbing Score: " + str(evaluateSolution(graph, hill_climbing_best_solution)))
-    print("Hill Climbing Duration: " + str(round(end - start, 2)) + " seconds")
+    print("Tabu Search Score: " + str(evaluateSolution(graph, tabu_best_solution)))
+    print("Tabu Search Duration: " + str(round(end - start, 2)) + " seconds")
