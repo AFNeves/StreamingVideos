@@ -135,7 +135,7 @@ if __name__ == '__main__':
 
     start = time.time()
 
-    ls_rr_best_solution = ls_random_restart(graph, num_restarts, iterations)
+    ls_rr_best_solution = local_search_random_restart(graph, num_restarts, iterations)
 
     end = time.time()
 
