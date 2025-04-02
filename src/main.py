@@ -157,6 +157,3 @@ if __name__ == '__main__':
 
     print("Tabu Search Score: " + str(evaluateSolution(graph, tabu_best_solution)))
     print("Tabu Search Duration: " + str(round(end - start, 2)) + " seconds\n")
-
-    write_output("output.txt", tabu_best_solution)
-    print("Output written to output.txt")
