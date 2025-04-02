@@ -2,8 +2,8 @@ import math
 
 from src.utils import *
 
-def simulatedAnnealing(graph, initial_temp=100, alpha=0.99, stopping_temp=10):
-    current_solution = createRandomSolution(graph)
+def simulatedAnnealing(graph, initial_solution=None, initial_temp=100, alpha=0.99, stopping_temp=10):
+    current_solution = createRandomSolution(graph) if initial_solution is None else initial_solution
     current_temp = initial_temp
     best_solution = current_solution
     best_score = evaluateSolution(graph, best_solution)
