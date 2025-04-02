@@ -2,12 +2,12 @@ import random
 
 from copy import deepcopy
 
-def evaluateSolution(graph, solution):
+def evaluateSolution(dataTable, solution):
     total_requests = 0
     total_saved_latency = 0
 
-    for request in graph.requests:
-        endpoint = graph.endpoints[request.endpoint]
+    for request in dataTable.requests:
+        endpoint = dataTable.endpoints[request.endpoint]
 
         min_latency = endpoint.latency
         for cache_id, latency in endpoint.connections:
@@ -19,18 +19,18 @@ def evaluateSolution(graph, solution):
 
     return int((total_saved_latency / total_requests) * 1000)
 
-def createRandomSolution(graph, cacheMinFill=0.6):
+def createRandomSolution(dataTable, cacheMinFill=0.6):
     solution = {}
-    remaining_videos = [video.id for video in graph.videos]
+    remaining_videos = [video.id for video in dataTable.videos]
     random.shuffle(remaining_videos)
 
-    for cache in graph.caches:
+    for cache in dataTable.caches:
         solution[cache.id] = []
         current_capacity = 0
 
         while True:
             video_id = remaining_videos[0]
-            video_size = graph.videos[video_id].size
+            video_size = dataTable.videos[video_id].size
 
             if current_capacity + video_size <= cache.capacity:
                 solution[cache.id].append(video_id)
