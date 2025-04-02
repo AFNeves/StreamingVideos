@@ -1,29 +1,23 @@
 import os
 import time
-# import interface
 
 from utils import *
 from classes import *
 from algorithms import *
 
-def write_output(path, caches):
+def write_output(path, solution):
     if not os.path.exists("../output"):
         os.makedirs("../output")
 
-    path = "output/" + path
+    path = "../output/" + path
 
     if os.path.exists(path):
         open(path, 'w').close()
 
-    usedCaches = []
-    for cache in caches:
-        if len(cache.videos) > 0:
-            usedCaches.append(cache.id)
-
     with open(path, 'w') as f:
-        f.write(str(len(usedCaches)) + "\n")
-        for cacheID in usedCaches:
-            f.write(str(cacheID) + " " + " ".join([str(video.id) for video in caches[cacheID].videos]) + "\n")
+        f.write(str(sum(1 for videos in solution.values() if len(videos) > 0)) + "\n")
+        for cacheID, videos in solution.items():
+            f.write(str(cacheID) + " " + " ".join([str(video) for video in videos]) + "\n")
 
 def read_dataset(path):
     # Read the file and store the data
@@ -61,7 +55,7 @@ def read_dataset(path):
 
     # Build the Graph with the stored data
 
-    return Graph(
+    return DataTable(
         # Dataset Parameters
         nVideos, nEndpoints, nRequests, nCaches, sCaches,
         # Dataset Objects
@@ -162,4 +156,7 @@ if __name__ == '__main__':
     end = time.time()
 
     print("Tabu Search Score: " + str(evaluateSolution(graph, tabu_best_solution)))
-    print("Tabu Search Duration: " + str(round(end - start, 2)) + " seconds")
+    print("Tabu Search Duration: " + str(round(end - start, 2)) + " seconds\n")
+
+    write_output("output.txt", tabu_best_solution)
+    print("Output written to output.txt")
