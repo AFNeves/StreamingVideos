@@ -19,7 +19,7 @@ def evaluateSolution(dataTable, solution):
 
     return int((total_saved_latency / total_requests) * 1000)
 
-def createRandomSolution(dataTable, cacheMinFill=0.6):
+def createRandomSolution(dataTable, cacheMinFill=0.8):
     solution = {}
     remaining_videos = [video.id for video in dataTable.videos]
     random.shuffle(remaining_videos)
