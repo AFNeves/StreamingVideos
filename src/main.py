@@ -69,8 +69,8 @@ if __name__ == '__main__':
     # ----- Starting Parameters -----
 
     # General Parameters
-    iterations = 100
-    num_neighbors = 5
+    iterations = 1000
+    num_neighbors = 10
 
     # Simulated Annealing
     alpha = 0.99
@@ -81,7 +81,7 @@ if __name__ == '__main__':
     num_restarts = 10
 
     # Iterated Local Search
-    perturbation = 5
+    perturbation = 3
 
     # Tabu Search
     tabu_size = 10
@@ -96,7 +96,7 @@ if __name__ == '__main__':
 
     start = time.time()
 
-    hill_climbing_best_solution = hillClimbing(graph, initial_solution)
+    hill_climbing_best_solution = hillClimbing(graph, initial_solution, num_neighbors)
 
     end = time.time()
 
@@ -118,7 +118,7 @@ if __name__ == '__main__':
 
     start = time.time()
 
-    local_search_best_solution = local_search(graph, initial_solution, iterations)
+    local_search_best_solution = local_search(graph, initial_solution, iterations, num_neighbors)
 
     end = time.time()
 
@@ -129,7 +129,7 @@ if __name__ == '__main__':
 
     start = time.time()
 
-    ls_rr_best_solution = local_search_random_restart(graph, num_restarts, iterations)
+    ls_rr_best_solution = local_search_random_restart(graph, num_restarts, iterations, num_neighbors)
 
     end = time.time()
 
@@ -140,7 +140,7 @@ if __name__ == '__main__':
 
     start = time.time()
 
-    ils_best_solution = iterated_local_search(graph, initial_solution, iterations, perturbation)
+    ils_best_solution = iterated_local_search(graph, initial_solution, iterations, iterations, num_neighbors, perturbation)
 
     end = time.time()
 
@@ -151,9 +151,12 @@ if __name__ == '__main__':
 
     start = time.time()
 
-    tabu_best_solution = tabu_search(graph, initial_solution, iterations, tabu_size)
+    tabu_best_solution = tabu_search(graph, initial_solution, iterations, tabu_size, num_neighbors)
 
     end = time.time()
 
     print("Tabu Search Score: " + str(evaluateSolution(graph, tabu_best_solution)))
     print("Tabu Search Duration: " + str(round(end - start, 2)) + " seconds\n")
+
+    print("Outputting best solution to file...")
+    write_output("solution.txt", tabu_best_solution)
