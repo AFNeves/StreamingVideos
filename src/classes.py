@@ -26,7 +26,7 @@ class Request: # Represents a request in the dataset
         self.endpoint = endpoint # The endpoint ID for reference
         self.amount = amount # The amount of requests for this video from this endpoint
 
-class Graph: # Represents the dataset
+class DataTable: # Represents the dataset
     def __init__(self, nVideos, nEndpoints, nRequests, nCaches, sCaches, videos, caches, requests, endpoints):
         # The following are the parameters of the dataset
         self.nVideos = nVideos # Number of videos in the dataset
