@@ -13,6 +13,9 @@ def iterated_local_search(dataTable, initial_solution=None, ls_iterations=100, i
             best_solution = deepcopy(local_optimum)
             best_solution_score = local_optimum_score
 
+        if local_optimum_score == best_solution_score:
+            perturbation_strength += 1
+
         current_solution = generatePerturbation(dataTable, local_optimum, perturbation_strength)
 
     return best_solution
