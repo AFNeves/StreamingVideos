@@ -1,104 +1,235 @@
-import time
+import tkinter as tk
 
 from IO import *
 from utils import *
 from algorithms import *
+from tkinter import filedialog, ttk
 
-if __name__ == '__main__':
-    # Start the GUI
-    # interface.window.mainloop()
+def run_algorithm():
+    algorithm = algorithm_var.get()
+    data_file = data_file_entry.get()
 
-    # ----- Starting Parameters -----
+    dataTable = read_dataset(data_file)
+    if dataTable is None:
+        print("Error reading the dataset.")
+        return
 
-    # General Parameters
-    iterations = 1000
-    num_neighbors = 10
+    solution = None
+    initial_solution = createRandomSolution(dataTable)
 
-    # Simulated Annealing
-    alpha = 0.99
-    initial_temp = 100
-    stopping_temp = 10
+    # Placeholder for running the algorithms
+    print(f"Running {algorithm} on {data_file}")
 
-    # LS w/ Random Restarts
-    num_restarts = 10
+    if algorithm == "Hill Climbing":
+        num_neighbors = int(hill_neighbors_entry.get())
+        solution = hillClimbing(dataTable, initial_solution, num_neighbors)
+        print(f"Hill Climbing params: num_neighbors={num_neighbors}")
 
-    # Iterated Local Search
-    perturbation = 3
+    elif algorithm == "Simulated Annealing":
+        initial_temp = float(annealing_temp_entry.get())
+        cooling_rate = float(annealing_alpha_entry.get())
+        stopping_temp = float(annealing_stop_temp_entry.get())
+        solution = simulatedAnnealing(dataTable, initial_solution, initial_temp, cooling_rate, stopping_temp)
+        print(f"Simulated Annealing params: temp={initial_temp}, rate={cooling_rate}, stop={stopping_temp}")
 
-    # Tabu Search
-    tabu_size = 10
+    elif algorithm == "Local Search":
+        max_iterations = int(local_iterations_entry.get())
+        num_neighbors = int(local_neighbors_entry.get())
+        first_accept = local_first_accept_var.get()
+        random_restart = local_random_restart_var.get()
 
-    # Read Dataset
-    graph = read_dataset("../data/me_at_the_zoo.in")
+        if random_restart:
+            num_restarts = int(local_random_num_entry.get())
+            solution = local_search_random_restart(dataTable, num_restarts, max_iterations, num_neighbors, first_accept)
+            print(f"Local Search with Random Restart params: restarts={num_restarts}, iterations={max_iterations}, neighbors={num_neighbors}, first_accept={first_accept}")
+        else:
+            solution = local_search(dataTable, initial_solution, max_iterations, num_neighbors, first_accept)
+            print(f"Local Search params: iterations={max_iterations}, neighbors={num_neighbors}, first_accept={first_accept}")
 
-    # Generate Initial Solution
-    initial_solution = createRandomSolution(graph)
+    elif algorithm == "Iterated Local Search":
+        ls_iterations = int(ils_ls_iterations_entry.get())
+        ils_iterations = int(ils_iterations_entry.get())
+        num_neighbors = int(ils_neighbors_entry.get())
+        ils_perturbation = int(ils_perturbation_entry.get())
+        solution = iterated_local_search(dataTable, initial_solution, ls_iterations, ils_iterations, num_neighbors, ils_perturbation)
+        print(f"ILS params: ls_iterations={ls_iterations}, ils_iterations={ils_iterations}, num_neighbors={num_neighbors}, perturbation={ils_perturbation}")
 
-    # ----- Hill Climbing -----
+    elif algorithm == "Tabu Search":
+        max_iterations = int(tabu_iterations_entry.get())
+        tabu_size = int(tabu_size_entry.get())
+        num_neighbors = int(tabu_neighbors_entry.get())
+        solution = tabu_search(dataTable, initial_solution, max_iterations, tabu_size, num_neighbors)
+        print(f"Tabu Search params: iterations={max_iterations}, size={tabu_size}")
 
-    start = time.time()
+    elif algorithm == "Genetic Algorithm":
+        # Placeholder for Genetic Algorithm parameters
+        print("Genetic Algorithm selected, but not implemented.")
 
-    hill_climbing_best_solution = hillClimbing(graph, initial_solution, num_neighbors)
+    else:
+        print("Unknown algorithm selected.")
 
-    end = time.time()
+    if solution is not None:
+        write_output("output.txt", solution)
+        print(f"Solution written to output.txt")
+    else:
+        print("No solution found.")
 
-    print("Hill Climbing Score: " + str(evaluateSolution(graph, hill_climbing_best_solution)))
-    print("Hill Climbing Duration: " + str(round(end - start, 2)) + " seconds\n")
+def select_file():
+    file_path = filedialog.askopenfilename(initialdir="../data", title="Select a Data File")
+    data_file_entry.delete(0, tk.END)
+    data_file_entry.insert(0, file_path)
 
-    # ----- Simulated Annealing -----
+def update_parameters(*args):
+    algorithm = algorithm_var.get()
 
-    start = time.time()
+    # Hide all parameter frames
+    hill_frame.pack_forget()
+    annealing_frame.pack_forget()
+    local_frame.pack_forget()
+    ils_frame.pack_forget()
+    tabu_frame.pack_forget()
 
-    annealing_best_solution = simulatedAnnealing(graph, initial_solution, initial_temp, alpha, stopping_temp)
+    # Show the relevant parameter frame
+    if algorithm == "Hill Climbing":
+        hill_frame.pack(pady=10)
+    elif algorithm == "Simulated Annealing":
+        annealing_frame.pack(pady=10)
+    elif algorithm == "Local Search":
+        local_frame.pack(pady=10)
+    elif algorithm == "Iterated Local Search":
+        ils_frame.pack(pady=10)
+    elif algorithm == "Tabu Search":
+        tabu_frame.pack(pady=10)
 
-    end = time.time()
+# Main window
+window = tk.Tk()
+window.title("Algorithm Runner")
 
-    print("Simulated Annealing Score: " + str(evaluateSolution(graph, annealing_best_solution)))
-    print("Simulated Annealing Duration: " + str(round(end - start, 2)) + " seconds\n")
+# Data file selection
+data_file_label = tk.Label(window, text="Data File:")
+data_file_label.pack(pady=5)
 
-    # ----- Local Search -----
+data_file_frame = tk.Frame(window)
+data_file_frame.pack(pady=5)
 
-    start = time.time()
+data_file_entry = tk.Entry(data_file_frame, width=40)
+data_file_entry.pack(side=tk.LEFT)
 
-    local_search_best_solution = local_search(graph, initial_solution, iterations, num_neighbors)
+data_file_button = tk.Button(data_file_frame, text="Browse", command=select_file)
+data_file_button.pack(side=tk.LEFT)
 
-    end = time.time()
+# Algorithm selection
+algorithm_label = tk.Label(window, text="Algorithm:")
+algorithm_label.pack(pady=5)
 
-    print("Local Search Score: " + str(evaluateSolution(graph, local_search_best_solution)))
-    print("Local Search Duration: " + str(round(end - start, 2)) + " seconds\n")
+algorithms = ["Hill Climbing", "Simulated Annealing", "Local Search", "Iterated Local Search", "Tabu Search", "Genetic Algorithm"]
+algorithm_var = tk.StringVar(window)
+algorithm_var.set(algorithms[0])
 
-    # ----- Local Search -----
+algorithm_dropdown = ttk.Combobox(window, textvariable=algorithm_var, values=algorithms)
+algorithm_dropdown.pack(pady=5)
+algorithm_var.trace("w", update_parameters)
 
-    start = time.time()
+# Parameter frames
+tabu_frame = tk.Frame(window)
+tabu_iterations_label = tk.Label(tabu_frame, text="Max Iterations:")
+tabu_iterations_label.pack(side=tk.TOP)
+tabu_iterations_entry = tk.Entry(tabu_frame, width=10)
+tabu_iterations_entry.pack(side=tk.TOP)
+tabu_iterations_entry.insert(0, "100") #default
+tabu_size_label = tk.Label(tabu_frame, text="Tabu Size:")
+tabu_size_label.pack(side=tk.TOP)
+tabu_size_entry = tk.Entry(tabu_frame, width=10)
+tabu_size_entry.pack(side=tk.TOP)
+tabu_size_entry.insert(0, "10") #default
+tabu_neighbors_label = tk.Label(tabu_frame, text="Neighbors:")
+tabu_neighbors_label.pack(side=tk.TOP)
+tabu_neighbors_entry = tk.Entry(tabu_frame, width=10)
+tabu_neighbors_entry.pack(side=tk.TOP)
+tabu_neighbors_entry.insert(0, "5") #default
 
-    ls_rr_best_solution = local_search_random_restart(graph, num_restarts, iterations, num_neighbors)
+local_frame = tk.Frame(window)
+local_iterations_label = tk.Label(local_frame, text="Max Iterations:")
+local_iterations_label.pack(side=tk.TOP)
+local_iterations_entry = tk.Entry(local_frame, width=10)
+local_iterations_entry.pack(side=tk.TOP)
+local_iterations_entry.insert(0, "100") #default
+local_neighbors_label = tk.Label(local_frame, text="Neighbors:")
+local_neighbors_label.pack(side=tk.TOP)
+local_neighbors_entry = tk.Entry(local_frame, width=10)
+local_neighbors_entry.pack(side=tk.TOP)
+local_neighbors_entry.insert(0, "5") #default
+local_first_accept_label = tk.Label(local_frame, text="First Accept:")
+local_first_accept_label.pack(side=tk.TOP)
+local_first_accept_var = tk.BooleanVar()
+local_first_accept_check = tk.Checkbutton(local_frame, variable=local_first_accept_var)
+local_first_accept_check.pack(side=tk.TOP)
+local_first_accept_var.set(False) #default
+local_random_restart_label = tk.Label(local_frame, text="Random Restart:")
+local_random_restart_label.pack(side=tk.TOP)
+local_random_restart_var = tk.BooleanVar()
+local_random_restart_check = tk.Checkbutton(local_frame, variable=local_random_restart_var)
+local_random_restart_check.pack(side=tk.TOP)
+local_random_restart_var.set(False) #default
+local_random_num_label = tk.Label(local_frame, text="Random Restart Number:")
+local_random_num_label.pack(side=tk.TOP)
+local_random_num_entry = tk.Entry(local_frame, width=10)
+local_random_num_entry.pack(side=tk.TOP)
+local_random_num_entry.insert(0, "5") #default
+local_random_num_entry.config(state=tk.DISABLED)
+local_random_restart_var.trace("w", lambda *args: local_random_num_entry.config(state=tk.NORMAL if local_random_restart_var.get() else tk.DISABLED))
 
-    end = time.time()
+ils_frame = tk.Frame(window)
+ils_iterations_label = tk.Label(ils_frame, text="ILS Iterations:")
+ils_iterations_label.pack(side=tk.TOP)
+ils_iterations_entry = tk.Entry(ils_frame, width=10)
+ils_iterations_entry.pack(side=tk.TOP)
+ils_iterations_entry.insert(0, "100") #default
+ils_ls_iterations_label = tk.Label(ils_frame, text="LS Iterations:")
+ils_ls_iterations_label.pack(side=tk.TOP)
+ils_ls_iterations_entry = tk.Entry(ils_frame, width=10)
+ils_ls_iterations_entry.pack(side=tk.TOP)
+ils_ls_iterations_entry.insert(0, "100") #default
+ils_neighbors_label = tk.Label(ils_frame, text="ILS Neighbors:")
+ils_neighbors_label.pack(side=tk.TOP)
+ils_neighbors_entry = tk.Entry(ils_frame, width=10)
+ils_neighbors_entry.pack(side=tk.TOP)
+ils_neighbors_entry.insert(0, "5") #default
+ils_perturbation_label = tk.Label(ils_frame, text="Perturbation Strength:")
+ils_perturbation_label.pack(side=tk.TOP)
+ils_perturbation_entry = tk.Entry(ils_frame, width=10)
+ils_perturbation_entry.pack(side=tk.TOP)
+ils_perturbation_entry.insert(0, "2") #default
 
-    print("LS w/ Random Restarts Score: " + str(evaluateSolution(graph, ls_rr_best_solution)))
-    print("LS w/ Random Restarts Duration: " + str(round(end - start, 2)) + " seconds\n")
+hill_frame = tk.Frame(window)
+hill_neighbors_label = tk.Label(hill_frame, text="Neighbors:")
+hill_neighbors_label.pack(side=tk.TOP)
+hill_neighbors_entry = tk.Entry(hill_frame, width=10)
+hill_neighbors_entry.pack(side=tk.TOP)
+hill_neighbors_entry.insert(0, "5") #default
 
-    # ----- Iterated Local Search -----
+annealing_frame = tk.Frame(window)
+annealing_temp_label = tk.Label(annealing_frame, text="Initial Temperature:")
+annealing_temp_label.pack(side=tk.TOP)
+annealing_temp_entry = tk.Entry(annealing_frame, width=10)
+annealing_temp_entry.pack(side=tk.TOP)
+annealing_alpha_label = tk.Label(annealing_frame, text="Cooling Rate:")
+annealing_alpha_label.pack(side=tk.TOP)
+annealing_alpha_entry = tk.Entry(annealing_frame, width=10)
+annealing_alpha_entry.pack(side=tk.TOP)
+annealing_alpha_entry.insert(0, "0.99") #default
+annealing_stop_temp_label = tk.Label(annealing_frame, text="Stopping Temperature:")
+annealing_stop_temp_label.pack(side=tk.TOP)
+annealing_stop_temp_entry = tk.Entry(annealing_frame, width=10)
+annealing_stop_temp_entry.pack(side=tk.TOP)
+annealing_stop_temp_entry.insert(0, "10") #default
 
-    start = time.time()
+# Run button
+run_button = tk.Button(window, text="Run Algorithm", command=run_algorithm)
+run_button.pack(pady=20)
 
-    ils_best_solution = iterated_local_search(graph, initial_solution, iterations, iterations, num_neighbors, perturbation)
+# Initialize parameters
+update_parameters()
 
-    end = time.time()
-
-    print("Iterated Local Search Score: " + str(evaluateSolution(graph, ils_best_solution)))
-    print("Iterated Local Search Duration: " + str(round(end - start, 2)) + " seconds\n")
-
-    # ----- Tabu Search -----
-
-    start = time.time()
-
-    tabu_best_solution = tabu_search(graph, initial_solution, iterations, tabu_size, num_neighbors)
-
-    end = time.time()
-
-    print("Tabu Search Score: " + str(evaluateSolution(graph, tabu_best_solution)))
-    print("Tabu Search Duration: " + str(round(end - start, 2)) + " seconds\n")
-
-    print("Outputting best solution to file...")
-    write_output("solution.txt", tabu_best_solution)
+if __name__ == "__main__":
+    window.mainloop()
