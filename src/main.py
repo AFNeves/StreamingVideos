@@ -4,8 +4,14 @@ from IO import *
 from utils import *
 from algorithms import *
 
+# Available Datasets
+datasets = ["../data/me_at_the_zoo.in",
+            "../data/videos_worth_spreading.in",
+            "../data/trending_today.in",
+            "../data/kittens.in"]
+
 # Active Dataset
-dataset = None
+activeDataset = datasets[0]
 
 # Testing Parameters
 iterations = [100, 1000, 5000, 10000]
@@ -19,13 +25,13 @@ tabu_sizes = [5, 10, 15]
 firstAccept = [True, False]
 
 # HillClimbing Test Runs
-def testHillClimbing(dataTable, initialSolution):
+def testHillClimbing(dataTable):
     print("\nTesting Hill Climbing")
     for neighbor in neighbors:
         print("\nNumber of Neighbors: " + str(neighbor))
         for n in range(1, 6):
             start = time.time()
-            best_solution = hillClimbing(dataTable, initialSolution, neighbor)
+            best_solution = hillClimbing(dataTable, createRandomSolution(dataTable), neighbor)
             end = time.time()
             print(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)))
 
@@ -109,17 +115,8 @@ def testTabuSearch(dataTable, initialSolution):
                     print(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)))
 
 if __name__ == '__main__':
-    # Available Datasets
-    datasets = ["../data/me_at_the_zoo.in", "../data/videos_worth_spreading.in", "../data/trending_today.in", "../data/kittens.in"]
+    # Load Dataset
+    data = read_dataset(activeDataset)
 
-    # Select Dataset
-    dataset = datasets[0]
-
-    for data in datasets:
-        start = time.time()
-        graph = read_dataset(data)
-        end = time.time()
-        print("\nDataset: " + data)
-        print("Time to read dataset: " + str(round(end - start, 3)) + " seconds")
-
-    print("\nDone reading dataset")
+    # Test Hill Climbing
+    testHillClimbing(data)
