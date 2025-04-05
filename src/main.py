@@ -105,19 +105,20 @@ def testIteratedLocalSearch(dataTable):
                             f.write(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)) + "\n")
 
 # TabuSearch Test Runs
-def testTabuSearch(dataTable, initialSolution):
-    print("\nTesting Tabu Search")
-    for iteration in iterations:
-        print("\nIterations: " + str(iteration))
-        for tabu_size in tabu_sizes:
-            print("\nTabu List Size: " + str(tabu_size))
-            for neighbor in neighbors:
-                print("\nNumber of Neighbors: " + str(neighbor))
-                for n in range(1, 6):
-                    start = time.time()
-                    best_solution = tabu_search(dataTable, initialSolution, iteration, tabu_size, neighbor)
-                    end = time.time()
-                    print(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)))
+def testTabuSearch(dataTable):
+    with open(f"../results/tabuSearch_{activeDataset}.txt", "w") as f:
+        f.write("Testing Tabu Search\n")
+        for iteration in iterations:
+            for tabu_size in tabu_sizes:
+                for neighbor in neighbors:
+                    f.write("\nIterations: " + str(iteration))
+                    f.write("\nTabu List Size: " + str(tabu_size))
+                    f.write("\nNumber of Neighbors: " + str(neighbor) + "\n")
+                    for n in range(1, 6):
+                        start = time.time()
+                        best_solution = tabu_search(dataTable, createRandomSolution(dataTable), iteration, tabu_size, neighbor)
+                        end = time.time()
+                        f.write(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)) + "\n")
 
 if __name__ == '__main__':
     # Create Testing Directory
@@ -128,4 +129,4 @@ if __name__ == '__main__':
     data = read_dataset(datasets[activeDataset])
 
     # Test Iterated Local Search
-    testIteratedLocalSearch(data)
+    testTabuSearch(data)
