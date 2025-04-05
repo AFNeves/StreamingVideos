@@ -163,7 +163,10 @@ if __name__ == '__main__':
     if not os.path.exists("../results"):
         os.makedirs("../results")
 
+    # Test Algorithms
     for i in range(len(datasets)):
+        # Print Dataset Name
+        print(f"\nTesting Dataset: {datasets[i]}")
         # Set Active Dataset
         activeDataset = i
         # Load Dataset
