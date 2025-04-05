@@ -52,19 +52,20 @@ def testSimulatedAnnealing(dataTable):
                         f.write(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)) + "\n")
 
 # LocalSearch Test Runs
-def testLocalSearch(dataTable, initialSolution):
-    print("\nTesting Local Search")
-    for flag in firstAccept:
-        print("\nFirst Accept: " + str(flag))
-        for iteration in iterations:
-            print("\nIterations: " + str(iteration))
-            for neighbor in neighbors:
-                print("\nNumber of Neighbors: " + str(neighbor))
-                for n in range(1, 6):
-                    start = time.time()
-                    best_solution = local_search(dataTable, initialSolution, iteration, neighbor, flag)
-                    end = time.time()
-                    print(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)))
+def testLocalSearch(dataTable):
+    with open(f"../results/localSearch_{activeDataset}.txt", "w") as f:
+        f.write("Testing Local Search\n")
+        for flag in firstAccept:
+            for iteration in iterations:
+                for neighbor in neighbors:
+                    f.write("\nFirst Accept: " + str(flag))
+                    f.write("\nIterations: " + str(iteration))
+                    f.write("\nNumber of Neighbors: " + str(neighbor) + "\n")
+                    for n in range(1, 6):
+                        start = time.time()
+                        best_solution = local_search(dataTable, createRandomSolution(dataTable), iteration, neighbor, flag)
+                        end = time.time()
+                        f.write(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)) + "\n")
 
 # LocalSearchRandomRestarts Test Runs
 def testLocalSearchRR(dataTable):
@@ -123,5 +124,5 @@ if __name__ == '__main__':
     # Load Dataset
     data = read_dataset(datasets[activeDataset])
 
-    # Test Simulated Annealing
-    testSimulatedAnnealing(data)
+    # Test Local Search
+    testLocalSearch(data)
