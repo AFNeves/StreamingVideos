@@ -36,19 +36,20 @@ def testHillClimbing(dataTable):
                 f.write(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)) + "\n")
 
 # SimulatedAnnealing Test Runs
-def testSimulatedAnnealing(dataTable, initialSolution):
-    print("\nTesting Simulated Annealing")
-    for initial_temp in initial_temps:
-        print("\nInitial Temperature: " + str(initial_temp))
+def testSimulatedAnnealing(dataTable):
+    with open(f"../results/simulatedAnnealing_{activeDataset}.txt", "w") as f:
+        f.write("Testing Simulated Annealing\n")
         for alpha in alphas:
-            print("\nAlpha: " + str(alpha))
-            for stopping_temp in stopping_temps:
-                print("\nStopping Temperature: " + str(stopping_temp))
-                for n in range(1, 6):
-                    start = time.time()
-                    best_solution = simulatedAnnealing(dataTable, initialSolution, initial_temp, alpha, stopping_temp)
-                    end = time.time()
-                    print(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)))
+            for initial_temp in initial_temps:
+                for stopping_temp in stopping_temps:
+                    f.write("\nAlpha: " + str(alpha))
+                    f.write("\nInitial Temperature: " + str(initial_temp))
+                    f.write("\nStopping Temperature: " + str(stopping_temp) + "\n")
+                    for n in range(1, 6):
+                        start = time.time()
+                        best_solution = simulatedAnnealing(dataTable, createRandomSolution(dataTable), initial_temp, alpha, stopping_temp)
+                        end = time.time()
+                        f.write(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)) + "\n")
 
 # LocalSearch Test Runs
 def testLocalSearch(dataTable, initialSolution):
@@ -122,5 +123,5 @@ if __name__ == '__main__':
     # Load Dataset
     data = read_dataset(datasets[activeDataset])
 
-    # Test Hill Climbing
-    testHillClimbing(data)
+    # Test Simulated Annealing
+    testSimulatedAnnealing(data)
