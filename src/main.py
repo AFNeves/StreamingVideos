@@ -7,11 +7,10 @@ from algorithms import *
 # Available Datasets
 datasets = ["../data/me_at_the_zoo.in",
             "../data/videos_worth_spreading.in",
-            "../data/trending_today.in",
-            "../data/kittens.in"]
+            "../data/trending_today.in"]
 
 # Active Dataset
-activeDataset = datasets[0]
+activeDataset = 0
 
 # Testing Parameters
 iterations = [100, 1000, 5000, 10000]
@@ -26,14 +25,15 @@ firstAccept = [True, False]
 
 # HillClimbing Test Runs
 def testHillClimbing(dataTable):
-    print("\nTesting Hill Climbing")
-    for neighbor in neighbors:
-        print("\nNumber of Neighbors: " + str(neighbor))
-        for n in range(1, 6):
-            start = time.time()
-            best_solution = hillClimbing(dataTable, createRandomSolution(dataTable), neighbor)
-            end = time.time()
-            print(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)))
+    with open(f"../results/hillClimbing_{activeDataset}.txt", "w") as f:
+        f.write("Testing Hill Climbing\n")
+        for neighbor in neighbors:
+            f.write("\nNumber of Neighbors: " + str(neighbor) + "\n")
+            for n in range(1, 6):
+                start = time.time()
+                best_solution = hillClimbing(dataTable, createRandomSolution(dataTable), neighbor)
+                end = time.time()
+                f.write(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)) + "\n")
 
 # SimulatedAnnealing Test Runs
 def testSimulatedAnnealing(dataTable, initialSolution):
@@ -115,8 +115,12 @@ def testTabuSearch(dataTable, initialSolution):
                     print(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)))
 
 if __name__ == '__main__':
+    # Create Testing Directory
+    if not os.path.exists("../results"):
+        os.makedirs("../results")
+
     # Load Dataset
-    data = read_dataset(activeDataset)
+    data = read_dataset(datasets[activeDataset])
 
     # Test Hill Climbing
     testHillClimbing(data)
