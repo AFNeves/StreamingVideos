@@ -7,7 +7,8 @@ from algorithms import *
 # Available Datasets
 datasets = ["../data/me_at_the_zoo.in",
             "../data/videos_worth_spreading.in",
-            "../data/trending_today.in"]
+            "../data/trending_today.in",
+            "../data/kittens.in"]
 
 # Active Dataset
 activeDataset = 0
@@ -29,7 +30,7 @@ def testHillClimbing(dataTable):
     doneRuns = 0
     totalRuns = len(neighbors) * 5
     print("\nHill Climbing")
-    with open(f"../results/hillClimbing_{activeDataset}.txt", "w") as f:
+    with open(f"../results/{activeDataset}/hillClimbing.txt", "w") as f:
         f.write("Testing Hill Climbing\n")
         for neighbor in neighbors:
             f.write("\nNumber of Neighbors: " + str(neighbor) + "\n")
@@ -47,7 +48,7 @@ def testSimulatedAnnealing(dataTable):
     doneRuns = 0
     totalRuns = len(alphas) * len(initial_temps) * len(stopping_temps) * 5
     print("\nSimulated Annealing")
-    with open(f"../results/simulatedAnnealing_{activeDataset}.txt", "w") as f:
+    with open(f"../results/{activeDataset}/simulatedAnnealing.txt", "w") as f:
         f.write("Testing Simulated Annealing\n")
         for alpha in alphas:
             for initial_temp in initial_temps:
@@ -69,7 +70,7 @@ def testLocalSearch(dataTable):
     doneRuns = 0
     totalRuns = len(firstAccept) * len(iterations) * len(neighbors) * 5
     print("\nLocal Search")
-    with open(f"../results/localSearch_{activeDataset}.txt", "w") as f:
+    with open(f"../results/{activeDataset}/localSearch.txt", "w") as f:
         f.write("Testing Local Search\n")
         for flag in firstAccept:
             for iteration in iterations:
@@ -91,7 +92,7 @@ def testRandomRestartsLS(dataTable):
     doneRuns = 0
     totalRuns = len(firstAccept) * len(iterations) * len(neighbors) * len(num_restarts) * 5
     print("\nRandom Restarts LS")
-    with open(f"../results/randomRestartsLS_{activeDataset}.txt", "w") as f:
+    with open(f"../results/{activeDataset}/randomRestartsLS.txt", "w") as f:
         f.write("Testing Random Restarts LS\n")
         for flag in firstAccept:
             for iteration in iterations:
@@ -115,7 +116,7 @@ def testIteratedLocalSearch(dataTable):
     doneRuns = 0
     totalRuns = len(iterations) * len(ils_iterations) * len(neighbors) * len(perturbations) * 5
     print("\nIterated Local Search")
-    with open(f"../results/iteratedLS_{activeDataset}.txt", "w") as f:
+    with open(f"../results/{activeDataset}/iteratedLS.txt", "w") as f:
         f.write("Testing Iterated Local Search\n")
         for ls_iteration in iterations:
             for ils_iteration in ils_iterations:
@@ -139,7 +140,7 @@ def testTabuSearch(dataTable):
     doneRuns = 0
     totalRuns = len(iterations) * len(tabu_sizes) * len(neighbors) * 5
     print("\nTabu Search")
-    with open(f"../results/tabuSearch_{activeDataset}.txt", "w") as f:
+    with open(f"../results/{activeDataset}/tabuSearch.txt", "w") as f:
         f.write("Testing Tabu Search\n")
         for iteration in iterations:
             for tabu_size in tabu_sizes:
@@ -156,28 +157,26 @@ def testTabuSearch(dataTable):
                         f.write(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)) + "\n")
     print(100)
 
+# Main Function
 if __name__ == '__main__':
     # Create Testing Directory
     if not os.path.exists("../results"):
         os.makedirs("../results")
 
-    # Load Dataset
-    data = read_dataset(datasets[activeDataset])
+    for i in range(len(datasets)):
+        # Set Active Dataset
+        activeDataset = i
+        # Load Dataset
+        data = read_dataset(datasets[activeDataset])
+        # Create Results Directory
+        if not os.path.exists(f"../results/{activeDataset}"):
+            os.makedirs(f"../results/{activeDataset}")
+        # Test Algorithms
+        testHillClimbing(data)
+        testSimulatedAnnealing(data)
+        testLocalSearch(data)
+        testRandomRestartsLS(data)
+        testIteratedLocalSearch(data)
+        testTabuSearch(data)
 
-    # Test Hill Climbing
-    testHillClimbing(data)
-
-    # Test Simulated Annealing
-    testSimulatedAnnealing(data)
-
-    # Test Local Search
-    testLocalSearch(data)
-
-    # Test Random Restarts LS
-    testRandomRestartsLS(data)
-
-    # Test Iterated Local Search
-    testIteratedLocalSearch(data)
-
-    # Test Tabu Search
-    testTabuSearch(data)
+    print("\nDone")
