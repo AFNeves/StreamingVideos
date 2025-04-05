@@ -67,22 +67,23 @@ def testLocalSearch(dataTable):
                         end = time.time()
                         f.write(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)) + "\n")
 
-# LocalSearchRandomRestarts Test Runs
-def testLocalSearchRR(dataTable):
-    print("\nTesting Local Search w/ Random Restarts")
-    for flag in firstAccept:
-        print("\nFirst Accept: " + str(flag))
-        for iteration in iterations:
-            print("\nIterations: " + str(iteration))
-            for neighbor in neighbors:
-                print("\nNumber of Neighbors: " + str(neighbor))
-                for restarts in num_restarts:
-                    print("\nNumber of Restarts: " + str(restarts))
-                    for n in range(1, 6):
-                        start = time.time()
-                        best_solution = local_search_random_restart(dataTable, restarts, iteration, neighbor, flag)
-                        end = time.time()
-                        print(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)))
+# RandomRestartsLS Test Runs
+def testRandomRestartsLS(dataTable):
+    with open(f"../results/randomRestartsLS_{activeDataset}.txt", "w") as f:
+        f.write("Testing Random Restarts LS\n")
+        for flag in firstAccept:
+            for iteration in iterations:
+                for neighbor in neighbors:
+                    for restarts in num_restarts:
+                        f.write("\nFirst Accept: " + str(flag))
+                        f.write("\nIterations: " + str(iteration))
+                        f.write("\nNumber of Neighbors: " + str(neighbor))
+                        f.write("\nNumber of Restarts: " + str(restarts) + "\n")
+                        for n in range(1, 6):
+                            start = time.time()
+                            best_solution = local_search_random_restart(dataTable, restarts, iteration, neighbor, flag)
+                            end = time.time()
+                            f.write(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)) + "\n")
 
 # IteratedLocalSearch Test Runs
 def testIteratedLocalSearch(dataTable, initialSolution):
@@ -126,3 +127,6 @@ if __name__ == '__main__':
 
     # Test Local Search
     testLocalSearch(data)
+
+    # Test Random Restarts LS
+    testRandomRestartsLS(data)
