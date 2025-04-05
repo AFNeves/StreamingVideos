@@ -14,15 +14,15 @@ datasets = ["../data/me_at_the_zoo.in",
 activeDataset = 0
 
 # Testing Parameters
-iterations = [100, 1000, 5000, 10000]
-ils_iterations = [10, 50, 100]
-neighbors = [5, 10, 15]
-alphas = [0.99, 0.95, 0.9]
-initial_temps = [100, 200, 300]
-stopping_temps = [10, 20, 30]
-num_restarts = [10, 15, 20]
-perturbations = [3, 5, 7]
-tabu_sizes = [5, 10, 15]
+iterations = [500, 5000, 25000, 50000]
+ils_iterations = [25, 100, 250]
+neighbors = [10, 25, 50]
+alphas = [0.999, 0.995, 0.99]
+initial_temps = [500, 1000, 2000]
+stopping_temps = [50, 100, 200]
+num_restarts = [25, 50, 100]
+perturbations = [5, 10, 15]
+tabu_sizes = [15, 30, 50]
 firstAccept = [True, False]
 
 # HillClimbing Test Runs
