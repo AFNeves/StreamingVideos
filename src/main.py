@@ -26,18 +26,27 @@ firstAccept = [True, False]
 
 # HillClimbing Test Runs
 def testHillClimbing(dataTable):
+    doneRuns = 0
+    totalRuns = len(neighbors) * 5
+    print("\nHill Climbing")
     with open(f"../results/hillClimbing_{activeDataset}.txt", "w") as f:
         f.write("Testing Hill Climbing\n")
         for neighbor in neighbors:
             f.write("\nNumber of Neighbors: " + str(neighbor) + "\n")
+            print(int((doneRuns / totalRuns) * 100), end=" ")
+            doneRuns += 5
             for n in range(1, 6):
                 start = time.time()
                 best_solution = hillClimbing(dataTable, createRandomSolution(dataTable), neighbor)
                 end = time.time()
                 f.write(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)) + "\n")
+    print(100)
 
 # SimulatedAnnealing Test Runs
 def testSimulatedAnnealing(dataTable):
+    doneRuns = 0
+    totalRuns = len(alphas) * len(initial_temps) * len(stopping_temps) * 5
+    print("\nSimulated Annealing")
     with open(f"../results/simulatedAnnealing_{activeDataset}.txt", "w") as f:
         f.write("Testing Simulated Annealing\n")
         for alpha in alphas:
@@ -46,14 +55,20 @@ def testSimulatedAnnealing(dataTable):
                     f.write("\nAlpha: " + str(alpha))
                     f.write("\nInitial Temperature: " + str(initial_temp))
                     f.write("\nStopping Temperature: " + str(stopping_temp) + "\n")
+                    print(int((doneRuns / totalRuns) * 100), end=" ")
+                    doneRuns += 5
                     for n in range(1, 6):
                         start = time.time()
                         best_solution = simulatedAnnealing(dataTable, createRandomSolution(dataTable), initial_temp, alpha, stopping_temp)
                         end = time.time()
                         f.write(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)) + "\n")
+    print(100)
 
 # LocalSearch Test Runs
 def testLocalSearch(dataTable):
+    doneRuns = 0
+    totalRuns = len(firstAccept) * len(iterations) * len(neighbors) * 5
+    print("\nLocal Search")
     with open(f"../results/localSearch_{activeDataset}.txt", "w") as f:
         f.write("Testing Local Search\n")
         for flag in firstAccept:
@@ -62,14 +77,20 @@ def testLocalSearch(dataTable):
                     f.write("\nFirst Accept: " + str(flag))
                     f.write("\nIterations: " + str(iteration))
                     f.write("\nNumber of Neighbors: " + str(neighbor) + "\n")
+                    print(int((doneRuns / totalRuns) * 100), end=" ")
+                    doneRuns += 5
                     for n in range(1, 6):
                         start = time.time()
                         best_solution = local_search(dataTable, createRandomSolution(dataTable), iteration, neighbor, flag)
                         end = time.time()
                         f.write(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)) + "\n")
+    print(100)
 
 # RandomRestartsLS Test Runs
 def testRandomRestartsLS(dataTable):
+    doneRuns = 0
+    totalRuns = len(firstAccept) * len(iterations) * len(neighbors) * len(num_restarts) * 5
+    print("\nRandom Restarts LS")
     with open(f"../results/randomRestartsLS_{activeDataset}.txt", "w") as f:
         f.write("Testing Random Restarts LS\n")
         for flag in firstAccept:
@@ -80,14 +101,20 @@ def testRandomRestartsLS(dataTable):
                         f.write("\nIterations: " + str(iteration))
                         f.write("\nNumber of Neighbors: " + str(neighbor))
                         f.write("\nNumber of Restarts: " + str(restarts) + "\n")
+                        print(int((doneRuns / totalRuns) * 100), end=" ")
+                        doneRuns += 5
                         for n in range(1, 6):
                             start = time.time()
                             best_solution = local_search_random_restart(dataTable, restarts, iteration, neighbor, flag)
                             end = time.time()
                             f.write(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)) + "\n")
+    print(100)
 
 # IteratedLocalSearch Test Runs
 def testIteratedLocalSearch(dataTable):
+    doneRuns = 0
+    totalRuns = len(iterations) * len(ils_iterations) * len(neighbors) * len(perturbations) * 5
+    print("\nIterated Local Search")
     with open(f"../results/iteratedLS_{activeDataset}.txt", "w") as f:
         f.write("Testing Iterated Local Search\n")
         for ls_iteration in iterations:
@@ -98,14 +125,20 @@ def testIteratedLocalSearch(dataTable):
                         f.write("\nILS Iterations: " + str(ils_iteration))
                         f.write("\nNumber of Neighbors: " + str(neighbor))
                         f.write("\nNumber of Perturbations: " + str(perturbation) + "\n")
+                        print(int((doneRuns / totalRuns) * 100), end=" ")
+                        doneRuns += 5
                         for n in range(1, 6):
                             start = time.time()
                             best_solution = iterated_local_search(dataTable, createRandomSolution(dataTable), ls_iteration, ils_iteration, neighbor, perturbation)
                             end = time.time()
                             f.write(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)) + "\n")
+    print(100)
 
 # TabuSearch Test Runs
 def testTabuSearch(dataTable):
+    doneRuns = 0
+    totalRuns = len(iterations) * len(tabu_sizes) * len(neighbors) * 5
+    print("\nTabu Search")
     with open(f"../results/tabuSearch_{activeDataset}.txt", "w") as f:
         f.write("Testing Tabu Search\n")
         for iteration in iterations:
@@ -114,11 +147,14 @@ def testTabuSearch(dataTable):
                     f.write("\nIterations: " + str(iteration))
                     f.write("\nTabu List Size: " + str(tabu_size))
                     f.write("\nNumber of Neighbors: " + str(neighbor) + "\n")
+                    print(int((doneRuns / totalRuns) * 100), end=" ")
+                    doneRuns += 5
                     for n in range(1, 6):
                         start = time.time()
                         best_solution = tabu_search(dataTable, createRandomSolution(dataTable), iteration, tabu_size, neighbor)
                         end = time.time()
                         f.write(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)) + "\n")
+    print(100)
 
 if __name__ == '__main__':
     # Create Testing Directory
@@ -128,5 +164,20 @@ if __name__ == '__main__':
     # Load Dataset
     data = read_dataset(datasets[activeDataset])
 
+    # Test Hill Climbing
+    testHillClimbing(data)
+
+    # Test Simulated Annealing
+    testSimulatedAnnealing(data)
+
+    # Test Local Search
+    testLocalSearch(data)
+
+    # Test Random Restarts LS
+    testRandomRestartsLS(data)
+
     # Test Iterated Local Search
+    testIteratedLocalSearch(data)
+
+    # Test Tabu Search
     testTabuSearch(data)
