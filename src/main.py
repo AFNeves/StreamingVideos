@@ -14,6 +14,7 @@ activeDataset = 0
 
 # Testing Parameters
 iterations = [100, 1000, 5000, 10000]
+ils_iterations = [10, 50, 100]
 neighbors = [5, 10, 15]
 alphas = [0.99, 0.95, 0.9]
 initial_temps = [100, 200, 300]
@@ -86,21 +87,22 @@ def testRandomRestartsLS(dataTable):
                             f.write(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)) + "\n")
 
 # IteratedLocalSearch Test Runs
-def testIteratedLocalSearch(dataTable, initialSolution):
-    print("\nTesting Iterated Local Search")
-    for ils_iteration in [i // 5 for i in iterations]:
-        print("\nILS Iterations: " + str(ils_iteration))
+def testIteratedLocalSearch(dataTable):
+    with open(f"../results/iteratedLS_{activeDataset}.txt", "w") as f:
+        f.write("Testing Iterated Local Search\n")
         for ls_iteration in iterations:
-            print("\nLS Iterations: " + str(ls_iteration))
-            for neighbor in neighbors:
-                print("\nNumber of Neighbors: " + str(neighbor))
-                for perturbation in perturbations:
-                    print("\nNumber of Perturbations: " + str(perturbation))
-                    for n in range(1, 6):
-                        start = time.time()
-                        best_solution = iterated_local_search(dataTable, initialSolution, ls_iteration, ils_iteration, neighbor, perturbation)
-                        end = time.time()
-                        print(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)))
+            for ils_iteration in ils_iterations:
+                for neighbor in neighbors:
+                    for perturbation in perturbations:
+                        f.write("\nLS Iterations: " + str(ls_iteration))
+                        f.write("\nILS Iterations: " + str(ils_iteration))
+                        f.write("\nNumber of Neighbors: " + str(neighbor))
+                        f.write("\nNumber of Perturbations: " + str(perturbation) + "\n")
+                        for n in range(1, 6):
+                            start = time.time()
+                            best_solution = iterated_local_search(dataTable, createRandomSolution(dataTable), ls_iteration, ils_iteration, neighbor, perturbation)
+                            end = time.time()
+                            f.write(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)) + "\n")
 
 # TabuSearch Test Runs
 def testTabuSearch(dataTable, initialSolution):
@@ -125,8 +127,5 @@ if __name__ == '__main__':
     # Load Dataset
     data = read_dataset(datasets[activeDataset])
 
-    # Test Local Search
-    testLocalSearch(data)
-
-    # Test Random Restarts LS
-    testRandomRestartsLS(data)
+    # Test Iterated Local Search
+    testIteratedLocalSearch(data)
