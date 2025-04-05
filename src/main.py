@@ -1,105 +1,125 @@
-import os
 import time
 
 from IO import *
 from utils import *
 from algorithms import *
 
+# Active Dataset
+dataset = None
+
+# Testing Parameters
+iterations = [100, 1000, 5000, 10000]
+neighbors = [5, 10, 15]
+alphas = [0.99, 0.95, 0.9]
+initial_temps = [100, 200, 300]
+stopping_temps = [10, 20, 30]
+num_restarts = [1, 5, 10]
+perturbations = [1, 3, 5]
+tabu_sizes = [5, 10, 15]
+firstAccept = [True, False]
+
+# HillClimbing Test Runs
+def testHillClimbing(dataTable, initialSolution):
+    print("\nTesting Hill Climbing")
+    for neighbor in neighbors:
+        print("\nNumber of Neighbors: " + str(neighbor))
+        for n in range(1, 6):
+            start = time.time()
+            best_solution = hillClimbing(dataTable, initialSolution, neighbor)
+            end = time.time()
+            print(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)))
+
+# SimulatedAnnealing Test Runs
+def testSimulatedAnnealing(dataTable, initialSolution):
+    print("\nTesting Simulated Annealing")
+    for initial_temp in initial_temps:
+        print("\nInitial Temperature: " + str(initial_temp))
+        for alpha in alphas:
+            print("\nAlpha: " + str(alpha))
+            for stopping_temp in stopping_temps:
+                print("\nStopping Temperature: " + str(stopping_temp))
+                for n in range(1, 6):
+                    start = time.time()
+                    best_solution = simulatedAnnealing(dataTable, initialSolution, initial_temp, alpha, stopping_temp)
+                    end = time.time()
+                    print(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)))
+
+# LocalSearch Test Runs
+def testLocalSearch(dataTable, initialSolution):
+    print("\nTesting Local Search")
+    for flag in firstAccept:
+        print("\nFirst Accept: " + str(flag))
+        for iteration in iterations:
+            print("\nIterations: " + str(iteration))
+            for neighbor in neighbors:
+                print("\nNumber of Neighbors: " + str(neighbor))
+                for n in range(1, 6):
+                    start = time.time()
+                    best_solution = local_search(dataTable, initialSolution, iteration, neighbor, flag)
+                    end = time.time()
+                    print(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)))
+
+# LocalSearchRandomRestarts Test Runs
+def testLocalSearchRR(dataTable):
+    print("\nTesting Local Search w/ Random Restarts")
+    for flag in firstAccept:
+        print("\nFirst Accept: " + str(flag))
+        for iteration in iterations:
+            print("\nIterations: " + str(iteration))
+            for neighbor in neighbors:
+                print("\nNumber of Neighbors: " + str(neighbor))
+                for restarts in num_restarts:
+                    print("\nNumber of Restarts: " + str(restarts))
+                    for n in range(1, 6):
+                        start = time.time()
+                        best_solution = local_search_random_restart(dataTable, restarts, iteration, neighbor, flag)
+                        end = time.time()
+                        print(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)))
+
+# IteratedLocalSearch Test Runs
+def testIteratedLocalSearch(dataTable, initialSolution):
+    print("\nTesting Iterated Local Search")
+    for ils_iteration in [i // 5 for i in iterations]:
+        print("\nILS Iterations: " + str(ils_iteration))
+        for ls_iteration in iterations:
+            print("\nLS Iterations: " + str(ls_iteration))
+            for neighbor in neighbors:
+                print("\nNumber of Neighbors: " + str(neighbor))
+                for perturbation in perturbations:
+                    print("\nNumber of Perturbations: " + str(perturbation))
+                    for n in range(1, 6):
+                        start = time.time()
+                        best_solution = iterated_local_search(dataTable, initialSolution, ls_iteration, ils_iteration, neighbor, perturbation)
+                        end = time.time()
+                        print(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)))
+
+# TabuSearch Test Runs
+def testTabuSearch(dataTable, initialSolution):
+    print("\nTesting Tabu Search")
+    for iteration in iterations:
+        print("\nIterations: " + str(iteration))
+        for tabu_size in tabu_sizes:
+            print("\nTabu List Size: " + str(tabu_size))
+            for neighbor in neighbors:
+                print("\nNumber of Neighbors: " + str(neighbor))
+                for n in range(1, 6):
+                    start = time.time()
+                    best_solution = tabu_search(dataTable, initialSolution, iteration, tabu_size, neighbor)
+                    end = time.time()
+                    print(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)))
+
 if __name__ == '__main__':
-    # Start the GUI
-    # interface.window.mainloop()
+    # Available Datasets
+    datasets = ["../data/me_at_the_zoo.in", "../data/videos_worth_spreading.in", "../data/trending_today.in", "../data/kittens.in"]
 
-    # ----- Starting Parameters -----
+    # Select Dataset
+    dataset = datasets[0]
 
-    # General Parameters
-    iterations = 1000
-    num_neighbors = 10
+    for data in datasets:
+        start = time.time()
+        graph = read_dataset(data)
+        end = time.time()
+        print("\nDataset: " + data)
+        print("Time to read dataset: " + str(round(end - start, 3)) + " seconds")
 
-    # Simulated Annealing
-    alpha = 0.99
-    initial_temp = 100
-    stopping_temp = 10
-
-    # LS w/ Random Restarts
-    num_restarts = 10
-
-    # Iterated Local Search
-    perturbation = 3
-
-    # Tabu Search
-    tabu_size = 10
-
-    # Read Dataset
-    graph = read_dataset("../data/me_at_the_zoo.in")
-
-    # Generate Initial Solution
-    initial_solution = createRandomSolution(graph)
-
-    # ----- Hill Climbing -----
-
-    start = time.time()
-
-    hill_climbing_best_solution = hillClimbing(graph, initial_solution, num_neighbors)
-
-    end = time.time()
-
-    print("Hill Climbing Score: " + str(evaluateSolution(graph, hill_climbing_best_solution)))
-    print("Hill Climbing Duration: " + str(round(end - start, 2)) + " seconds\n")
-
-    # ----- Simulated Annealing -----
-
-    start = time.time()
-
-    annealing_best_solution = simulatedAnnealing(graph, initial_solution, initial_temp, alpha, stopping_temp)
-
-    end = time.time()
-
-    print("Simulated Annealing Score: " + str(evaluateSolution(graph, annealing_best_solution)))
-    print("Simulated Annealing Duration: " + str(round(end - start, 2)) + " seconds\n")
-
-    # ----- Local Search -----
-
-    start = time.time()
-
-    local_search_best_solution = local_search(graph, initial_solution, iterations, num_neighbors)
-
-    end = time.time()
-
-    print("Local Search Score: " + str(evaluateSolution(graph, local_search_best_solution)))
-    print("Local Search Duration: " + str(round(end - start, 2)) + " seconds\n")
-
-    # ----- Local Search -----
-
-    start = time.time()
-
-    ls_rr_best_solution = local_search_random_restart(graph, num_restarts, iterations, num_neighbors)
-
-    end = time.time()
-
-    print("LS w/ Random Restarts Score: " + str(evaluateSolution(graph, ls_rr_best_solution)))
-    print("LS w/ Random Restarts Duration: " + str(round(end - start, 2)) + " seconds\n")
-
-    # ----- Iterated Local Search -----
-
-    start = time.time()
-
-    ils_best_solution = iterated_local_search(graph, initial_solution, iterations, iterations, num_neighbors, perturbation)
-
-    end = time.time()
-
-    print("Iterated Local Search Score: " + str(evaluateSolution(graph, ils_best_solution)))
-    print("Iterated Local Search Duration: " + str(round(end - start, 2)) + " seconds\n")
-
-    # ----- Tabu Search -----
-
-    start = time.time()
-
-    tabu_best_solution = tabu_search(graph, initial_solution, iterations, tabu_size, num_neighbors)
-
-    end = time.time()
-
-    print("Tabu Search Score: " + str(evaluateSolution(graph, tabu_best_solution)))
-    print("Tabu Search Duration: " + str(round(end - start, 2)) + " seconds\n")
-
-    print("Outputting best solution to file...")
-    write_output("solution.txt", tabu_best_solution)
+    print("\nDone reading dataset")
