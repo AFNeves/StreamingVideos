@@ -1,5 +1,3 @@
-Testing Hill Climbing
-
 Number of Neighbors: 5
 1 88852 0.001
 2 68584 0.001
@@ -21,12 +19,12 @@ Number of Neighbors: 15
 4 121961 0.021
 5 43495 0.003
 
-Number of Neighbors: 10
-1 89204 0.009
-2 120107 0.003
-3 43260 0.001
-4 54143 0.007
-5 121250 0.001
+Number of Neighbors: 20
+1 158626 0.033
+2 103017 0.004
+3 118220 0.031
+4 147630 0.036
+5 143472 0.014
 
 Number of Neighbors: 25
 1 89972 0.02
