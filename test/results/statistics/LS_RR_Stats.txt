@@ -1,0 +1,584 @@
+Random Restarts LS Results Summary
+----------------------------------
+
+Parameters: First Accept: False, Iterations: 100, Number of Neighbors: 5, Number of Restarts: 10
+    Evaluation Scores -> Average: 127389.40, Std Dev: 23749.80, Worst (min): 94006.00, Best (max): 156680.00
+    Runtimes (s)      -> Average: 0.013, Std Dev: 0.002
+
+Parameters: First Accept: False, Iterations: 100, Number of Neighbors: 5, Number of Restarts: 15
+    Evaluation Scores -> Average: 151467.00, Std Dev: 21755.11, Worst (min): 127725.00, Best (max): 177655.00
+    Runtimes (s)      -> Average: 0.019, Std Dev: 0.003
+
+Parameters: First Accept: False, Iterations: 100, Number of Neighbors: 5, Number of Restarts: 20
+    Evaluation Scores -> Average: 142022.40, Std Dev: 19703.46, Worst (min): 111809.00, Best (max): 159590.00
+    Runtimes (s)      -> Average: 0.023, Std Dev: 0.001
+
+Parameters: First Accept: False, Iterations: 100, Number of Neighbors: 10, Number of Restarts: 10
+    Evaluation Scores -> Average: 144497.00, Std Dev: 23021.29, Worst (min): 122945.00, Best (max): 176804.00
+    Runtimes (s)      -> Average: 0.038, Std Dev: 0.008
+
+Parameters: First Accept: False, Iterations: 100, Number of Neighbors: 10, Number of Restarts: 15
+    Evaluation Scores -> Average: 157907.80, Std Dev: 28796.04, Worst (min): 134555.00, Best (max): 199437.00
+    Runtimes (s)      -> Average: 0.060, Std Dev: 0.007
+
+Parameters: First Accept: False, Iterations: 100, Number of Neighbors: 10, Number of Restarts: 20
+    Evaluation Scores -> Average: 172134.40, Std Dev: 10809.02, Worst (min): 161177.00, Best (max): 185710.00
+    Runtimes (s)      -> Average: 0.077, Std Dev: 0.017
+
+Parameters: First Accept: False, Iterations: 100, Number of Neighbors: 15, Number of Restarts: 10
+    Evaluation Scores -> Average: 186663.00, Std Dev: 16855.47, Worst (min): 167376.00, Best (max): 208241.00
+    Runtimes (s)      -> Average: 0.097, Std Dev: 0.018
+
+Parameters: First Accept: False, Iterations: 100, Number of Neighbors: 15, Number of Restarts: 15
+    Evaluation Scores -> Average: 183573.60, Std Dev: 29834.58, Worst (min): 149670.00, Best (max): 216791.00
+    Runtimes (s)      -> Average: 0.124, Std Dev: 0.016
+
+Parameters: First Accept: False, Iterations: 100, Number of Neighbors: 15, Number of Restarts: 20
+    Evaluation Scores -> Average: 194420.20, Std Dev: 45415.24, Worst (min): 155329.00, Best (max): 244328.00
+    Runtimes (s)      -> Average: 0.178, Std Dev: 0.035
+
+Parameters: First Accept: False, Iterations: 500, Number of Neighbors: 10, Number of Restarts: 25
+    Evaluation Scores -> Average: 177392.60, Std Dev: 25873.44, Worst (min): 149456.00, Best (max): 217805.00
+    Runtimes (s)      -> Average: 0.102, Std Dev: 0.020
+
+Parameters: First Accept: False, Iterations: 500, Number of Neighbors: 10, Number of Restarts: 50
+    Evaluation Scores -> Average: 187731.80, Std Dev: 12225.82, Worst (min): 181143.00, Best (max): 209412.00
+    Runtimes (s)      -> Average: 0.204, Std Dev: 0.014
+
+Parameters: First Accept: False, Iterations: 500, Number of Neighbors: 10, Number of Restarts: 100
+    Evaluation Scores -> Average: 177244.40, Std Dev: 12636.60, Worst (min): 167280.00, Best (max): 198861.00
+    Runtimes (s)      -> Average: 0.390, Std Dev: 0.013
+
+Parameters: First Accept: False, Iterations: 500, Number of Neighbors: 25, Number of Restarts: 25
+    Evaluation Scores -> Average: 243299.00, Std Dev: 16887.21, Worst (min): 217884.00, Best (max): 258568.00
+    Runtimes (s)      -> Average: 0.741, Std Dev: 0.086
+
+Parameters: First Accept: False, Iterations: 500, Number of Neighbors: 25, Number of Restarts: 50
+    Evaluation Scores -> Average: 251299.20, Std Dev: 21122.88, Worst (min): 216983.00, Best (max): 271993.00
+    Runtimes (s)      -> Average: 1.490, Std Dev: 0.098
+
+Parameters: First Accept: False, Iterations: 500, Number of Neighbors: 25, Number of Restarts: 100
+    Evaluation Scores -> Average: 273796.00, Std Dev: 21731.75, Worst (min): 254916.00, Best (max): 299352.00
+    Runtimes (s)      -> Average: 2.810, Std Dev: 0.157
+
+Parameters: First Accept: False, Iterations: 500, Number of Neighbors: 50, Number of Restarts: 25
+    Evaluation Scores -> Average: 278663.40, Std Dev: 8176.80, Worst (min): 267717.00, Best (max): 287108.00
+    Runtimes (s)      -> Average: 2.558, Std Dev: 0.131
+
+Parameters: First Accept: False, Iterations: 500, Number of Neighbors: 50, Number of Restarts: 50
+    Evaluation Scores -> Average: 295076.00, Std Dev: 5425.99, Worst (min): 287725.00, Best (max): 301526.00
+    Runtimes (s)      -> Average: 5.322, Std Dev: 0.101
+
+Parameters: First Accept: False, Iterations: 500, Number of Neighbors: 50, Number of Restarts: 100
+    Evaluation Scores -> Average: 307675.60, Std Dev: 21130.02, Worst (min): 284677.00, Best (max): 339433.00
+    Runtimes (s)      -> Average: 10.709, Std Dev: 0.225
+
+Parameters: First Accept: False, Iterations: 1000, Number of Neighbors: 5, Number of Restarts: 10
+    Evaluation Scores -> Average: 139112.80, Std Dev: 22030.31, Worst (min): 106687.00, Best (max): 168410.00
+    Runtimes (s)      -> Average: 0.011, Std Dev: 0.001
+
+Parameters: First Accept: False, Iterations: 1000, Number of Neighbors: 5, Number of Restarts: 15
+    Evaluation Scores -> Average: 129362.60, Std Dev: 23888.47, Worst (min): 94886.00, Best (max): 156815.00
+    Runtimes (s)      -> Average: 0.018, Std Dev: 0.003
+
+Parameters: First Accept: False, Iterations: 1000, Number of Neighbors: 5, Number of Restarts: 20
+    Evaluation Scores -> Average: 147263.00, Std Dev: 28007.82, Worst (min): 104083.00, Best (max): 171386.00
+    Runtimes (s)      -> Average: 0.022, Std Dev: 0.003
+
+Parameters: First Accept: False, Iterations: 1000, Number of Neighbors: 10, Number of Restarts: 10
+    Evaluation Scores -> Average: 131241.80, Std Dev: 11903.36, Worst (min): 114442.00, Best (max): 145339.00
+    Runtimes (s)      -> Average: 0.038, Std Dev: 0.006
+
+Parameters: First Accept: False, Iterations: 1000, Number of Neighbors: 10, Number of Restarts: 15
+    Evaluation Scores -> Average: 180722.20, Std Dev: 13301.39, Worst (min): 165454.00, Best (max): 199194.00
+    Runtimes (s)      -> Average: 0.052, Std Dev: 0.008
+
+Parameters: First Accept: False, Iterations: 1000, Number of Neighbors: 10, Number of Restarts: 20
+    Evaluation Scores -> Average: 177443.20, Std Dev: 24114.89, Worst (min): 146071.00, Best (max): 205386.00
+    Runtimes (s)      -> Average: 0.072, Std Dev: 0.008
+
+Parameters: First Accept: False, Iterations: 1000, Number of Neighbors: 15, Number of Restarts: 10
+    Evaluation Scores -> Average: 204220.60, Std Dev: 23541.65, Worst (min): 187543.00, Best (max): 245143.00
+    Runtimes (s)      -> Average: 0.108, Std Dev: 0.025
+
+Parameters: First Accept: False, Iterations: 1000, Number of Neighbors: 15, Number of Restarts: 15
+    Evaluation Scores -> Average: 190138.00, Std Dev: 22426.67, Worst (min): 157250.00, Best (max): 216026.00
+    Runtimes (s)      -> Average: 0.120, Std Dev: 0.026
+
+Parameters: First Accept: False, Iterations: 1000, Number of Neighbors: 15, Number of Restarts: 20
+    Evaluation Scores -> Average: 191214.00, Std Dev: 18299.76, Worst (min): 169151.00, Best (max): 212169.00
+    Runtimes (s)      -> Average: 0.183, Std Dev: 0.036
+
+Parameters: First Accept: False, Iterations: 5000, Number of Neighbors: 5, Number of Restarts: 10
+    Evaluation Scores -> Average: 121461.40, Std Dev: 22885.98, Worst (min): 90609.00, Best (max): 149099.00
+    Runtimes (s)      -> Average: 0.012, Std Dev: 0.002
+
+Parameters: First Accept: False, Iterations: 5000, Number of Neighbors: 5, Number of Restarts: 15
+    Evaluation Scores -> Average: 126572.00, Std Dev: 17095.63, Worst (min): 109458.00, Best (max): 152615.00
+    Runtimes (s)      -> Average: 0.015, Std Dev: 0.004
+
+Parameters: First Accept: False, Iterations: 5000, Number of Neighbors: 5, Number of Restarts: 20
+    Evaluation Scores -> Average: 126956.40, Std Dev: 12905.06, Worst (min): 112246.00, Best (max): 147736.00
+    Runtimes (s)      -> Average: 0.025, Std Dev: 0.004
+
+Parameters: First Accept: False, Iterations: 5000, Number of Neighbors: 10, Number of Restarts: 10
+    Evaluation Scores -> Average: 118383.80, Std Dev: 24098.33, Worst (min): 77959.00, Best (max): 142368.00
+    Runtimes (s)      -> Average: 0.031, Std Dev: 0.005
+
+Parameters: First Accept: False, Iterations: 5000, Number of Neighbors: 10, Number of Restarts: 15
+    Evaluation Scores -> Average: 150543.20, Std Dev: 14955.73, Worst (min): 128997.00, Best (max): 169720.00
+    Runtimes (s)      -> Average: 0.053, Std Dev: 0.006
+
+Parameters: First Accept: False, Iterations: 5000, Number of Neighbors: 10, Number of Restarts: 20
+    Evaluation Scores -> Average: 167088.00, Std Dev: 25476.96, Worst (min): 146267.00, Best (max): 195755.00
+    Runtimes (s)      -> Average: 0.073, Std Dev: 0.010
+
+Parameters: First Accept: False, Iterations: 5000, Number of Neighbors: 10, Number of Restarts: 25
+    Evaluation Scores -> Average: 168252.00, Std Dev: 36721.28, Worst (min): 142580.00, Best (max): 232462.00
+    Runtimes (s)      -> Average: 0.090, Std Dev: 0.017
+
+Parameters: First Accept: False, Iterations: 5000, Number of Neighbors: 10, Number of Restarts: 50
+    Evaluation Scores -> Average: 174659.40, Std Dev: 23951.94, Worst (min): 143083.00, Best (max): 200206.00
+    Runtimes (s)      -> Average: 0.203, Std Dev: 0.020
+
+Parameters: First Accept: False, Iterations: 5000, Number of Neighbors: 10, Number of Restarts: 100
+    Evaluation Scores -> Average: 185684.40, Std Dev: 23982.87, Worst (min): 157860.00, Best (max): 221941.00
+    Runtimes (s)      -> Average: 0.378, Std Dev: 0.046
+
+Parameters: First Accept: False, Iterations: 5000, Number of Neighbors: 15, Number of Restarts: 10
+    Evaluation Scores -> Average: 167143.00, Std Dev: 26789.92, Worst (min): 129357.00, Best (max): 191333.00
+    Runtimes (s)      -> Average: 0.090, Std Dev: 0.019
+
+Parameters: First Accept: False, Iterations: 5000, Number of Neighbors: 15, Number of Restarts: 15
+    Evaluation Scores -> Average: 183111.80, Std Dev: 18036.90, Worst (min): 161646.00, Best (max): 206974.00
+    Runtimes (s)      -> Average: 0.153, Std Dev: 0.033
+
+Parameters: First Accept: False, Iterations: 5000, Number of Neighbors: 15, Number of Restarts: 20
+    Evaluation Scores -> Average: 200257.80, Std Dev: 27385.79, Worst (min): 158383.00, Best (max): 226984.00
+    Runtimes (s)      -> Average: 0.218, Std Dev: 0.024
+
+Parameters: First Accept: False, Iterations: 5000, Number of Neighbors: 25, Number of Restarts: 25
+    Evaluation Scores -> Average: 243945.00, Std Dev: 6385.98, Worst (min): 238501.00, Best (max): 254342.00
+    Runtimes (s)      -> Average: 0.738, Std Dev: 0.031
+
+Parameters: First Accept: False, Iterations: 5000, Number of Neighbors: 25, Number of Restarts: 50
+    Evaluation Scores -> Average: 246760.40, Std Dev: 21767.13, Worst (min): 225618.00, Best (max): 269169.00
+    Runtimes (s)      -> Average: 1.371, Std Dev: 0.138
+
+Parameters: First Accept: False, Iterations: 5000, Number of Neighbors: 25, Number of Restarts: 100
+    Evaluation Scores -> Average: 273581.40, Std Dev: 6984.15, Worst (min): 265262.00, Best (max): 281210.00
+    Runtimes (s)      -> Average: 2.930, Std Dev: 0.163
+
+Parameters: First Accept: False, Iterations: 5000, Number of Neighbors: 50, Number of Restarts: 25
+    Evaluation Scores -> Average: 305608.00, Std Dev: 18616.31, Worst (min): 284817.00, Best (max): 325145.00
+    Runtimes (s)      -> Average: 2.677, Std Dev: 0.080
+
+Parameters: First Accept: False, Iterations: 5000, Number of Neighbors: 50, Number of Restarts: 50
+    Evaluation Scores -> Average: 301776.40, Std Dev: 12417.45, Worst (min): 287463.00, Best (max): 320513.00
+    Runtimes (s)      -> Average: 5.223, Std Dev: 0.082
+
+Parameters: First Accept: False, Iterations: 5000, Number of Neighbors: 50, Number of Restarts: 100
+    Evaluation Scores -> Average: 307333.80, Std Dev: 3082.33, Worst (min): 303769.00, Best (max): 312001.00
+    Runtimes (s)      -> Average: 10.802, Std Dev: 0.398
+
+Parameters: First Accept: False, Iterations: 10000, Number of Neighbors: 5, Number of Restarts: 10
+    Evaluation Scores -> Average: 122580.20, Std Dev: 12139.83, Worst (min): 109239.00, Best (max): 137789.00
+    Runtimes (s)      -> Average: 0.010, Std Dev: 0.003
+
+Parameters: First Accept: False, Iterations: 10000, Number of Neighbors: 5, Number of Restarts: 15
+    Evaluation Scores -> Average: 154481.40, Std Dev: 26390.96, Worst (min): 128705.00, Best (max): 194231.00
+    Runtimes (s)      -> Average: 0.017, Std Dev: 0.003
+
+Parameters: First Accept: False, Iterations: 10000, Number of Neighbors: 5, Number of Restarts: 20
+    Evaluation Scores -> Average: 141102.80, Std Dev: 16732.32, Worst (min): 120147.00, Best (max): 160132.00
+    Runtimes (s)      -> Average: 0.022, Std Dev: 0.003
+
+Parameters: First Accept: False, Iterations: 10000, Number of Neighbors: 10, Number of Restarts: 10
+    Evaluation Scores -> Average: 141936.40, Std Dev: 19660.02, Worst (min): 126134.00, Best (max): 175905.00
+    Runtimes (s)      -> Average: 0.042, Std Dev: 0.004
+
+Parameters: First Accept: False, Iterations: 10000, Number of Neighbors: 10, Number of Restarts: 15
+    Evaluation Scores -> Average: 176071.80, Std Dev: 15432.94, Worst (min): 149131.00, Best (max): 187699.00
+    Runtimes (s)      -> Average: 0.052, Std Dev: 0.011
+
+Parameters: First Accept: False, Iterations: 10000, Number of Neighbors: 10, Number of Restarts: 20
+    Evaluation Scores -> Average: 163321.60, Std Dev: 16684.65, Worst (min): 147501.00, Best (max): 187942.00
+    Runtimes (s)      -> Average: 0.076, Std Dev: 0.014
+
+Parameters: First Accept: False, Iterations: 10000, Number of Neighbors: 15, Number of Restarts: 10
+    Evaluation Scores -> Average: 175802.40, Std Dev: 34459.06, Worst (min): 136153.00, Best (max): 218729.00
+    Runtimes (s)      -> Average: 0.092, Std Dev: 0.021
+
+Parameters: First Accept: False, Iterations: 10000, Number of Neighbors: 15, Number of Restarts: 15
+    Evaluation Scores -> Average: 185395.80, Std Dev: 25235.44, Worst (min): 161421.00, Best (max): 224479.00
+    Runtimes (s)      -> Average: 0.130, Std Dev: 0.015
+
+Parameters: First Accept: False, Iterations: 10000, Number of Neighbors: 15, Number of Restarts: 20
+    Evaluation Scores -> Average: 227773.80, Std Dev: 11228.88, Worst (min): 217633.00, Best (max): 244466.00
+    Runtimes (s)      -> Average: 0.204, Std Dev: 0.067
+
+Parameters: First Accept: False, Iterations: 25000, Number of Neighbors: 10, Number of Restarts: 25
+    Evaluation Scores -> Average: 158412.00, Std Dev: 14624.50, Worst (min): 144689.00, Best (max): 180863.00
+    Runtimes (s)      -> Average: 0.099, Std Dev: 0.015
+
+Parameters: First Accept: False, Iterations: 25000, Number of Neighbors: 10, Number of Restarts: 50
+    Evaluation Scores -> Average: 188131.60, Std Dev: 21337.31, Worst (min): 154311.00, Best (max): 206742.00
+    Runtimes (s)      -> Average: 0.208, Std Dev: 0.019
+
+Parameters: First Accept: False, Iterations: 25000, Number of Neighbors: 10, Number of Restarts: 100
+    Evaluation Scores -> Average: 187298.60, Std Dev: 11489.61, Worst (min): 174049.00, Best (max): 205109.00
+    Runtimes (s)      -> Average: 0.383, Std Dev: 0.035
+
+Parameters: First Accept: False, Iterations: 25000, Number of Neighbors: 25, Number of Restarts: 25
+    Evaluation Scores -> Average: 231569.60, Std Dev: 26924.61, Worst (min): 202897.00, Best (max): 260110.00
+    Runtimes (s)      -> Average: 0.669, Std Dev: 0.046
+
+Parameters: First Accept: False, Iterations: 25000, Number of Neighbors: 25, Number of Restarts: 50
+    Evaluation Scores -> Average: 260977.80, Std Dev: 28414.24, Worst (min): 237361.00, Best (max): 304225.00
+    Runtimes (s)      -> Average: 1.489, Std Dev: 0.070
+
+Parameters: First Accept: False, Iterations: 25000, Number of Neighbors: 25, Number of Restarts: 100
+    Evaluation Scores -> Average: 264871.80, Std Dev: 14632.23, Worst (min): 240060.00, Best (max): 278709.00
+    Runtimes (s)      -> Average: 2.868, Std Dev: 0.091
+
+Parameters: First Accept: False, Iterations: 25000, Number of Neighbors: 50, Number of Restarts: 25
+    Evaluation Scores -> Average: 313876.40, Std Dev: 29789.15, Worst (min): 274483.00, Best (max): 356891.00
+    Runtimes (s)      -> Average: 2.695, Std Dev: 0.227
+
+Parameters: First Accept: False, Iterations: 25000, Number of Neighbors: 50, Number of Restarts: 50
+    Evaluation Scores -> Average: 311854.60, Std Dev: 10721.42, Worst (min): 299965.00, Best (max): 323860.00
+    Runtimes (s)      -> Average: 5.410, Std Dev: 0.151
+
+Parameters: First Accept: False, Iterations: 25000, Number of Neighbors: 50, Number of Restarts: 100
+    Evaluation Scores -> Average: 310705.00, Std Dev: 10834.19, Worst (min): 297378.00, Best (max): 322515.00
+    Runtimes (s)      -> Average: 10.417, Std Dev: 0.256
+
+Parameters: First Accept: False, Iterations: 50000, Number of Neighbors: 10, Number of Restarts: 25
+    Evaluation Scores -> Average: 166070.40, Std Dev: 11642.34, Worst (min): 157040.00, Best (max): 185812.00
+    Runtimes (s)      -> Average: 0.096, Std Dev: 0.004
+
+Parameters: First Accept: False, Iterations: 50000, Number of Neighbors: 10, Number of Restarts: 50
+    Evaluation Scores -> Average: 180411.80, Std Dev: 14910.00, Worst (min): 158049.00, Best (max): 192875.00
+    Runtimes (s)      -> Average: 0.193, Std Dev: 0.025
+
+Parameters: First Accept: False, Iterations: 50000, Number of Neighbors: 10, Number of Restarts: 100
+    Evaluation Scores -> Average: 167944.00, Std Dev: 11643.71, Worst (min): 151540.00, Best (max): 184103.00
+    Runtimes (s)      -> Average: 0.403, Std Dev: 0.020
+
+Parameters: First Accept: False, Iterations: 50000, Number of Neighbors: 25, Number of Restarts: 25
+    Evaluation Scores -> Average: 249532.40, Std Dev: 8989.77, Worst (min): 240291.00, Best (max): 261709.00
+    Runtimes (s)      -> Average: 0.730, Std Dev: 0.017
+
+Parameters: First Accept: False, Iterations: 50000, Number of Neighbors: 25, Number of Restarts: 50
+    Evaluation Scores -> Average: 254859.00, Std Dev: 19714.14, Worst (min): 235455.00, Best (max): 278422.00
+    Runtimes (s)      -> Average: 1.406, Std Dev: 0.096
+
+Parameters: First Accept: False, Iterations: 50000, Number of Neighbors: 25, Number of Restarts: 100
+    Evaluation Scores -> Average: 260051.20, Std Dev: 18897.90, Worst (min): 241214.00, Best (max): 291673.00
+    Runtimes (s)      -> Average: 3.031, Std Dev: 0.142
+
+Parameters: First Accept: False, Iterations: 50000, Number of Neighbors: 50, Number of Restarts: 25
+    Evaluation Scores -> Average: 293594.20, Std Dev: 12455.60, Worst (min): 273960.00, Best (max): 307713.00
+    Runtimes (s)      -> Average: 2.664, Std Dev: 0.095
+
+Parameters: First Accept: False, Iterations: 50000, Number of Neighbors: 50, Number of Restarts: 50
+    Evaluation Scores -> Average: 309660.60, Std Dev: 11403.55, Worst (min): 291623.00, Best (max): 320392.00
+    Runtimes (s)      -> Average: 5.332, Std Dev: 0.198
+
+Parameters: First Accept: False, Iterations: 50000, Number of Neighbors: 50, Number of Restarts: 100
+    Evaluation Scores -> Average: 309245.40, Std Dev: 4233.67, Worst (min): 303774.00, Best (max): 314480.00
+    Runtimes (s)      -> Average: 10.483, Std Dev: 0.222
+
+Parameters: First Accept: True, Iterations: 100, Number of Neighbors: 5, Number of Restarts: 10
+    Evaluation Scores -> Average: 118447.40, Std Dev: 30743.76, Worst (min): 75600.00, Best (max): 157523.00
+    Runtimes (s)      -> Average: 0.005, Std Dev: 0.001
+
+Parameters: First Accept: True, Iterations: 100, Number of Neighbors: 5, Number of Restarts: 15
+    Evaluation Scores -> Average: 130434.60, Std Dev: 13282.52, Worst (min): 114151.00, Best (max): 146263.00
+    Runtimes (s)      -> Average: 0.008, Std Dev: 0.001
+
+Parameters: First Accept: True, Iterations: 100, Number of Neighbors: 5, Number of Restarts: 20
+    Evaluation Scores -> Average: 121851.60, Std Dev: 24389.49, Worst (min): 88487.00, Best (max): 148774.00
+    Runtimes (s)      -> Average: 0.012, Std Dev: 0.001
+
+Parameters: First Accept: True, Iterations: 100, Number of Neighbors: 10, Number of Restarts: 10
+    Evaluation Scores -> Average: 131875.40, Std Dev: 21322.92, Worst (min): 100990.00, Best (max): 156686.00
+    Runtimes (s)      -> Average: 0.010, Std Dev: 0.001
+
+Parameters: First Accept: True, Iterations: 100, Number of Neighbors: 10, Number of Restarts: 15
+    Evaluation Scores -> Average: 120615.20, Std Dev: 25727.93, Worst (min): 88472.00, Best (max): 157202.00
+    Runtimes (s)      -> Average: 0.014, Std Dev: 0.001
+
+Parameters: First Accept: True, Iterations: 100, Number of Neighbors: 10, Number of Restarts: 20
+    Evaluation Scores -> Average: 136778.20, Std Dev: 33263.10, Worst (min): 105788.00, Best (max): 175730.00
+    Runtimes (s)      -> Average: 0.019, Std Dev: 0.002
+
+Parameters: First Accept: True, Iterations: 100, Number of Neighbors: 15, Number of Restarts: 10
+    Evaluation Scores -> Average: 109383.40, Std Dev: 18498.31, Worst (min): 88850.00, Best (max): 129050.00
+    Runtimes (s)      -> Average: 0.012, Std Dev: 0.001
+
+Parameters: First Accept: True, Iterations: 100, Number of Neighbors: 15, Number of Restarts: 15
+    Evaluation Scores -> Average: 125059.20, Std Dev: 24023.18, Worst (min): 91967.00, Best (max): 149241.00
+    Runtimes (s)      -> Average: 0.019, Std Dev: 0.001
+
+Parameters: First Accept: True, Iterations: 100, Number of Neighbors: 15, Number of Restarts: 20
+    Evaluation Scores -> Average: 134810.20, Std Dev: 11521.13, Worst (min): 120777.00, Best (max): 149532.00
+    Runtimes (s)      -> Average: 0.023, Std Dev: 0.002
+
+Parameters: First Accept: True, Iterations: 500, Number of Neighbors: 10, Number of Restarts: 25
+    Evaluation Scores -> Average: 130513.80, Std Dev: 11780.78, Worst (min): 116660.00, Best (max): 146786.00
+    Runtimes (s)      -> Average: 0.023, Std Dev: 0.003
+
+Parameters: First Accept: True, Iterations: 500, Number of Neighbors: 10, Number of Restarts: 50
+    Evaluation Scores -> Average: 140411.80, Std Dev: 17359.37, Worst (min): 121276.00, Best (max): 158987.00
+    Runtimes (s)      -> Average: 0.050, Std Dev: 0.003
+
+Parameters: First Accept: True, Iterations: 500, Number of Neighbors: 10, Number of Restarts: 100
+    Evaluation Scores -> Average: 160042.40, Std Dev: 27935.47, Worst (min): 127737.00, Best (max): 202466.00
+    Runtimes (s)      -> Average: 0.093, Std Dev: 0.006
+
+Parameters: First Accept: True, Iterations: 500, Number of Neighbors: 25, Number of Restarts: 25
+    Evaluation Scores -> Average: 133289.40, Std Dev: 12220.42, Worst (min): 116530.00, Best (max): 147464.00
+    Runtimes (s)      -> Average: 0.055, Std Dev: 0.008
+
+Parameters: First Accept: True, Iterations: 500, Number of Neighbors: 25, Number of Restarts: 50
+    Evaluation Scores -> Average: 139189.40, Std Dev: 21064.26, Worst (min): 118699.00, Best (max): 170455.00
+    Runtimes (s)      -> Average: 0.098, Std Dev: 0.008
+
+Parameters: First Accept: True, Iterations: 500, Number of Neighbors: 25, Number of Restarts: 100
+    Evaluation Scores -> Average: 140997.40, Std Dev: 8122.55, Worst (min): 134303.00, Best (max): 150873.00
+    Runtimes (s)      -> Average: 0.197, Std Dev: 0.010
+
+Parameters: First Accept: True, Iterations: 500, Number of Neighbors: 50, Number of Restarts: 25
+    Evaluation Scores -> Average: 130346.40, Std Dev: 13615.75, Worst (min): 114217.00, Best (max): 150701.00
+    Runtimes (s)      -> Average: 0.102, Std Dev: 0.010
+
+Parameters: First Accept: True, Iterations: 500, Number of Neighbors: 50, Number of Restarts: 50
+    Evaluation Scores -> Average: 147150.40, Std Dev: 19469.75, Worst (min): 132561.00, Best (max): 181182.00
+    Runtimes (s)      -> Average: 0.199, Std Dev: 0.010
+
+Parameters: First Accept: True, Iterations: 500, Number of Neighbors: 50, Number of Restarts: 100
+    Evaluation Scores -> Average: 153199.40, Std Dev: 10742.09, Worst (min): 143585.00, Best (max): 168921.00
+    Runtimes (s)      -> Average: 0.393, Std Dev: 0.021
+
+Parameters: First Accept: True, Iterations: 1000, Number of Neighbors: 5, Number of Restarts: 10
+    Evaluation Scores -> Average: 121265.20, Std Dev: 11641.01, Worst (min): 107051.00, Best (max): 132825.00
+    Runtimes (s)      -> Average: 0.006, Std Dev: 0.001
+
+Parameters: First Accept: True, Iterations: 1000, Number of Neighbors: 5, Number of Restarts: 15
+    Evaluation Scores -> Average: 125561.80, Std Dev: 2722.97, Worst (min): 121283.00, Best (max): 128200.00
+    Runtimes (s)      -> Average: 0.009, Std Dev: 0.001
+
+Parameters: First Accept: True, Iterations: 1000, Number of Neighbors: 5, Number of Restarts: 20
+    Evaluation Scores -> Average: 137904.60, Std Dev: 13581.28, Worst (min): 116043.00, Best (max): 149167.00
+    Runtimes (s)      -> Average: 0.011, Std Dev: 0.002
+
+Parameters: First Accept: True, Iterations: 1000, Number of Neighbors: 10, Number of Restarts: 10
+    Evaluation Scores -> Average: 110729.60, Std Dev: 15390.66, Worst (min): 94028.00, Best (max): 134128.00
+    Runtimes (s)      -> Average: 0.010, Std Dev: 0.002
+
+Parameters: First Accept: True, Iterations: 1000, Number of Neighbors: 10, Number of Restarts: 15
+    Evaluation Scores -> Average: 129392.80, Std Dev: 13904.09, Worst (min): 110821.00, Best (max): 142147.00
+    Runtimes (s)      -> Average: 0.013, Std Dev: 0.001
+
+Parameters: First Accept: True, Iterations: 1000, Number of Neighbors: 10, Number of Restarts: 20
+    Evaluation Scores -> Average: 136323.40, Std Dev: 20015.66, Worst (min): 111756.00, Best (max): 160430.00
+    Runtimes (s)      -> Average: 0.018, Std Dev: 0.001
+
+Parameters: First Accept: True, Iterations: 1000, Number of Neighbors: 15, Number of Restarts: 10
+    Evaluation Scores -> Average: 102365.60, Std Dev: 9261.25, Worst (min): 86510.00, Best (max): 109805.00
+    Runtimes (s)      -> Average: 0.013, Std Dev: 0.002
+
+Parameters: First Accept: True, Iterations: 1000, Number of Neighbors: 15, Number of Restarts: 15
+    Evaluation Scores -> Average: 122248.40, Std Dev: 15306.50, Worst (min): 105901.00, Best (max): 139793.00
+    Runtimes (s)      -> Average: 0.019, Std Dev: 0.002
+
+Parameters: First Accept: True, Iterations: 1000, Number of Neighbors: 15, Number of Restarts: 20
+    Evaluation Scores -> Average: 134022.40, Std Dev: 28083.90, Worst (min): 99998.00, Best (max): 175649.00
+    Runtimes (s)      -> Average: 0.026, Std Dev: 0.003
+
+Parameters: First Accept: True, Iterations: 5000, Number of Neighbors: 5, Number of Restarts: 10
+    Evaluation Scores -> Average: 123585.80, Std Dev: 16589.55, Worst (min): 102246.00, Best (max): 138811.00
+    Runtimes (s)      -> Average: 0.005, Std Dev: 0.001
+
+Parameters: First Accept: True, Iterations: 5000, Number of Neighbors: 5, Number of Restarts: 15
+    Evaluation Scores -> Average: 113017.60, Std Dev: 25141.74, Worst (min): 85905.00, Best (max): 139447.00
+    Runtimes (s)      -> Average: 0.009, Std Dev: 0.001
+
+Parameters: First Accept: True, Iterations: 5000, Number of Neighbors: 5, Number of Restarts: 20
+    Evaluation Scores -> Average: 125117.40, Std Dev: 34472.85, Worst (min): 72286.00, Best (max): 157830.00
+    Runtimes (s)      -> Average: 0.011, Std Dev: 0.002
+
+Parameters: First Accept: True, Iterations: 5000, Number of Neighbors: 10, Number of Restarts: 10
+    Evaluation Scores -> Average: 137756.80, Std Dev: 15099.92, Worst (min): 124570.00, Best (max): 159944.00
+    Runtimes (s)      -> Average: 0.009, Std Dev: 0.001
+
+Parameters: First Accept: True, Iterations: 5000, Number of Neighbors: 10, Number of Restarts: 15
+    Evaluation Scores -> Average: 120665.00, Std Dev: 30465.33, Worst (min): 89312.00, Best (max): 154239.00
+    Runtimes (s)      -> Average: 0.015, Std Dev: 0.001
+
+Parameters: First Accept: True, Iterations: 5000, Number of Neighbors: 10, Number of Restarts: 20
+    Evaluation Scores -> Average: 125439.60, Std Dev: 8059.95, Worst (min): 111100.00, Best (max): 129881.00
+    Runtimes (s)      -> Average: 0.018, Std Dev: 0.002
+
+Parameters: First Accept: True, Iterations: 5000, Number of Neighbors: 10, Number of Restarts: 25
+    Evaluation Scores -> Average: 131942.40, Std Dev: 16384.98, Worst (min): 118578.00, Best (max): 160446.00
+    Runtimes (s)      -> Average: 0.023, Std Dev: 0.002
+
+Parameters: First Accept: True, Iterations: 5000, Number of Neighbors: 10, Number of Restarts: 50
+    Evaluation Scores -> Average: 143141.20, Std Dev: 12854.91, Worst (min): 128571.00, Best (max): 161214.00
+    Runtimes (s)      -> Average: 0.046, Std Dev: 0.002
+
+Parameters: First Accept: True, Iterations: 5000, Number of Neighbors: 10, Number of Restarts: 100
+    Evaluation Scores -> Average: 142981.00, Std Dev: 10951.49, Worst (min): 126366.00, Best (max): 152627.00
+    Runtimes (s)      -> Average: 0.097, Std Dev: 0.007
+
+Parameters: First Accept: True, Iterations: 5000, Number of Neighbors: 15, Number of Restarts: 10
+    Evaluation Scores -> Average: 118687.00, Std Dev: 16302.45, Worst (min): 93632.00, Best (max): 136886.00
+    Runtimes (s)      -> Average: 0.015, Std Dev: 0.003
+
+Parameters: First Accept: True, Iterations: 5000, Number of Neighbors: 15, Number of Restarts: 15
+    Evaluation Scores -> Average: 127354.00, Std Dev: 20062.07, Worst (min): 103826.00, Best (max): 150704.00
+    Runtimes (s)      -> Average: 0.020, Std Dev: 0.003
+
+Parameters: First Accept: True, Iterations: 5000, Number of Neighbors: 15, Number of Restarts: 20
+    Evaluation Scores -> Average: 133722.40, Std Dev: 33599.27, Worst (min): 99080.00, Best (max): 176559.00
+    Runtimes (s)      -> Average: 0.025, Std Dev: 0.003
+
+Parameters: First Accept: True, Iterations: 5000, Number of Neighbors: 25, Number of Restarts: 25
+    Evaluation Scores -> Average: 130360.80, Std Dev: 27377.42, Worst (min): 89252.00, Best (max): 162019.00
+    Runtimes (s)      -> Average: 0.052, Std Dev: 0.002
+
+Parameters: First Accept: True, Iterations: 5000, Number of Neighbors: 25, Number of Restarts: 50
+    Evaluation Scores -> Average: 151030.60, Std Dev: 18623.35, Worst (min): 126683.00, Best (max): 173974.00
+    Runtimes (s)      -> Average: 0.103, Std Dev: 0.005
+
+Parameters: First Accept: True, Iterations: 5000, Number of Neighbors: 25, Number of Restarts: 100
+    Evaluation Scores -> Average: 150328.40, Std Dev: 12891.07, Worst (min): 134147.00, Best (max): 166318.00
+    Runtimes (s)      -> Average: 0.206, Std Dev: 0.008
+
+Parameters: First Accept: True, Iterations: 5000, Number of Neighbors: 50, Number of Restarts: 25
+    Evaluation Scores -> Average: 127630.20, Std Dev: 20018.58, Worst (min): 104994.00, Best (max): 157425.00
+    Runtimes (s)      -> Average: 0.099, Std Dev: 0.013
+
+Parameters: First Accept: True, Iterations: 5000, Number of Neighbors: 50, Number of Restarts: 50
+    Evaluation Scores -> Average: 147478.60, Std Dev: 6541.39, Worst (min): 138916.00, Best (max): 157117.00
+    Runtimes (s)      -> Average: 0.190, Std Dev: 0.016
+
+Parameters: First Accept: True, Iterations: 5000, Number of Neighbors: 50, Number of Restarts: 100
+    Evaluation Scores -> Average: 151880.00, Std Dev: 9575.27, Worst (min): 138856.00, Best (max): 161219.00
+    Runtimes (s)      -> Average: 0.392, Std Dev: 0.006
+
+Parameters: First Accept: True, Iterations: 10000, Number of Neighbors: 5, Number of Restarts: 10
+    Evaluation Scores -> Average: 123281.80, Std Dev: 18647.83, Worst (min): 102048.00, Best (max): 139744.00
+    Runtimes (s)      -> Average: 0.006, Std Dev: 0.001
+
+Parameters: First Accept: True, Iterations: 10000, Number of Neighbors: 5, Number of Restarts: 15
+    Evaluation Scores -> Average: 136319.80, Std Dev: 22765.74, Worst (min): 104800.00, Best (max): 160008.00
+    Runtimes (s)      -> Average: 0.009, Std Dev: 0.002
+
+Parameters: First Accept: True, Iterations: 10000, Number of Neighbors: 5, Number of Restarts: 20
+    Evaluation Scores -> Average: 130687.80, Std Dev: 7144.08, Worst (min): 121590.00, Best (max): 141438.00
+    Runtimes (s)      -> Average: 0.011, Std Dev: 0.001
+
+Parameters: First Accept: True, Iterations: 10000, Number of Neighbors: 10, Number of Restarts: 10
+    Evaluation Scores -> Average: 123020.00, Std Dev: 19777.74, Worst (min): 91827.00, Best (max): 142937.00
+    Runtimes (s)      -> Average: 0.009, Std Dev: 0.002
+
+Parameters: First Accept: True, Iterations: 10000, Number of Neighbors: 10, Number of Restarts: 15
+    Evaluation Scores -> Average: 120462.20, Std Dev: 8417.67, Worst (min): 109056.00, Best (max): 128491.00
+    Runtimes (s)      -> Average: 0.014, Std Dev: 0.002
+
+Parameters: First Accept: True, Iterations: 10000, Number of Neighbors: 10, Number of Restarts: 20
+    Evaluation Scores -> Average: 123873.60, Std Dev: 14769.10, Worst (min): 106623.00, Best (max): 140995.00
+    Runtimes (s)      -> Average: 0.019, Std Dev: 0.003
+
+Parameters: First Accept: True, Iterations: 10000, Number of Neighbors: 15, Number of Restarts: 10
+    Evaluation Scores -> Average: 105065.60, Std Dev: 16310.99, Worst (min): 87151.00, Best (max): 127729.00
+    Runtimes (s)      -> Average: 0.014, Std Dev: 0.002
+
+Parameters: First Accept: True, Iterations: 10000, Number of Neighbors: 15, Number of Restarts: 15
+    Evaluation Scores -> Average: 128236.20, Std Dev: 18683.45, Worst (min): 110858.00, Best (max): 155323.00
+    Runtimes (s)      -> Average: 0.020, Std Dev: 0.002
+
+Parameters: First Accept: True, Iterations: 10000, Number of Neighbors: 15, Number of Restarts: 20
+    Evaluation Scores -> Average: 131362.60, Std Dev: 16012.98, Worst (min): 111970.00, Best (max): 154772.00
+    Runtimes (s)      -> Average: 0.026, Std Dev: 0.004
+
+Parameters: First Accept: True, Iterations: 25000, Number of Neighbors: 10, Number of Restarts: 25
+    Evaluation Scores -> Average: 130267.00, Std Dev: 26982.80, Worst (min): 101156.00, Best (max): 174319.00
+    Runtimes (s)      -> Average: 0.024, Std Dev: 0.002
+
+Parameters: First Accept: True, Iterations: 25000, Number of Neighbors: 10, Number of Restarts: 50
+    Evaluation Scores -> Average: 144422.60, Std Dev: 18873.38, Worst (min): 126030.00, Best (max): 175007.00
+    Runtimes (s)      -> Average: 0.046, Std Dev: 0.002
+
+Parameters: First Accept: True, Iterations: 25000, Number of Neighbors: 10, Number of Restarts: 100
+    Evaluation Scores -> Average: 159685.80, Std Dev: 15609.05, Worst (min): 144302.00, Best (max): 183080.00
+    Runtimes (s)      -> Average: 0.096, Std Dev: 0.006
+
+Parameters: First Accept: True, Iterations: 25000, Number of Neighbors: 25, Number of Restarts: 25
+    Evaluation Scores -> Average: 143858.20, Std Dev: 13614.39, Worst (min): 126909.00, Best (max): 158957.00
+    Runtimes (s)      -> Average: 0.050, Std Dev: 0.004
+
+Parameters: First Accept: True, Iterations: 25000, Number of Neighbors: 25, Number of Restarts: 50
+    Evaluation Scores -> Average: 141029.80, Std Dev: 11929.52, Worst (min): 122095.00, Best (max): 153629.00
+    Runtimes (s)      -> Average: 0.103, Std Dev: 0.005
+
+Parameters: First Accept: True, Iterations: 25000, Number of Neighbors: 25, Number of Restarts: 100
+    Evaluation Scores -> Average: 156823.40, Std Dev: 15023.62, Worst (min): 141106.00, Best (max): 174400.00
+    Runtimes (s)      -> Average: 0.212, Std Dev: 0.017
+
+Parameters: First Accept: True, Iterations: 25000, Number of Neighbors: 50, Number of Restarts: 25
+    Evaluation Scores -> Average: 135613.40, Std Dev: 19795.91, Worst (min): 111430.00, Best (max): 157988.00
+    Runtimes (s)      -> Average: 0.100, Std Dev: 0.010
+
+Parameters: First Accept: True, Iterations: 25000, Number of Neighbors: 50, Number of Restarts: 50
+    Evaluation Scores -> Average: 142778.40, Std Dev: 9581.14, Worst (min): 133287.00, Best (max): 158504.00
+    Runtimes (s)      -> Average: 0.200, Std Dev: 0.009
+
+Parameters: First Accept: True, Iterations: 25000, Number of Neighbors: 50, Number of Restarts: 100
+    Evaluation Scores -> Average: 144954.00, Std Dev: 2896.12, Worst (min): 141006.00, Best (max): 147967.00
+    Runtimes (s)      -> Average: 0.393, Std Dev: 0.015
+
+Parameters: First Accept: True, Iterations: 50000, Number of Neighbors: 10, Number of Restarts: 25
+    Evaluation Scores -> Average: 143923.40, Std Dev: 22746.83, Worst (min): 115657.00, Best (max): 169774.00
+    Runtimes (s)      -> Average: 0.023, Std Dev: 0.002
+
+Parameters: First Accept: True, Iterations: 50000, Number of Neighbors: 10, Number of Restarts: 50
+    Evaluation Scores -> Average: 143609.60, Std Dev: 10821.96, Worst (min): 129011.00, Best (max): 155398.00
+    Runtimes (s)      -> Average: 0.047, Std Dev: 0.004
+
+Parameters: First Accept: True, Iterations: 50000, Number of Neighbors: 10, Number of Restarts: 100
+    Evaluation Scores -> Average: 172034.80, Std Dev: 14681.01, Worst (min): 158029.00, Best (max): 187532.00
+    Runtimes (s)      -> Average: 0.092, Std Dev: 0.004
+
+Parameters: First Accept: True, Iterations: 50000, Number of Neighbors: 25, Number of Restarts: 25
+    Evaluation Scores -> Average: 132854.00, Std Dev: 13613.44, Worst (min): 109776.00, Best (max): 146101.00
+    Runtimes (s)      -> Average: 0.051, Std Dev: 0.003
+
+Parameters: First Accept: True, Iterations: 50000, Number of Neighbors: 25, Number of Restarts: 50
+    Evaluation Scores -> Average: 150778.20, Std Dev: 19129.58, Worst (min): 131760.00, Best (max): 182202.00
+    Runtimes (s)      -> Average: 0.102, Std Dev: 0.010
+
+Parameters: First Accept: True, Iterations: 50000, Number of Neighbors: 25, Number of Restarts: 100
+    Evaluation Scores -> Average: 155505.00, Std Dev: 19029.85, Worst (min): 131318.00, Best (max): 170418.00
+    Runtimes (s)      -> Average: 0.207, Std Dev: 0.004
+
+Parameters: First Accept: True, Iterations: 50000, Number of Neighbors: 50, Number of Restarts: 25
+    Evaluation Scores -> Average: 138555.60, Std Dev: 11955.38, Worst (min): 118925.00, Best (max): 148017.00
+    Runtimes (s)      -> Average: 0.097, Std Dev: 0.007
+
+Parameters: First Accept: True, Iterations: 50000, Number of Neighbors: 50, Number of Restarts: 50
+    Evaluation Scores -> Average: 151900.00, Std Dev: 27689.57, Worst (min): 126888.00, Best (max): 197985.00
+    Runtimes (s)      -> Average: 0.186, Std Dev: 0.015
+
+Parameters: First Accept: True, Iterations: 50000, Number of Neighbors: 50, Number of Restarts: 100
+    Evaluation Scores -> Average: 161331.40, Std Dev: 15554.06, Worst (min): 145465.00, Best (max): 183352.00
+    Runtimes (s)      -> Average: 0.398, Std Dev: 0.024
+
+Overall Results Across All Runs
+-------------------------------
+Total Runs: 720
+Overall Evaluation Score -> Average: 168876.28, Std Dev: 57881.55, Worst (min): 72286.00, Best (max): 356891.00
+Overall Runtime (s)      -> Average: 0.731, Std Dev: 1.976

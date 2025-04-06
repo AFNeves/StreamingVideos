@@ -1,0 +1,487 @@
+Testing Simulated Annealing
+
+Alpha: 0.99
+Initial Temperature: 100
+Stopping Temperature: 10
+1 241427 0.095
+2 284633 0.092
+3 176049 0.108
+4 232184 0.101
+5 208840 0.093
+
+Alpha: 0.99
+Initial Temperature: 100
+Stopping Temperature: 20
+1 302248 0.067
+2 208578 0.068
+3 267318 0.066
+4 130939 0.07
+5 158696 0.063
+
+Alpha: 0.99
+Initial Temperature: 100
+Stopping Temperature: 30
+1 224197 0.051
+2 216014 0.047
+3 185026 0.049
+4 192866 0.045
+5 148722 0.045
+
+Alpha: 0.99
+Initial Temperature: 200
+Stopping Temperature: 10
+1 275745 0.133
+2 268575 0.128
+3 308199 0.14
+4 244900 0.134
+5 253731 0.129
+
+Alpha: 0.99
+Initial Temperature: 200
+Stopping Temperature: 20
+1 203368 0.124
+2 313980 0.1
+3 148573 0.102
+4 234169 0.114
+5 300163 0.093
+
+Alpha: 0.99
+Initial Temperature: 200
+Stopping Temperature: 30
+1 137359 0.079
+2 228186 0.077
+3 201746 0.08
+4 226080 0.086
+5 198248 0.083
+
+Alpha: 0.99
+Initial Temperature: 300
+Stopping Temperature: 10
+1 310379 0.148
+2 293709 0.157
+3 205544 0.149
+4 318962 0.144
+5 187703 0.15
+
+Alpha: 0.99
+Initial Temperature: 300
+Stopping Temperature: 20
+1 278560 0.109
+2 272678 0.112
+3 320187 0.111
+4 266599 0.115
+5 168060 0.131
+
+Alpha: 0.99
+Initial Temperature: 300
+Stopping Temperature: 30
+1 310232 0.103
+2 185392 0.094
+3 172040 0.095
+4 196587 0.102
+5 234898 0.103
+
+Alpha: 0.95
+Initial Temperature: 100
+Stopping Temperature: 10
+1 77235 0.016
+2 73769 0.016
+3 149667 0.016
+4 71654 0.017
+5 56379 0.017
+
+Alpha: 0.95
+Initial Temperature: 100
+Stopping Temperature: 20
+1 130500 0.012
+2 92653 0.013
+3 102980 0.012
+4 106198 0.012
+5 84212 0.012
+
+Alpha: 0.95
+Initial Temperature: 100
+Stopping Temperature: 30
+1 62017 0.008
+2 60673 0.01
+3 64201 0.009
+4 111017 0.01
+5 52085 0.01
+
+Alpha: 0.95
+Initial Temperature: 200
+Stopping Temperature: 10
+1 71118 0.022
+2 100508 0.021
+3 190262 0.021
+4 141140 0.021
+5 109071 0.022
+
+Alpha: 0.95
+Initial Temperature: 200
+Stopping Temperature: 20
+1 84176 0.017
+2 64402 0.019
+3 121237 0.019
+4 106343 0.018
+5 102620 0.018
+
+Alpha: 0.95
+Initial Temperature: 200
+Stopping Temperature: 30
+1 147091 0.013
+2 82931 0.013
+3 207462 0.015
+4 99137 0.016
+5 40119 0.014
+
+Alpha: 0.95
+Initial Temperature: 300
+Stopping Temperature: 10
+1 197232 0.026
+2 163598 0.028
+3 90273 0.027
+4 73362 0.027
+5 207305 0.026
+
+Alpha: 0.95
+Initial Temperature: 300
+Stopping Temperature: 20
+1 185646 0.023
+2 112742 0.02
+3 104274 0.021
+4 85026 0.02
+5 55011 0.018
+
+Alpha: 0.95
+Initial Temperature: 300
+Stopping Temperature: 30
+1 181369 0.017
+2 137367 0.017
+3 78527 0.015
+4 91539 0.015
+5 117216 0.018
+
+Alpha: 0.9
+Initial Temperature: 100
+Stopping Temperature: 10
+1 170460 0.009
+2 122546 0.009
+3 56039 0.01
+4 20039 0.009
+5 61784 0.009
+
+Alpha: 0.9
+Initial Temperature: 100
+Stopping Temperature: 20
+1 93165 0.006
+2 62673 0.007
+3 116194 0.007
+4 81387 0.007
+5 104726 0.007
+
+Alpha: 0.9
+Initial Temperature: 100
+Stopping Temperature: 30
+1 31827 0.005
+2 58023 0.005
+3 93750 0.004
+4 36474 0.004
+5 76650 0.005
+
+Alpha: 0.9
+Initial Temperature: 200
+Stopping Temperature: 10
+1 140268 0.011
+2 60306 0.013
+3 66220 0.014
+4 82381 0.011
+5 63536 0.012
+
+Alpha: 0.9
+Initial Temperature: 200
+Stopping Temperature: 20
+1 52147 0.008
+2 81662 0.011
+3 100177 0.008
+4 76122 0.009
+5 37176 0.008
+
+Alpha: 0.9
+Initial Temperature: 200
+Stopping Temperature: 30
+1 88467 0.007
+2 102577 0.008
+3 42562 0.008
+4 93801 0.008
+5 42754 0.007
+
+Alpha: 0.9
+Initial Temperature: 300
+Stopping Temperature: 10
+1 76804 0.013
+2 84801 0.014
+3 137057 0.013
+4 131464 0.013
+5 79325 0.013
+
+Alpha: 0.9
+Initial Temperature: 300
+Stopping Temperature: 20
+1 56513 0.011
+2 76903 0.01
+3 127721 0.01
+4 34763 0.009
+5 75063 0.01
+
+Alpha: 0.9
+Initial Temperature: 300
+Stopping Temperature: 30
+1 87377 0.01
+2 144281 0.009
+3 76280 0.009
+4 51854 0.009
+5 93952 0.01
+
+Alpha: 0.999
+Initial Temperature: 500
+Stopping Temperature: 50
+1 449615 1.264
+2 448662 1.301
+3 408590 1.29
+4 407714 1.288
+5 373485 1.212
+
+Alpha: 0.999
+Initial Temperature: 500
+Stopping Temperature: 100
+1 403908 0.905
+2 407248 0.841
+3 424616 0.878
+4 410635 0.872
+5 335906 0.826
+
+Alpha: 0.999
+Initial Temperature: 500
+Stopping Temperature: 200
+1 375121 0.463
+2 370324 0.431
+3 326649 0.486
+4 373338 0.475
+5 380406 0.485
+
+Alpha: 0.999
+Initial Temperature: 1000
+Stopping Temperature: 50
+1 434619 1.709
+2 398864 1.721
+3 406566 1.645
+4 410561 1.629
+5 445769 1.707
+
+Alpha: 0.999
+Initial Temperature: 1000
+Stopping Temperature: 100
+1 407263 1.228
+2 410053 1.214
+3 412622 1.277
+4 358262 1.259
+5 435506 1.263
+
+Alpha: 0.999
+Initial Temperature: 1000
+Stopping Temperature: 200
+1 399076 0.88
+2 358389 0.896
+3 427435 0.842
+4 419376 0.871
+5 388473 0.841
+
+Alpha: 0.999
+Initial Temperature: 2000
+Stopping Temperature: 50
+1 418607 2.075
+2 454176 2.093
+3 473023 2.03
+4 415283 2.097
+5 445369 2.085
+
+Alpha: 0.999
+Initial Temperature: 2000
+Stopping Temperature: 100
+1 465869 1.665
+2 428146 1.604
+3 443534 1.574
+4 408523 1.642
+5 438472 1.664
+
+Alpha: 0.999
+Initial Temperature: 2000
+Stopping Temperature: 200
+1 449438 1.252
+2 447915 1.216
+3 402586 1.208
+4 411591 1.29
+5 416801 1.204
+
+Alpha: 0.995
+Initial Temperature: 500
+Stopping Temperature: 50
+1 323024 0.189
+2 291653 0.207
+3 294114 0.217
+4 320379 0.23
+5 268326 0.226
+
+Alpha: 0.995
+Initial Temperature: 500
+Stopping Temperature: 100
+1 297241 0.143
+2 238786 0.144
+3 164131 0.134
+4 348885 0.141
+5 220976 0.137
+
+Alpha: 0.995
+Initial Temperature: 500
+Stopping Temperature: 200
+1 181693 0.071
+2 195217 0.074
+3 227163 0.081
+4 252424 0.071
+5 235499 0.067
+
+Alpha: 0.995
+Initial Temperature: 1000
+Stopping Temperature: 50
+1 382266 0.28
+2 339260 0.285
+3 332680 0.292
+4 231088 0.285
+5 313584 0.285
+
+Alpha: 0.995
+Initial Temperature: 1000
+Stopping Temperature: 100
+1 314341 0.204
+2 337479 0.223
+3 290108 0.206
+4 313912 0.219
+5 326341 0.21
+
+Alpha: 0.995
+Initial Temperature: 1000
+Stopping Temperature: 200
+1 289046 0.151
+2 316185 0.143
+3 307789 0.136
+4 222791 0.137
+5 214580 0.143
+
+Alpha: 0.995
+Initial Temperature: 2000
+Stopping Temperature: 50
+1 366265 0.368
+2 359569 0.343
+3 301708 0.351
+4 345107 0.352
+5 293902 0.36
+
+Alpha: 0.995
+Initial Temperature: 2000
+Stopping Temperature: 100
+1 306415 0.29
+2 394417 0.299
+3 321036 0.281
+4 341801 0.268
+5 339143 0.288
+
+Alpha: 0.995
+Initial Temperature: 2000
+Stopping Temperature: 200
+1 285340 0.234
+2 303738 0.201
+3 281036 0.214
+4 260975 0.201
+5 356299 0.205
+
+Alpha: 0.99
+Initial Temperature: 500
+Stopping Temperature: 50
+1 192594 0.096
+2 245984 0.102
+3 266000 0.092
+4 271184 0.102
+5 236983 0.095
+
+Alpha: 0.99
+Initial Temperature: 500
+Stopping Temperature: 100
+1 241014 0.065
+2 250703 0.067
+3 197078 0.066
+4 140164 0.069
+5 141402 0.066
+
+Alpha: 0.99
+Initial Temperature: 500
+Stopping Temperature: 200
+1 207579 0.038
+2 239058 0.037
+3 150974 0.034
+4 151087 0.036
+5 161533 0.033
+
+Alpha: 0.99
+Initial Temperature: 1000
+Stopping Temperature: 50
+1 218498 0.121
+2 179974 0.13
+3 202454 0.114
+4 281428 0.132
+5 230538 0.124
+
+Alpha: 0.99
+Initial Temperature: 1000
+Stopping Temperature: 100
+1 282475 0.099
+2 257281 0.097
+3 292467 0.089
+4 143967 0.079
+5 258397 0.09
+
+Alpha: 0.99
+Initial Temperature: 1000
+Stopping Temperature: 200
+1 310325 0.067
+2 223263 0.065
+3 217499 0.063
+4 233807 0.068
+5 193533 0.063
+
+Alpha: 0.99
+Initial Temperature: 2000
+Stopping Temperature: 50
+1 208700 0.166
+2 291378 0.162
+3 253834 0.164
+4 203110 0.158
+5 303946 0.158
+
+Alpha: 0.99
+Initial Temperature: 2000
+Stopping Temperature: 100
+1 208580 0.134
+2 247897 0.127
+3 313245 0.134
+4 313578 0.127
+5 217618 0.129
+
+Alpha: 0.99
+Initial Temperature: 2000
+Stopping Temperature: 200
+1 318646 0.102
+2 236005 0.1
+3 230773 0.092
+4 274878 0.097
+5 200934 0.095

@@ -1,0 +1,1621 @@
+Testing Genetic Algorithm
+
+Population Size: 50
+Generations: 100
+Mutation Rate: 0.01
+Elitism Percentage: 1
+1 212538 0.083
+2 252603 0.071
+3 223345 0.085
+4 221855 0.093
+5 244850 0.105
+
+Population Size: 50
+Generations: 100
+Mutation Rate: 0.01
+Elitism Percentage: 5
+1 212307 0.074
+2 220265 0.072
+3 250469 0.087
+4 246312 0.075
+5 250517 0.07
+
+Population Size: 50
+Generations: 100
+Mutation Rate: 0.01
+Elitism Percentage: 10
+1 262837 0.062
+2 256612 0.097
+3 285144 0.083
+4 214806 0.075
+5 252662 0.086
+
+Population Size: 50
+Generations: 100
+Mutation Rate: 0.05
+Elitism Percentage: 1
+1 259795 0.101
+2 249256 0.109
+3 247582 0.093
+4 225189 0.085
+5 238405 0.092
+
+Population Size: 50
+Generations: 100
+Mutation Rate: 0.05
+Elitism Percentage: 5
+1 245286 0.092
+2 235280 0.127
+3 243857 0.08
+4 274996 0.099
+5 224920 0.099
+
+Population Size: 50
+Generations: 100
+Mutation Rate: 0.05
+Elitism Percentage: 10
+1 247453 0.09
+2 253115 0.063
+3 277895 0.083
+4 263721 0.075
+5 203824 0.063
+
+Population Size: 50
+Generations: 100
+Mutation Rate: 0.1
+Elitism Percentage: 1
+1 239597 0.068
+2 263479 0.076
+3 217411 0.08
+4 248531 0.067
+5 251377 0.084
+
+Population Size: 50
+Generations: 100
+Mutation Rate: 0.1
+Elitism Percentage: 5
+1 228166 0.079
+2 215585 0.071
+3 252211 0.073
+4 235715 0.078
+5 224940 0.058
+
+Population Size: 50
+Generations: 100
+Mutation Rate: 0.1
+Elitism Percentage: 10
+1 275389 0.077
+2 256060 0.061
+3 240244 0.061
+4 202058 0.07
+5 227206 0.065
+
+Population Size: 50
+Generations: 500
+Mutation Rate: 0.01
+Elitism Percentage: 1
+1 228382 0.216
+2 234909 0.17
+3 249414 0.184
+4 237403 0.192
+5 245652 0.181
+
+Population Size: 50
+Generations: 500
+Mutation Rate: 0.01
+Elitism Percentage: 5
+1 238133 0.18
+2 226828 0.191
+3 259590 0.188
+4 240771 0.195
+5 242578 0.198
+
+Population Size: 50
+Generations: 500
+Mutation Rate: 0.01
+Elitism Percentage: 10
+1 253134 0.182
+2 241912 0.198
+3 228461 0.184
+4 204009 0.184
+5 265528 0.194
+
+Population Size: 50
+Generations: 500
+Mutation Rate: 0.05
+Elitism Percentage: 1
+1 252162 0.192
+2 255161 0.207
+3 206205 0.172
+4 255397 0.187
+5 251979 0.201
+
+Population Size: 50
+Generations: 500
+Mutation Rate: 0.05
+Elitism Percentage: 5
+1 230151 0.191
+2 259996 0.208
+3 254600 0.2
+4 192197 0.166
+5 225678 0.169
+
+Population Size: 50
+Generations: 500
+Mutation Rate: 0.05
+Elitism Percentage: 10
+1 250784 0.194
+2 240661 0.177
+3 245908 0.179
+4 223041 0.201
+5 251374 0.175
+
+Population Size: 50
+Generations: 500
+Mutation Rate: 0.1
+Elitism Percentage: 1
+1 210192 0.188
+2 205634 0.202
+3 255684 0.187
+4 231172 0.182
+5 247264 0.193
+
+Population Size: 50
+Generations: 500
+Mutation Rate: 0.1
+Elitism Percentage: 5
+1 232857 0.175
+2 241843 0.19
+3 281169 0.201
+4 209206 0.193
+5 237055 0.184
+
+Population Size: 50
+Generations: 500
+Mutation Rate: 0.1
+Elitism Percentage: 10
+1 196368 0.182
+2 204553 0.161
+3 246258 0.186
+4 284939 0.189
+5 234390 0.193
+
+Population Size: 50
+Generations: 1000
+Mutation Rate: 0.01
+Elitism Percentage: 1
+1 198708 0.292
+2 216911 0.307
+3 248788 0.342
+4 244621 0.346
+5 284054 0.34
+
+Population Size: 50
+Generations: 1000
+Mutation Rate: 0.01
+Elitism Percentage: 5
+1 239274 0.326
+2 296703 0.362
+3 215085 0.316
+4 233846 0.326
+5 243491 0.325
+
+Population Size: 50
+Generations: 1000
+Mutation Rate: 0.01
+Elitism Percentage: 10
+1 276582 0.352
+2 264542 0.358
+3 229679 0.353
+4 241338 0.338
+5 235019 0.339
+
+Population Size: 50
+Generations: 1000
+Mutation Rate: 0.05
+Elitism Percentage: 1
+1 219906 0.359
+2 194486 0.326
+3 272432 0.331
+4 241506 0.333
+5 228689 0.348
+
+Population Size: 50
+Generations: 1000
+Mutation Rate: 0.05
+Elitism Percentage: 5
+1 290395 0.345
+2 216600 0.369
+3 236624 0.333
+4 217235 0.396
+5 237361 0.416
+
+Population Size: 50
+Generations: 1000
+Mutation Rate: 0.05
+Elitism Percentage: 10
+1 244795 0.39
+2 239186 0.391
+3 282779 0.375
+4 236639 0.395
+5 297399 0.401
+
+Population Size: 50
+Generations: 1000
+Mutation Rate: 0.1
+Elitism Percentage: 1
+1 223667 0.386
+2 272468 0.413
+3 230540 0.412
+4 221209 0.386
+5 231472 0.408
+
+Population Size: 50
+Generations: 1000
+Mutation Rate: 0.1
+Elitism Percentage: 5
+1 240766 0.373
+2 287473 0.425
+3 211433 0.424
+4 251152 0.411
+5 183676 0.404
+
+Population Size: 50
+Generations: 1000
+Mutation Rate: 0.1
+Elitism Percentage: 10
+1 234809 0.383
+2 252906 0.395
+3 270395 0.4
+4 238030 0.4
+5 204484 0.41
+
+Population Size: 100
+Generations: 100
+Mutation Rate: 0.01
+Elitism Percentage: 1
+1 276452 0.173
+2 304691 0.185
+3 290206 0.172
+4 259620 0.121
+5 274500 0.152
+
+Population Size: 100
+Generations: 100
+Mutation Rate: 0.01
+Elitism Percentage: 5
+1 272822 0.152
+2 283162 0.199
+3 259839 0.18
+4 252150 0.181
+5 252954 0.185
+
+Population Size: 100
+Generations: 100
+Mutation Rate: 0.01
+Elitism Percentage: 10
+1 281223 0.17
+2 281163 0.16
+3 311349 0.164
+4 321901 0.155
+5 278269 0.16
+
+Population Size: 100
+Generations: 100
+Mutation Rate: 0.05
+Elitism Percentage: 1
+1 258049 0.153
+2 240996 0.178
+3 281049 0.178
+4 282793 0.194
+5 299457 0.156
+
+Population Size: 100
+Generations: 100
+Mutation Rate: 0.05
+Elitism Percentage: 5
+1 283507 0.145
+2 290432 0.186
+3 276479 0.179
+4 245455 0.16
+5 281343 0.185
+
+Population Size: 100
+Generations: 100
+Mutation Rate: 0.05
+Elitism Percentage: 10
+1 308541 0.18
+2 237955 0.156
+3 279105 0.184
+4 261758 0.139
+5 281205 0.203
+
+Population Size: 100
+Generations: 100
+Mutation Rate: 0.1
+Elitism Percentage: 1
+1 250767 0.166
+2 300927 0.166
+3 268419 0.172
+4 298649 0.178
+5 225969 0.131
+
+Population Size: 100
+Generations: 100
+Mutation Rate: 0.1
+Elitism Percentage: 5
+1 278385 0.182
+2 268161 0.132
+3 305459 0.168
+4 268693 0.19
+5 305019 0.165
+
+Population Size: 100
+Generations: 100
+Mutation Rate: 0.1
+Elitism Percentage: 10
+1 287026 0.182
+2 218255 0.126
+3 292307 0.162
+4 263985 0.148
+5 275483 0.166
+
+Population Size: 100
+Generations: 500
+Mutation Rate: 0.01
+Elitism Percentage: 1
+1 316221 0.519
+2 268914 0.528
+3 288987 0.478
+4 299148 0.477
+5 316566 0.48
+
+Population Size: 100
+Generations: 500
+Mutation Rate: 0.01
+Elitism Percentage: 5
+1 292444 0.5
+2 266742 0.47
+3 303138 0.463
+4 283313 0.447
+5 306430 0.488
+
+Population Size: 100
+Generations: 500
+Mutation Rate: 0.01
+Elitism Percentage: 10
+1 269356 0.498
+2 274508 0.514
+3 248985 0.448
+4 277080 0.513
+5 294693 0.528
+
+Population Size: 100
+Generations: 500
+Mutation Rate: 0.05
+Elitism Percentage: 1
+1 298771 0.494
+2 276646 0.447
+3 298331 0.474
+4 298132 0.501
+5 303245 0.5
+
+Population Size: 100
+Generations: 500
+Mutation Rate: 0.05
+Elitism Percentage: 5
+1 284304 0.426
+2 242867 0.476
+3 289546 0.475
+4 297533 0.468
+5 272907 0.434
+
+Population Size: 100
+Generations: 500
+Mutation Rate: 0.05
+Elitism Percentage: 10
+1 250027 0.414
+2 294476 0.446
+3 280144 0.491
+4 269653 0.49
+5 241187 0.442
+
+Population Size: 100
+Generations: 500
+Mutation Rate: 0.1
+Elitism Percentage: 1
+1 280103 0.504
+2 259805 0.442
+3 226855 0.489
+4 296518 0.528
+5 280126 0.49
+
+Population Size: 100
+Generations: 500
+Mutation Rate: 0.1
+Elitism Percentage: 5
+1 295188 0.477
+2 282696 0.487
+3 299600 0.459
+4 274523 0.433
+5 249057 0.409
+
+Population Size: 100
+Generations: 500
+Mutation Rate: 0.1
+Elitism Percentage: 10
+1 256164 0.508
+2 244682 0.474
+3 262694 0.464
+4 243302 0.444
+5 295989 0.504
+
+Population Size: 100
+Generations: 1000
+Mutation Rate: 0.01
+Elitism Percentage: 1
+1 324758 0.878
+2 281875 1.16
+3 263036 1.153
+4 246079 1.088
+5 256809 1.213
+
+Population Size: 100
+Generations: 1000
+Mutation Rate: 0.01
+Elitism Percentage: 5
+1 306415 1.005
+2 282597 0.897
+3 236322 0.982
+4 268692 1.5
+5 299341 1.462
+
+Population Size: 100
+Generations: 1000
+Mutation Rate: 0.01
+Elitism Percentage: 10
+1 267927 1.29
+2 284471 1.309
+3 272469 0.971
+4 288052 1.021
+5 268249 0.866
+
+Population Size: 100
+Generations: 1000
+Mutation Rate: 0.05
+Elitism Percentage: 1
+1 286565 0.952
+2 248861 0.802
+3 275377 0.899
+4 279139 0.96
+5 302478 0.836
+
+Population Size: 100
+Generations: 1000
+Mutation Rate: 0.05
+Elitism Percentage: 5
+1 278466 1.005
+2 305271 0.945
+3 277235 0.924
+4 286360 0.959
+5 281299 1.229
+
+Population Size: 100
+Generations: 1000
+Mutation Rate: 0.05
+Elitism Percentage: 10
+1 276025 0.981
+2 268710 0.897
+3 300583 0.791
+4 257144 0.789
+5 293609 0.831
+
+Population Size: 100
+Generations: 1000
+Mutation Rate: 0.1
+Elitism Percentage: 1
+1 271733 0.868
+2 269616 0.954
+3 272792 0.806
+4 283681 0.846
+5 295890 0.821
+
+Population Size: 100
+Generations: 1000
+Mutation Rate: 0.1
+Elitism Percentage: 5
+1 208879 0.736
+2 281016 0.776
+3 275092 0.767
+4 175368 0.813
+5 256480 0.798
+
+Population Size: 100
+Generations: 1000
+Mutation Rate: 0.1
+Elitism Percentage: 10
+1 279626 0.842
+2 279594 0.89
+3 266564 0.808
+4 321415 0.858
+5 289716 0.835
+
+Population Size: 150
+Generations: 100
+Mutation Rate: 0.01
+Elitism Percentage: 1
+1 265355 0.248
+2 301053 0.242
+3 304768 0.273
+4 264272 0.272
+5 310509 0.231
+
+Population Size: 150
+Generations: 100
+Mutation Rate: 0.01
+Elitism Percentage: 5
+1 298165 0.261
+2 295169 0.251
+3 306377 0.26
+4 306829 0.208
+5 315095 0.277
+
+Population Size: 150
+Generations: 100
+Mutation Rate: 0.01
+Elitism Percentage: 10
+1 265657 0.272
+2 262800 0.232
+3 271604 0.203
+4 301147 0.248
+5 303002 0.252
+
+Population Size: 150
+Generations: 100
+Mutation Rate: 0.05
+Elitism Percentage: 1
+1 269565 0.285
+2 284146 0.272
+3 299349 0.234
+4 286611 0.232
+5 282862 0.221
+
+Population Size: 150
+Generations: 100
+Mutation Rate: 0.05
+Elitism Percentage: 5
+1 317431 0.256
+2 295985 0.245
+3 297771 0.277
+4 243010 0.198
+5 315898 0.235
+
+Population Size: 150
+Generations: 100
+Mutation Rate: 0.05
+Elitism Percentage: 10
+1 286970 0.26
+2 299560 0.204
+3 289301 0.227
+4 285258 0.296
+5 282999 0.253
+
+Population Size: 150
+Generations: 100
+Mutation Rate: 0.1
+Elitism Percentage: 1
+1 266059 0.245
+2 263473 0.241
+3 297232 0.298
+4 267513 0.235
+5 260751 0.242
+
+Population Size: 150
+Generations: 100
+Mutation Rate: 0.1
+Elitism Percentage: 5
+1 274898 0.287
+2 302476 0.32
+3 256211 0.224
+4 280394 0.269
+5 280651 0.262
+
+Population Size: 150
+Generations: 100
+Mutation Rate: 0.1
+Elitism Percentage: 10
+1 265853 0.237
+2 285665 0.229
+3 320980 0.252
+4 290415 0.271
+5 295803 0.271
+
+Population Size: 150
+Generations: 500
+Mutation Rate: 0.01
+Elitism Percentage: 1
+1 288258 0.699
+2 321934 0.749
+3 302699 0.775
+4 306773 0.809
+5 307154 0.786
+
+Population Size: 150
+Generations: 500
+Mutation Rate: 0.01
+Elitism Percentage: 5
+1 297310 0.76
+2 288093 0.763
+3 285613 0.74
+4 294669 0.792
+5 306058 0.739
+
+Population Size: 150
+Generations: 500
+Mutation Rate: 0.01
+Elitism Percentage: 10
+1 297722 0.76
+2 274558 0.738
+3 304729 0.811
+4 277051 0.748
+5 285649 0.788
+
+Population Size: 150
+Generations: 500
+Mutation Rate: 0.05
+Elitism Percentage: 1
+1 287879 0.796
+2 345087 0.744
+3 290530 0.824
+4 298059 0.909
+5 296312 0.812
+
+Population Size: 150
+Generations: 500
+Mutation Rate: 0.05
+Elitism Percentage: 5
+1 293847 0.833
+2 308248 0.783
+3 284325 0.724
+4 300066 0.763
+5 290258 0.714
+
+Population Size: 150
+Generations: 500
+Mutation Rate: 0.05
+Elitism Percentage: 10
+1 300676 0.852
+2 271861 0.717
+3 300242 0.741
+4 270503 0.713
+5 324831 0.79
+
+Population Size: 150
+Generations: 500
+Mutation Rate: 0.1
+Elitism Percentage: 1
+1 192829 0.715
+2 285000 0.75
+3 282748 0.799
+4 249964 0.664
+5 271887 0.841
+
+Population Size: 150
+Generations: 500
+Mutation Rate: 0.1
+Elitism Percentage: 5
+1 308903 0.822
+2 272828 0.692
+3 221873 0.807
+4 366153 0.891
+5 322744 0.754
+
+Population Size: 150
+Generations: 500
+Mutation Rate: 0.1
+Elitism Percentage: 10
+1 281582 0.795
+2 266078 0.652
+3 288369 0.74
+4 301871 0.758
+5 306241 0.727
+
+Population Size: 150
+Generations: 1000
+Mutation Rate: 0.01
+Elitism Percentage: 1
+1 301946 1.345
+2 286012 1.417
+3 324940 1.4
+4 293945 1.482
+5 302937 1.352
+
+Population Size: 150
+Generations: 1000
+Mutation Rate: 0.01
+Elitism Percentage: 5
+1 276000 1.309
+2 290541 1.343
+3 304019 1.361
+4 280500 1.36
+5 275020 1.304
+
+Population Size: 150
+Generations: 1000
+Mutation Rate: 0.01
+Elitism Percentage: 10
+1 312351 1.286
+2 312306 1.357
+3 294758 1.245
+4 334620 1.365
+5 307425 1.342
+
+Population Size: 150
+Generations: 1000
+Mutation Rate: 0.05
+Elitism Percentage: 1
+1 250200 1.319
+2 254819 1.357
+3 287555 1.457
+4 305090 1.418
+5 287403 1.359
+
+Population Size: 150
+Generations: 1000
+Mutation Rate: 0.05
+Elitism Percentage: 5
+1 333313 1.321
+2 340134 1.308
+3 319796 1.297
+4 252488 1.278
+5 318359 1.537
+
+Population Size: 150
+Generations: 1000
+Mutation Rate: 0.05
+Elitism Percentage: 10
+1 296575 1.393
+2 331690 1.304
+3 300790 3.821
+4 303669 1.752
+5 302433 1.52
+
+Population Size: 150
+Generations: 1000
+Mutation Rate: 0.1
+Elitism Percentage: 1
+1 203398 1.356
+2 282911 1.271
+3 284123 1.339
+4 278363 83.468
+5 197013 2.214
+
+Population Size: 150
+Generations: 1000
+Mutation Rate: 0.1
+Elitism Percentage: 5
+1 321210 1.191
+2 267255 1.334
+3 269656 1.193
+4 290564 1.138
+5 261896 1.157
+
+Population Size: 150
+Generations: 1000
+Mutation Rate: 0.1
+Elitism Percentage: 10
+1 273406 1.105
+2 302781 1.234
+3 293719 1.132
+4 307152 1.087
+5 311739 1.257
+
+Population Size: 50
+Generations: 500
+Mutation Rate: 0.005
+Elitism Percentage: 1
+1 260225 0.236
+2 253048 0.212
+3 246738 0.2
+4 233545 0.2
+5 306950 0.232
+
+Population Size: 50
+Generations: 500
+Mutation Rate: 0.005
+Elitism Percentage: 5
+1 252267 0.188
+2 166786 0.169
+3 231597 0.178
+4 279099 0.175
+5 255666 0.209
+
+Population Size: 50
+Generations: 500
+Mutation Rate: 0.005
+Elitism Percentage: 10
+1 258767 0.224
+2 247165 0.195
+3 238924 0.206
+4 268979 0.189
+5 270537 0.202
+
+Population Size: 50
+Generations: 500
+Mutation Rate: 0.01
+Elitism Percentage: 1
+1 242193 0.195
+2 245957 0.207
+3 228326 0.212
+4 217223 0.215
+5 241363 0.194
+
+Population Size: 50
+Generations: 500
+Mutation Rate: 0.01
+Elitism Percentage: 5
+1 217639 0.171
+2 241679 0.211
+3 275376 0.185
+4 240562 0.193
+5 251939 0.198
+
+Population Size: 50
+Generations: 500
+Mutation Rate: 0.01
+Elitism Percentage: 10
+1 280432 0.198
+2 219690 0.177
+3 274632 0.187
+4 211338 0.176
+5 257048 0.182
+
+Population Size: 50
+Generations: 500
+Mutation Rate: 0.05
+Elitism Percentage: 1
+1 226968 0.192
+2 233705 0.22
+3 247959 0.192
+4 242346 0.216
+5 263813 0.195
+
+Population Size: 50
+Generations: 500
+Mutation Rate: 0.05
+Elitism Percentage: 5
+1 236222 0.176
+2 240761 0.182
+3 270831 0.206
+4 256434 0.183
+5 229496 0.177
+
+Population Size: 50
+Generations: 500
+Mutation Rate: 0.05
+Elitism Percentage: 10
+1 228550 0.185
+2 251963 0.186
+3 268332 0.184
+4 256048 0.213
+5 235351 0.188
+
+Population Size: 50
+Generations: 2000
+Mutation Rate: 0.005
+Elitism Percentage: 1
+1 235245 0.669
+2 236017 0.644
+3 261395 0.635
+4 237898 0.621
+5 267206 0.674
+
+Population Size: 50
+Generations: 2000
+Mutation Rate: 0.005
+Elitism Percentage: 5
+1 253733 0.64
+2 239656 0.652
+3 241838 0.647
+4 237697 0.604
+5 256550 0.643
+
+Population Size: 50
+Generations: 2000
+Mutation Rate: 0.005
+Elitism Percentage: 10
+1 259697 0.626
+2 252993 0.636
+3 217258 0.647
+4 238209 0.609
+5 272968 0.646
+
+Population Size: 50
+Generations: 2000
+Mutation Rate: 0.01
+Elitism Percentage: 1
+1 268178 0.706
+2 248750 0.642
+3 226411 0.686
+4 214209 0.657
+5 232125 0.694
+
+Population Size: 50
+Generations: 2000
+Mutation Rate: 0.01
+Elitism Percentage: 5
+1 244421 0.665
+2 269845 0.74
+3 213039 0.638
+4 206626 0.609
+5 225073 0.602
+
+Population Size: 50
+Generations: 2000
+Mutation Rate: 0.01
+Elitism Percentage: 10
+1 225968 0.676
+2 242986 0.618
+3 255685 0.621
+4 212538 0.595
+5 273497 0.678
+
+Population Size: 50
+Generations: 2000
+Mutation Rate: 0.05
+Elitism Percentage: 1
+1 232981 0.661
+2 245654 0.632
+3 225883 0.627
+4 286661 0.637
+5 264567 0.676
+
+Population Size: 50
+Generations: 2000
+Mutation Rate: 0.05
+Elitism Percentage: 5
+1 274244 0.663
+2 271556 0.657
+3 265772 0.661
+4 240485 0.651
+5 274189 0.663
+
+Population Size: 50
+Generations: 2000
+Mutation Rate: 0.05
+Elitism Percentage: 10
+1 242615 0.624
+2 279837 0.631
+3 323010 0.666
+4 223913 0.648
+5 217678 0.637
+
+Population Size: 50
+Generations: 5000
+Mutation Rate: 0.005
+Elitism Percentage: 1
+1 227157 1.543
+2 274700 1.559
+3 210634 1.453
+4 228850 1.612
+5 262553 1.622
+
+Population Size: 50
+Generations: 5000
+Mutation Rate: 0.005
+Elitism Percentage: 5
+1 214411 1.513
+2 252965 1.613
+3 275246 1.589
+4 214755 1.62
+5 203004 1.457
+
+Population Size: 50
+Generations: 5000
+Mutation Rate: 0.005
+Elitism Percentage: 10
+1 252109 1.48
+2 291187 1.624
+3 247357 1.538
+4 258839 1.543
+5 289638 1.82
+
+Population Size: 50
+Generations: 5000
+Mutation Rate: 0.01
+Elitism Percentage: 1
+1 253863 1.842
+2 264551 1.893
+3 261359 1.867
+4 266162 2.03
+5 229905 1.77
+
+Population Size: 50
+Generations: 5000
+Mutation Rate: 0.01
+Elitism Percentage: 5
+1 226288 1.788
+2 241299 1.871
+3 243340 1.755
+4 257952 1.827
+5 249063 1.783
+
+Population Size: 50
+Generations: 5000
+Mutation Rate: 0.01
+Elitism Percentage: 10
+1 275557 1.751
+2 249556 1.756
+3 226796 1.831
+4 240200 1.834
+5 246389 1.71
+
+Population Size: 50
+Generations: 5000
+Mutation Rate: 0.05
+Elitism Percentage: 1
+1 268264 1.839
+2 240268 1.786
+3 239311 1.824
+4 266234 1.86
+5 264691 1.818
+
+Population Size: 50
+Generations: 5000
+Mutation Rate: 0.05
+Elitism Percentage: 5
+1 232093 1.719
+2 241080 1.661
+3 226572 1.778
+4 231478 1.903
+5 237272 2.046
+
+Population Size: 50
+Generations: 5000
+Mutation Rate: 0.05
+Elitism Percentage: 10
+1 278816 2.133
+2 227370 2.05
+3 215822 1.7
+4 267339 1.812
+5 239441 1.864
+
+Population Size: 100
+Generations: 500
+Mutation Rate: 0.005
+Elitism Percentage: 1
+1 281913 0.46
+2 303657 0.492
+3 291512 0.502
+4 290158 0.523
+5 279551 0.467
+
+Population Size: 100
+Generations: 500
+Mutation Rate: 0.005
+Elitism Percentage: 5
+1 263966 0.473
+2 285898 0.559
+3 246766 0.444
+4 288600 0.492
+5 265006 0.45
+
+Population Size: 100
+Generations: 500
+Mutation Rate: 0.005
+Elitism Percentage: 10
+1 268928 0.458
+2 269980 0.432
+3 263405 0.502
+4 272505 0.434
+5 300616 0.469
+
+Population Size: 100
+Generations: 500
+Mutation Rate: 0.01
+Elitism Percentage: 1
+1 298193 0.471
+2 295565 0.541
+3 257462 0.475
+4 264283 0.468
+5 302956 0.497
+
+Population Size: 100
+Generations: 500
+Mutation Rate: 0.01
+Elitism Percentage: 5
+1 290842 0.488
+2 251670 0.499
+3 273360 0.445
+4 239352 0.463
+5 278374 0.471
+
+Population Size: 100
+Generations: 500
+Mutation Rate: 0.01
+Elitism Percentage: 10
+1 292575 0.489
+2 277294 0.466
+3 275154 0.461
+4 255925 0.449
+5 273847 0.454
+
+Population Size: 100
+Generations: 500
+Mutation Rate: 0.05
+Elitism Percentage: 1
+1 263381 0.47
+2 285325 0.504
+3 300992 0.522
+4 269253 0.501
+5 265636 0.49
+
+Population Size: 100
+Generations: 500
+Mutation Rate: 0.05
+Elitism Percentage: 5
+1 259020 0.466
+2 293050 0.453
+3 276044 0.469
+4 255022 0.458
+5 273945 0.528
+
+Population Size: 100
+Generations: 500
+Mutation Rate: 0.05
+Elitism Percentage: 10
+1 301917 0.494
+2 260103 0.489
+3 295133 0.46
+4 267431 0.443
+5 303827 0.546
+
+Population Size: 100
+Generations: 2000
+Mutation Rate: 0.005
+Elitism Percentage: 1
+1 265269 1.597
+2 294416 1.603
+3 283023 1.55
+4 283662 1.668
+5 275628 1.721
+
+Population Size: 100
+Generations: 2000
+Mutation Rate: 0.005
+Elitism Percentage: 5
+1 287471 1.607
+2 303629 1.636
+3 272419 1.538
+4 297073 1.578
+5 286776 1.564
+
+Population Size: 100
+Generations: 2000
+Mutation Rate: 0.005
+Elitism Percentage: 10
+1 293065 1.523
+2 276283 1.602
+3 278666 1.488
+4 289894 1.486
+5 291155 1.586
+
+Population Size: 100
+Generations: 2000
+Mutation Rate: 0.01
+Elitism Percentage: 1
+1 273676 1.618
+2 307330 1.615
+3 272299 1.574
+4 260896 1.543
+5 263551 1.555
+
+Population Size: 100
+Generations: 2000
+Mutation Rate: 0.01
+Elitism Percentage: 5
+1 279076 1.523
+2 254177 1.615
+3 284961 1.564
+4 264265 1.489
+5 283590 1.652
+
+Population Size: 100
+Generations: 2000
+Mutation Rate: 0.01
+Elitism Percentage: 10
+1 305257 1.648
+2 263863 1.515
+3 259498 1.514
+4 283601 1.505
+5 259270 1.543
+
+Population Size: 100
+Generations: 2000
+Mutation Rate: 0.05
+Elitism Percentage: 1
+1 270758 1.575
+2 224159 1.543
+3 283299 1.69
+4 293064 2.45
+5 291283 1.828
+
+Population Size: 100
+Generations: 2000
+Mutation Rate: 0.05
+Elitism Percentage: 5
+1 303541 83.248
+2 255389 1.333
+3 308073 1.328
+4 266336 1.313
+5 265487 1.356
+
+Population Size: 100
+Generations: 2000
+Mutation Rate: 0.05
+Elitism Percentage: 10
+1 300769 1.452
+2 281056 1.557
+3 273443 1.319
+4 273005 1.357
+5 273989 1.377
+
+Population Size: 100
+Generations: 5000
+Mutation Rate: 0.005
+Elitism Percentage: 1
+1 273036 3.243
+2 257069 3.192
+3 274750 3.084
+4 285087 3.14
+5 286053 3.142
+
+Population Size: 100
+Generations: 5000
+Mutation Rate: 0.005
+Elitism Percentage: 5
+1 284457 3.192
+2 310376 3.274
+3 254487 3.197
+4 270669 3.641
+5 272535 4.177
+
+Population Size: 100
+Generations: 5000
+Mutation Rate: 0.005
+Elitism Percentage: 10
+1 305997 4.117
+2 276940 4.197
+3 282077 3.797
+4 267834 4.0
+5 270297 3.733
+
+Population Size: 100
+Generations: 5000
+Mutation Rate: 0.01
+Elitism Percentage: 1
+1 256811 3.82
+2 275007 3.612
+3 279173 3.679
+4 291860 3.785
+5 268605 3.609
+
+Population Size: 100
+Generations: 5000
+Mutation Rate: 0.01
+Elitism Percentage: 5
+1 262294 3.727
+2 247273 3.772
+3 286890 3.837
+4 274035 3.819
+5 291680 3.79
+
+Population Size: 100
+Generations: 5000
+Mutation Rate: 0.01
+Elitism Percentage: 10
+1 280117 3.838
+2 257134 3.664
+3 313988 3.812
+4 244413 3.75
+5 263772 4.034
+
+Population Size: 100
+Generations: 5000
+Mutation Rate: 0.05
+Elitism Percentage: 1
+1 260453 3.799
+2 261934 4.024
+3 271118 3.61
+4 248474 3.802
+5 275118 3.969
+
+Population Size: 100
+Generations: 5000
+Mutation Rate: 0.05
+Elitism Percentage: 5
+1 264437 3.753
+2 318756 3.736
+3 278665 3.945
+4 299374 3.957
+5 298275 3.881
+
+Population Size: 100
+Generations: 5000
+Mutation Rate: 0.05
+Elitism Percentage: 10
+1 282505 3.922
+2 290728 3.828
+3 270602 3.714
+4 274488 3.852
+5 264857 3.926
+
+Population Size: 150
+Generations: 500
+Mutation Rate: 0.005
+Elitism Percentage: 1
+1 297965 0.803
+2 334449 0.947
+3 288544 0.761
+4 259871 0.823
+5 319626 0.842
+
+Population Size: 150
+Generations: 500
+Mutation Rate: 0.005
+Elitism Percentage: 5
+1 312674 0.786
+2 307823 0.77
+3 283012 0.711
+4 277914 0.739
+5 280168 0.723
+
+Population Size: 150
+Generations: 500
+Mutation Rate: 0.005
+Elitism Percentage: 10
+1 305066 0.694
+2 301103 0.824
+3 292218 0.773
+4 291722 0.746
+5 289476 0.753
+
+Population Size: 150
+Generations: 500
+Mutation Rate: 0.01
+Elitism Percentage: 1
+1 299976 0.815
+2 297969 0.854
+3 300959 0.803
+4 307760 0.78
+5 281097 0.816
+
+Population Size: 150
+Generations: 500
+Mutation Rate: 0.01
+Elitism Percentage: 5
+1 311401 0.775
+2 270752 0.754
+3 279053 0.749
+4 289871 0.758
+5 295266 0.787
+
+Population Size: 150
+Generations: 500
+Mutation Rate: 0.01
+Elitism Percentage: 10
+1 340731 0.792
+2 290060 0.727
+3 298703 0.778
+4 269755 0.75
+5 302414 0.76
+
+Population Size: 150
+Generations: 500
+Mutation Rate: 0.05
+Elitism Percentage: 1
+1 314263 0.85
+2 274963 0.723
+3 317652 0.805
+4 276629 0.73
+5 258766 0.692
+
+Population Size: 150
+Generations: 500
+Mutation Rate: 0.05
+Elitism Percentage: 5
+1 302054 0.797
+2 262096 0.782
+3 297386 0.769
+4 280134 0.731
+5 334769 0.739
+
+Population Size: 150
+Generations: 500
+Mutation Rate: 0.05
+Elitism Percentage: 10
+1 298875 0.807
+2 236686 0.682
+3 296575 0.768
+4 289530 0.738
+5 330631 0.766
+
+Population Size: 150
+Generations: 2000
+Mutation Rate: 0.005
+Elitism Percentage: 1
+1 326810 2.578
+2 313650 2.5
+3 308919 2.414
+4 295215 2.496
+5 307261 3.008
+
+Population Size: 150
+Generations: 2000
+Mutation Rate: 0.005
+Elitism Percentage: 5
+1 311387 110.32
+2 321156 2.501
+3 308261 2.063
+4 280664 2.311
+5 285156 2.172
+
+Population Size: 150
+Generations: 2000
+Mutation Rate: 0.005
+Elitism Percentage: 10
+1 301650 2.106
+2 260311 2.094
+3 294237 2.009
+4 291047 2.09
+5 316207 1.916
+
+Population Size: 150
+Generations: 2000
+Mutation Rate: 0.01
+Elitism Percentage: 1
+1 283979 2.092
+2 280267 2.111
+3 291599 2.001
+4 266858 2.085
+5 275119 2.49
+
+Population Size: 150
+Generations: 2000
+Mutation Rate: 0.01
+Elitism Percentage: 5
+1 290996 2.434
+2 314584 2.395
+3 352988 2.398
+4 331149 2.551
+5 307305 2.487
+
+Population Size: 150
+Generations: 2000
+Mutation Rate: 0.01
+Elitism Percentage: 10
+1 313225 2.402
+2 277643 2.373
+3 287472 2.363
+4 279096 2.425
+5 281039 2.487
+
+Population Size: 150
+Generations: 2000
+Mutation Rate: 0.05
+Elitism Percentage: 1
+1 286237 2.459
+2 286922 2.486
+3 284566 2.561
+4 296687 2.546
+5 300384 2.579
+
+Population Size: 150
+Generations: 2000
+Mutation Rate: 0.05
+Elitism Percentage: 5
+1 238333 2.473
+2 293979 2.495
+3 291975 2.434
+4 334002 2.562
+5 334894 2.443
+
+Population Size: 150
+Generations: 2000
+Mutation Rate: 0.05
+Elitism Percentage: 10
+1 298758 2.437
+2 284947 2.545
+3 304413 2.539
+4 275439 2.401
+5 280651 2.347
+
+Population Size: 150
+Generations: 5000
+Mutation Rate: 0.005
+Elitism Percentage: 1
+1 329321 5.982
+2 308516 5.99
+3 282740 5.738
+4 289112 5.901
+5 305319 5.923
+
+Population Size: 150
+Generations: 5000
+Mutation Rate: 0.005
+Elitism Percentage: 5
+1 311691 6.113
+2 302030 5.895
+3 265144 5.917
+4 284431 6.187
+5 285562 5.627
+
+Population Size: 150
+Generations: 5000
+Mutation Rate: 0.005
+Elitism Percentage: 10
+1 293800 5.62
+2 299712 5.578
+3 307370 6.138
+4 287300 6.046
+5 306168 6.449
+
+Population Size: 150
+Generations: 5000
+Mutation Rate: 0.01
+Elitism Percentage: 1
+1 299781 7.577
+2 305544 6.441
+3 326189 313.827
+4 320679 5.266
+5 301104 4.84
+
+Population Size: 150
+Generations: 5000
+Mutation Rate: 0.01
+Elitism Percentage: 5
+1 259118 4.754
+2 283465 4.952
+3 330511 4.81
+4 317181 4.926
+5 294140 4.877
+
+Population Size: 150
+Generations: 5000
+Mutation Rate: 0.01
+Elitism Percentage: 10
+1 316461 4.777
+2 315697 4.849
+3 285910 5.324
+4 298774 5.987
+5 289977 5.695
+
+Population Size: 150
+Generations: 5000
+Mutation Rate: 0.05
+Elitism Percentage: 1
+1 248142 5.723
+2 284068 5.695
+3 301518 5.968
+4 302149 5.551
+5 337146 5.946
+
+Population Size: 150
+Generations: 5000
+Mutation Rate: 0.05
+Elitism Percentage: 5
+1 256742 5.501
+2 294005 5.772
+3 312382 5.904
+4 298795 5.701
+5 321663 5.964
+
+Population Size: 150
+Generations: 5000
+Mutation Rate: 0.05
+Elitism Percentage: 10
+1 294632 5.577
+2 267780 5.916
+3 302309 6.167
+4 292301 5.805
+5 281800 5.864

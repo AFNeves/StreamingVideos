@@ -1,0 +1,649 @@
+Testing Tabu Search
+
+Iterations: 100
+Tabu List Size: 5
+Number of Neighbors: 5
+1 222338 0.057
+2 220244 0.06
+3 343361 0.052
+4 256889 0.063
+5 232015 0.056
+
+Iterations: 100
+Tabu List Size: 5
+Number of Neighbors: 10
+1 324546 0.116
+2 340923 0.113
+3 224059 0.128
+4 280856 0.12
+5 323465 0.123
+
+Iterations: 100
+Tabu List Size: 5
+Number of Neighbors: 15
+1 284559 0.175
+2 312293 0.182
+3 274668 0.17
+4 342967 0.171
+5 337438 0.178
+
+Iterations: 100
+Tabu List Size: 10
+Number of Neighbors: 5
+1 273541 0.063
+2 203522 0.063
+3 181891 0.056
+4 249960 0.061
+5 280803 0.057
+
+Iterations: 100
+Tabu List Size: 10
+Number of Neighbors: 10
+1 284547 0.123
+2 267114 0.117
+3 313755 0.126
+4 212102 0.126
+5 310829 0.116
+
+Iterations: 100
+Tabu List Size: 10
+Number of Neighbors: 15
+1 312034 0.186
+2 350497 0.194
+3 321145 0.184
+4 308400 0.184
+5 343096 0.187
+
+Iterations: 100
+Tabu List Size: 15
+Number of Neighbors: 5
+1 244664 0.06
+2 294909 0.059
+3 208551 0.059
+4 241489 0.057
+5 273187 0.059
+
+Iterations: 100
+Tabu List Size: 15
+Number of Neighbors: 10
+1 243414 0.12
+2 362106 0.113
+3 337636 0.12
+4 358620 0.117
+5 318131 0.117
+
+Iterations: 100
+Tabu List Size: 15
+Number of Neighbors: 15
+1 311875 0.178
+2 321147 0.181
+3 329110 0.176
+4 342665 0.181
+5 300015 0.186
+
+Iterations: 1000
+Tabu List Size: 5
+Number of Neighbors: 5
+1 415152 0.73
+2 447837 0.744
+3 422933 0.734
+4 425924 0.735
+5 417963 0.751
+
+Iterations: 1000
+Tabu List Size: 5
+Number of Neighbors: 10
+1 425688 1.488
+2 425589 1.47
+3 426212 1.492
+4 443815 1.461
+5 459197 1.463
+
+Iterations: 1000
+Tabu List Size: 5
+Number of Neighbors: 15
+1 432939 2.136
+2 468908 2.185
+3 453299 2.179
+4 463715 2.144
+5 453180 2.163
+
+Iterations: 1000
+Tabu List Size: 10
+Number of Neighbors: 5
+1 383491 0.729
+2 429561 0.759
+3 420691 0.724
+4 428457 0.716
+5 414253 0.753
+
+Iterations: 1000
+Tabu List Size: 10
+Number of Neighbors: 10
+1 425424 1.512
+2 449515 1.504
+3 420320 1.449
+4 464884 1.464
+5 440141 1.474
+
+Iterations: 1000
+Tabu List Size: 10
+Number of Neighbors: 15
+1 445171 2.235
+2 451544 2.307
+3 427001 2.275
+4 463915 2.166
+5 465362 2.23
+
+Iterations: 1000
+Tabu List Size: 15
+Number of Neighbors: 5
+1 427021 0.768
+2 419255 0.756
+3 420854 0.754
+4 415334 0.767
+5 444480 0.76
+
+Iterations: 1000
+Tabu List Size: 15
+Number of Neighbors: 10
+1 442221 1.516
+2 436677 1.492
+3 420101 1.486
+4 444056 1.439
+5 406057 1.466
+
+Iterations: 1000
+Tabu List Size: 15
+Number of Neighbors: 15
+1 439624 2.26
+2 423950 2.268
+3 452343 2.239
+4 440610 2.231
+5 432803 2.261
+
+Iterations: 5000
+Tabu List Size: 5
+Number of Neighbors: 5
+1 447919 3.959
+2 450010 3.915
+3 468950 3.945
+4 470476 3.943
+5 465287 3.927
+
+Iterations: 5000
+Tabu List Size: 5
+Number of Neighbors: 10
+1 473219 7.623
+2 452756 7.741
+3 479760 7.59
+4 444363 7.789
+5 467355 7.609
+
+Iterations: 5000
+Tabu List Size: 5
+Number of Neighbors: 15
+1 465984 11.248
+2 473619 11.311
+3 457793 11.327
+4 486761 11.419
+5 453012 11.157
+
+Iterations: 5000
+Tabu List Size: 10
+Number of Neighbors: 5
+1 451223 3.888
+2 444753 3.91
+3 470838 4.031
+4 442767 3.912
+5 464864 3.915
+
+Iterations: 5000
+Tabu List Size: 10
+Number of Neighbors: 10
+1 463010 7.607
+2 454704 7.682
+3 455335 7.588
+4 473403 7.709
+5 460892 7.603
+
+Iterations: 5000
+Tabu List Size: 10
+Number of Neighbors: 15
+1 470087 11.449
+2 464784 11.664
+3 475187 11.336
+4 450056 11.42
+5 478768 11.576
+
+Iterations: 5000
+Tabu List Size: 15
+Number of Neighbors: 5
+1 472086 3.922
+2 461561 3.915
+3 445958 3.956
+4 460976 3.952
+5 430771 3.949
+
+Iterations: 5000
+Tabu List Size: 15
+Number of Neighbors: 10
+1 458438 7.585
+2 452227 7.685
+3 456075 7.834
+4 466694 7.665
+5 454650 7.654
+
+Iterations: 5000
+Tabu List Size: 15
+Number of Neighbors: 15
+1 432030 11.447
+2 474319 11.582
+3 444468 11.597
+4 449227 11.426
+5 440441 11.736
+
+Iterations: 10000
+Tabu List Size: 5
+Number of Neighbors: 5
+1 471553 7.751
+2 474039 7.818
+3 465879 7.931
+4 468409 7.846
+5 475496 7.826
+
+Iterations: 10000
+Tabu List Size: 5
+Number of Neighbors: 10
+1 462781 15.484
+2 439356 15.183
+3 442599 15.333
+4 467400 15.462
+5 468448 15.533
+
+Iterations: 10000
+Tabu List Size: 5
+Number of Neighbors: 15
+1 466028 22.839
+2 466563 22.966
+3 455306 23.183
+4 463251 23.165
+5 468124 22.907
+
+Iterations: 10000
+Tabu List Size: 10
+Number of Neighbors: 5
+1 466284 7.801
+2 465371 7.869
+3 469678 7.716
+4 437720 7.918
+5 482227 7.742
+
+Iterations: 10000
+Tabu List Size: 10
+Number of Neighbors: 10
+1 476515 15.381
+2 451468 15.54
+3 475174 15.106
+4 460521 15.47
+5 466798 15.725
+
+Iterations: 10000
+Tabu List Size: 10
+Number of Neighbors: 15
+1 471471 22.884
+2 466812 22.786
+3 465320 23.391
+4 451665 22.944
+5 468929 23.089
+
+Iterations: 10000
+Tabu List Size: 15
+Number of Neighbors: 5
+1 465244 7.963
+2 463266 8.021
+3 457391 8.098
+4 450783 8.067
+5 457698 7.765
+
+Iterations: 10000
+Tabu List Size: 15
+Number of Neighbors: 10
+1 468058 15.16
+2 462426 15.216
+3 459365 15.413
+4 473620 15.393
+5 468878 15.595
+
+Iterations: 10000
+Tabu List Size: 15
+Number of Neighbors: 15
+1 482106 22.886
+2 468429 22.875
+3 480108 23.005
+4 471815 22.699
+5 469530 22.916
+
+Iterations: 500
+Tabu List Size: 15
+Number of Neighbors: 10
+1 374927 0.721
+2 407785 0.764
+3 396697 0.745
+4 401994 0.73
+5 403500 0.73
+
+Iterations: 500
+Tabu List Size: 15
+Number of Neighbors: 25
+1 438293 1.819
+2 447074 1.783
+3 425994 1.845
+4 434798 1.796
+5 432832 1.846
+
+Iterations: 500
+Tabu List Size: 15
+Number of Neighbors: 50
+1 433500 3.718
+2 433494 3.62
+3 434107 3.735
+4 435306 3.624
+5 446956 3.637
+
+Iterations: 500
+Tabu List Size: 30
+Number of Neighbors: 10
+1 423427 0.714
+2 401379 0.715
+3 421789 0.698
+4 436170 0.708
+5 393444 0.758
+
+Iterations: 500
+Tabu List Size: 30
+Number of Neighbors: 25
+1 449034 1.784
+2 428467 1.778
+3 430277 1.792
+4 423304 1.894
+5 460297 1.765
+
+Iterations: 500
+Tabu List Size: 30
+Number of Neighbors: 50
+1 445350 3.734
+2 463036 3.641
+3 459474 3.71
+4 438825 3.576
+5 460366 3.59
+
+Iterations: 500
+Tabu List Size: 50
+Number of Neighbors: 10
+1 413645 0.718
+2 410481 0.724
+3 422969 0.714
+4 412783 0.7
+5 417216 0.719
+
+Iterations: 500
+Tabu List Size: 50
+Number of Neighbors: 25
+1 450230 1.797
+2 428160 1.777
+3 423777 1.79
+4 462884 1.78
+5 448363 1.853
+
+Iterations: 500
+Tabu List Size: 50
+Number of Neighbors: 50
+1 453615 3.592
+2 475878 3.639
+3 461457 3.596
+4 437336 3.654
+5 452679 3.64
+
+Iterations: 5000
+Tabu List Size: 15
+Number of Neighbors: 10
+1 464340 7.743
+2 448157 7.77
+3 445819 7.684
+4 464862 7.731
+5 456331 7.631
+
+Iterations: 5000
+Tabu List Size: 15
+Number of Neighbors: 25
+1 452235 19.226
+2 479885 18.977
+3 459822 19.302
+4 453243 18.831
+5 463576 18.985
+
+Iterations: 5000
+Tabu List Size: 15
+Number of Neighbors: 50
+1 469002 38.334
+2 463799 38.79
+3 470419 37.998
+4 489171 37.587
+5 461828 37.869
+
+Iterations: 5000
+Tabu List Size: 30
+Number of Neighbors: 10
+1 462590 7.815
+2 470144 7.831
+3 458736 7.888
+4 454921 7.688
+5 455274 7.685
+
+Iterations: 5000
+Tabu List Size: 30
+Number of Neighbors: 25
+1 450103 19.551
+2 473309 19.088
+3 444015 19.195
+4 469626 19.226
+5 474157 19.188
+
+Iterations: 5000
+Tabu List Size: 30
+Number of Neighbors: 50
+1 473369 38.125
+2 470175 38.633
+3 460731 38.184
+4 478712 38.127
+5 473206 38.328
+
+Iterations: 5000
+Tabu List Size: 50
+Number of Neighbors: 10
+1 461650 7.836
+2 470054 7.788
+3 453955 7.885
+4 455640 7.603
+5 471171 7.805
+
+Iterations: 5000
+Tabu List Size: 50
+Number of Neighbors: 25
+1 470098 19.22
+2 483087 19.401
+3 466726 19.518
+4 473817 19.507
+5 439411 19.229
+
+Iterations: 5000
+Tabu List Size: 50
+Number of Neighbors: 50
+1 464420 38.019
+2 481574 38.734
+3 478292 38.646
+4 433158 38.415
+5 465445 38.955
+
+Iterations: 25000
+Tabu List Size: 15
+Number of Neighbors: 10
+1 459401 38.901
+2 482291 39.028
+3 472442 38.61
+4 468653 38.339
+5 479591 39.369
+
+Iterations: 25000
+Tabu List Size: 15
+Number of Neighbors: 25
+1 484833 95.26
+2 459565 96.108
+3 477972 95.032
+4 480026 94.823
+5 472736 95.809
+
+Iterations: 25000
+Tabu List Size: 15
+Number of Neighbors: 50
+1 481552 189.768
+2 463999 192.475
+3 475568 190.193
+4 470379 191.108
+5 446534 191.565
+
+Iterations: 25000
+Tabu List Size: 30
+Number of Neighbors: 10
+1 469155 38.89
+2 454037 38.81
+3 456221 39.267
+4 465304 38.9
+5 463621 39.123
+
+Iterations: 25000
+Tabu List Size: 30
+Number of Neighbors: 25
+1 468102 96.527
+2 445102 96.325
+3 476606 95.567
+4 466266 95.391
+5 491274 95.481
+
+Iterations: 25000
+Tabu List Size: 30
+Number of Neighbors: 50
+1 476397 193.525
+2 475693 193.147
+3 470249 192.038
+4 475893 191.974
+5 482615 190.454
+
+Iterations: 25000
+Tabu List Size: 50
+Number of Neighbors: 10
+1 459224 39.358
+2 472281 39.589
+3 459935 39.631
+4 471915 38.7
+5 468013 39.315
+
+Iterations: 25000
+Tabu List Size: 50
+Number of Neighbors: 25
+1 485449 97.065
+2 473530 95.997
+3 460717 96.491
+4 469507 97.336
+5 478940 97.369
+
+Iterations: 25000
+Tabu List Size: 50
+Number of Neighbors: 50
+1 497646 193.137
+2 475228 191.386
+3 479693 192.994
+4 470808 192.181
+5 477224 192.05
+
+Iterations: 50000
+Tabu List Size: 15
+Number of Neighbors: 10
+1 457453 78.27
+2 470499 78.404
+3 490426 77.953
+4 443891 77.402
+5 485030 76.468
+
+Iterations: 50000
+Tabu List Size: 15
+Number of Neighbors: 25
+1 464475 191.37
+2 460037 191.911
+3 469377 192.302
+4 472866 192.949
+5 482051 192.342
+
+Iterations: 50000
+Tabu List Size: 15
+Number of Neighbors: 50
+1 464120 382.886
+2 491745 381.627
+3 475547 377.992
+4 481881 380.347
+5 462320 386.799
+
+Iterations: 50000
+Tabu List Size: 30
+Number of Neighbors: 10
+1 455590 78.495
+2 477949 77.912
+3 481838 77.658
+4 482799 77.462
+5 465032 78.028
+
+Iterations: 50000
+Tabu List Size: 30
+Number of Neighbors: 25
+1 469459 192.96
+2 466831 193.094
+3 486841 193.719
+4 465454 193.425
+5 491505 192.241
+
+Iterations: 50000
+Tabu List Size: 30
+Number of Neighbors: 50
+1 472322 382.75
+2 472980 384.057
+3 465724 383.759
+4 473035 385.931
+5 470897 386.372
+
+Iterations: 50000
+Tabu List Size: 50
+Number of Neighbors: 10
+1 481753 78.54
+2 476619 78.877
+3 484188 79.077
+4 475740 79.112
+5 476470 77.75
+
+Iterations: 50000
+Tabu List Size: 50
+Number of Neighbors: 25
+1 459647 194.317
+2 459481 195.274
+3 491198 193.373
+4 463302 192.503
+5 477462 191.792
+
+Iterations: 50000
+Tabu List Size: 50
+Number of Neighbors: 50
+1 458837 388.895
+2 469622 382.548
+3 473538 387.963
+4 454709 386.933
+5 477001 385.98

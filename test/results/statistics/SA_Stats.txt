@@ -1,0 +1,224 @@
+Simulated Annealing Results Summary
+-----------------------------------
+
+Parameters: Alpha: 0.9, Initial Temp: 100.0, Stopping Temp: 10.0
+    Evaluation Scores -> Average: 86173.60, Std Dev: 59799.42, Worst (min): 20039.00, Best (max): 170460.00
+    Runtimes (s)      -> Average: 0.009, Std Dev: 0.000
+
+Parameters: Alpha: 0.9, Initial Temp: 100.0, Stopping Temp: 20.0
+    Evaluation Scores -> Average: 91629.00, Std Dev: 20740.53, Worst (min): 62673.00, Best (max): 116194.00
+    Runtimes (s)      -> Average: 0.007, Std Dev: 0.000
+
+Parameters: Alpha: 0.9, Initial Temp: 100.0, Stopping Temp: 30.0
+    Evaluation Scores -> Average: 59344.80, Std Dev: 26292.76, Worst (min): 31827.00, Best (max): 93750.00
+    Runtimes (s)      -> Average: 0.005, Std Dev: 0.001
+
+Parameters: Alpha: 0.9, Initial Temp: 200.0, Stopping Temp: 10.0
+    Evaluation Scores -> Average: 82542.20, Std Dev: 33370.62, Worst (min): 60306.00, Best (max): 140268.00
+    Runtimes (s)      -> Average: 0.012, Std Dev: 0.001
+
+Parameters: Alpha: 0.9, Initial Temp: 200.0, Stopping Temp: 20.0
+    Evaluation Scores -> Average: 69456.80, Std Dev: 24893.78, Worst (min): 37176.00, Best (max): 100177.00
+    Runtimes (s)      -> Average: 0.009, Std Dev: 0.001
+
+Parameters: Alpha: 0.9, Initial Temp: 200.0, Stopping Temp: 30.0
+    Evaluation Scores -> Average: 74032.20, Std Dev: 29080.38, Worst (min): 42562.00, Best (max): 102577.00
+    Runtimes (s)      -> Average: 0.008, Std Dev: 0.001
+
+Parameters: Alpha: 0.9, Initial Temp: 300.0, Stopping Temp: 10.0
+    Evaluation Scores -> Average: 101890.20, Std Dev: 29756.76, Worst (min): 76804.00, Best (max): 137057.00
+    Runtimes (s)      -> Average: 0.013, Std Dev: 0.000
+
+Parameters: Alpha: 0.9, Initial Temp: 300.0, Stopping Temp: 20.0
+    Evaluation Scores -> Average: 74192.60, Std Dev: 34426.21, Worst (min): 34763.00, Best (max): 127721.00
+    Runtimes (s)      -> Average: 0.010, Std Dev: 0.001
+
+Parameters: Alpha: 0.9, Initial Temp: 300.0, Stopping Temp: 30.0
+    Evaluation Scores -> Average: 90748.80, Std Dev: 33946.57, Worst (min): 51854.00, Best (max): 144281.00
+    Runtimes (s)      -> Average: 0.009, Std Dev: 0.001
+
+Parameters: Alpha: 0.95, Initial Temp: 100.0, Stopping Temp: 10.0
+    Evaluation Scores -> Average: 85740.80, Std Dev: 36615.52, Worst (min): 56379.00, Best (max): 149667.00
+    Runtimes (s)      -> Average: 0.016, Std Dev: 0.001
+
+Parameters: Alpha: 0.95, Initial Temp: 100.0, Stopping Temp: 20.0
+    Evaluation Scores -> Average: 103308.60, Std Dev: 17507.50, Worst (min): 84212.00, Best (max): 130500.00
+    Runtimes (s)      -> Average: 0.012, Std Dev: 0.000
+
+Parameters: Alpha: 0.95, Initial Temp: 100.0, Stopping Temp: 30.0
+    Evaluation Scores -> Average: 69998.60, Std Dev: 23386.38, Worst (min): 52085.00, Best (max): 111017.00
+    Runtimes (s)      -> Average: 0.009, Std Dev: 0.001
+
+Parameters: Alpha: 0.95, Initial Temp: 200.0, Stopping Temp: 10.0
+    Evaluation Scores -> Average: 122419.80, Std Dev: 45396.04, Worst (min): 71118.00, Best (max): 190262.00
+    Runtimes (s)      -> Average: 0.021, Std Dev: 0.001
+
+Parameters: Alpha: 0.95, Initial Temp: 200.0, Stopping Temp: 20.0
+    Evaluation Scores -> Average: 95755.60, Std Dev: 21941.12, Worst (min): 64402.00, Best (max): 121237.00
+    Runtimes (s)      -> Average: 0.018, Std Dev: 0.001
+
+Parameters: Alpha: 0.95, Initial Temp: 200.0, Stopping Temp: 30.0
+    Evaluation Scores -> Average: 115348.00, Std Dev: 64159.31, Worst (min): 40119.00, Best (max): 207462.00
+    Runtimes (s)      -> Average: 0.014, Std Dev: 0.001
+
+Parameters: Alpha: 0.95, Initial Temp: 300.0, Stopping Temp: 10.0
+    Evaluation Scores -> Average: 146354.00, Std Dev: 61387.83, Worst (min): 73362.00, Best (max): 207305.00
+    Runtimes (s)      -> Average: 0.027, Std Dev: 0.001
+
+Parameters: Alpha: 0.95, Initial Temp: 300.0, Stopping Temp: 20.0
+    Evaluation Scores -> Average: 108539.80, Std Dev: 48475.39, Worst (min): 55011.00, Best (max): 185646.00
+    Runtimes (s)      -> Average: 0.020, Std Dev: 0.002
+
+Parameters: Alpha: 0.95, Initial Temp: 300.0, Stopping Temp: 30.0
+    Evaluation Scores -> Average: 121203.60, Std Dev: 40615.00, Worst (min): 78527.00, Best (max): 181369.00
+    Runtimes (s)      -> Average: 0.016, Std Dev: 0.001
+
+Parameters: Alpha: 0.99, Initial Temp: 100.0, Stopping Temp: 10.0
+    Evaluation Scores -> Average: 228626.60, Std Dev: 40215.47, Worst (min): 176049.00, Best (max): 284633.00
+    Runtimes (s)      -> Average: 0.098, Std Dev: 0.007
+
+Parameters: Alpha: 0.99, Initial Temp: 100.0, Stopping Temp: 20.0
+    Evaluation Scores -> Average: 213555.80, Std Dev: 71792.40, Worst (min): 130939.00, Best (max): 302248.00
+    Runtimes (s)      -> Average: 0.067, Std Dev: 0.003
+
+Parameters: Alpha: 0.99, Initial Temp: 100.0, Stopping Temp: 30.0
+    Evaluation Scores -> Average: 193365.00, Std Dev: 29691.64, Worst (min): 148722.00, Best (max): 224197.00
+    Runtimes (s)      -> Average: 0.047, Std Dev: 0.003
+
+Parameters: Alpha: 0.99, Initial Temp: 200.0, Stopping Temp: 10.0
+    Evaluation Scores -> Average: 270230.00, Std Dev: 24436.78, Worst (min): 244900.00, Best (max): 308199.00
+    Runtimes (s)      -> Average: 0.133, Std Dev: 0.005
+
+Parameters: Alpha: 0.99, Initial Temp: 200.0, Stopping Temp: 20.0
+    Evaluation Scores -> Average: 240050.60, Std Dev: 68606.51, Worst (min): 148573.00, Best (max): 313980.00
+    Runtimes (s)      -> Average: 0.107, Std Dev: 0.012
+
+Parameters: Alpha: 0.99, Initial Temp: 200.0, Stopping Temp: 30.0
+    Evaluation Scores -> Average: 198323.80, Std Dev: 36710.29, Worst (min): 137359.00, Best (max): 228186.00
+    Runtimes (s)      -> Average: 0.081, Std Dev: 0.004
+
+Parameters: Alpha: 0.99, Initial Temp: 300.0, Stopping Temp: 10.0
+    Evaluation Scores -> Average: 263259.40, Std Dev: 61826.47, Worst (min): 187703.00, Best (max): 318962.00
+    Runtimes (s)      -> Average: 0.150, Std Dev: 0.005
+
+Parameters: Alpha: 0.99, Initial Temp: 300.0, Stopping Temp: 20.0
+    Evaluation Scores -> Average: 261216.80, Std Dev: 56162.24, Worst (min): 168060.00, Best (max): 320187.00
+    Runtimes (s)      -> Average: 0.116, Std Dev: 0.009
+
+Parameters: Alpha: 0.99, Initial Temp: 300.0, Stopping Temp: 30.0
+    Evaluation Scores -> Average: 219829.80, Std Dev: 55699.33, Worst (min): 172040.00, Best (max): 310232.00
+    Runtimes (s)      -> Average: 0.099, Std Dev: 0.005
+
+Parameters: Alpha: 0.99, Initial Temp: 500.0, Stopping Temp: 50.0
+    Evaluation Scores -> Average: 242549.00, Std Dev: 31257.78, Worst (min): 192594.00, Best (max): 271184.00
+    Runtimes (s)      -> Average: 0.097, Std Dev: 0.004
+
+Parameters: Alpha: 0.99, Initial Temp: 500.0, Stopping Temp: 100.0
+    Evaluation Scores -> Average: 194072.20, Std Dev: 52677.93, Worst (min): 140164.00, Best (max): 250703.00
+    Runtimes (s)      -> Average: 0.067, Std Dev: 0.002
+
+Parameters: Alpha: 0.99, Initial Temp: 500.0, Stopping Temp: 200.0
+    Evaluation Scores -> Average: 182046.20, Std Dev: 39519.03, Worst (min): 150974.00, Best (max): 239058.00
+    Runtimes (s)      -> Average: 0.036, Std Dev: 0.002
+
+Parameters: Alpha: 0.99, Initial Temp: 1000.0, Stopping Temp: 50.0
+    Evaluation Scores -> Average: 222578.40, Std Dev: 37958.55, Worst (min): 179974.00, Best (max): 281428.00
+    Runtimes (s)      -> Average: 0.124, Std Dev: 0.007
+
+Parameters: Alpha: 0.99, Initial Temp: 1000.0, Stopping Temp: 100.0
+    Evaluation Scores -> Average: 246917.40, Std Dev: 59533.77, Worst (min): 143967.00, Best (max): 292467.00
+    Runtimes (s)      -> Average: 0.091, Std Dev: 0.008
+
+Parameters: Alpha: 0.99, Initial Temp: 1000.0, Stopping Temp: 200.0
+    Evaluation Scores -> Average: 235685.40, Std Dev: 44261.96, Worst (min): 193533.00, Best (max): 310325.00
+    Runtimes (s)      -> Average: 0.065, Std Dev: 0.002
+
+Parameters: Alpha: 0.99, Initial Temp: 2000.0, Stopping Temp: 50.0
+    Evaluation Scores -> Average: 252193.60, Std Dev: 46144.64, Worst (min): 203110.00, Best (max): 303946.00
+    Runtimes (s)      -> Average: 0.162, Std Dev: 0.004
+
+Parameters: Alpha: 0.99, Initial Temp: 2000.0, Stopping Temp: 100.0
+    Evaluation Scores -> Average: 260183.60, Std Dev: 50725.23, Worst (min): 208580.00, Best (max): 313578.00
+    Runtimes (s)      -> Average: 0.130, Std Dev: 0.004
+
+Parameters: Alpha: 0.99, Initial Temp: 2000.0, Stopping Temp: 200.0
+    Evaluation Scores -> Average: 252247.20, Std Dev: 45494.36, Worst (min): 200934.00, Best (max): 318646.00
+    Runtimes (s)      -> Average: 0.097, Std Dev: 0.004
+
+Parameters: Alpha: 0.995, Initial Temp: 500.0, Stopping Temp: 50.0
+    Evaluation Scores -> Average: 299499.20, Std Dev: 22647.92, Worst (min): 268326.00, Best (max): 323024.00
+    Runtimes (s)      -> Average: 0.214, Std Dev: 0.016
+
+Parameters: Alpha: 0.995, Initial Temp: 500.0, Stopping Temp: 100.0
+    Evaluation Scores -> Average: 254003.80, Std Dev: 71188.89, Worst (min): 164131.00, Best (max): 348885.00
+    Runtimes (s)      -> Average: 0.140, Std Dev: 0.004
+
+Parameters: Alpha: 0.995, Initial Temp: 500.0, Stopping Temp: 200.0
+    Evaluation Scores -> Average: 218399.20, Std Dev: 29204.68, Worst (min): 181693.00, Best (max): 252424.00
+    Runtimes (s)      -> Average: 0.073, Std Dev: 0.005
+
+Parameters: Alpha: 0.995, Initial Temp: 1000.0, Stopping Temp: 50.0
+    Evaluation Scores -> Average: 319775.60, Std Dev: 55576.62, Worst (min): 231088.00, Best (max): 382266.00
+    Runtimes (s)      -> Average: 0.285, Std Dev: 0.004
+
+Parameters: Alpha: 0.995, Initial Temp: 1000.0, Stopping Temp: 100.0
+    Evaluation Scores -> Average: 316436.20, Std Dev: 17641.15, Worst (min): 290108.00, Best (max): 337479.00
+    Runtimes (s)      -> Average: 0.212, Std Dev: 0.008
+
+Parameters: Alpha: 0.995, Initial Temp: 1000.0, Stopping Temp: 200.0
+    Evaluation Scores -> Average: 270078.20, Std Dev: 48020.43, Worst (min): 214580.00, Best (max): 316185.00
+    Runtimes (s)      -> Average: 0.142, Std Dev: 0.006
+
+Parameters: Alpha: 0.995, Initial Temp: 2000.0, Stopping Temp: 50.0
+    Evaluation Scores -> Average: 333310.20, Std Dev: 33415.61, Worst (min): 293902.00, Best (max): 366265.00
+    Runtimes (s)      -> Average: 0.355, Std Dev: 0.010
+
+Parameters: Alpha: 0.995, Initial Temp: 2000.0, Stopping Temp: 100.0
+    Evaluation Scores -> Average: 340562.40, Std Dev: 33358.63, Worst (min): 306415.00, Best (max): 394417.00
+    Runtimes (s)      -> Average: 0.285, Std Dev: 0.012
+
+Parameters: Alpha: 0.995, Initial Temp: 2000.0, Stopping Temp: 200.0
+    Evaluation Scores -> Average: 297477.60, Std Dev: 36225.81, Worst (min): 260975.00, Best (max): 356299.00
+    Runtimes (s)      -> Average: 0.211, Std Dev: 0.014
+
+Parameters: Alpha: 0.999, Initial Temp: 500.0, Stopping Temp: 50.0
+    Evaluation Scores -> Average: 417613.20, Std Dev: 32073.56, Worst (min): 373485.00, Best (max): 449615.00
+    Runtimes (s)      -> Average: 1.271, Std Dev: 0.036
+
+Parameters: Alpha: 0.999, Initial Temp: 500.0, Stopping Temp: 100.0
+    Evaluation Scores -> Average: 396462.60, Std Dev: 34757.49, Worst (min): 335906.00, Best (max): 424616.00
+    Runtimes (s)      -> Average: 0.864, Std Dev: 0.031
+
+Parameters: Alpha: 0.999, Initial Temp: 500.0, Stopping Temp: 200.0
+    Evaluation Scores -> Average: 365167.60, Std Dev: 21842.08, Worst (min): 326649.00, Best (max): 380406.00
+    Runtimes (s)      -> Average: 0.468, Std Dev: 0.023
+
+Parameters: Alpha: 0.999, Initial Temp: 1000.0, Stopping Temp: 50.0
+    Evaluation Scores -> Average: 419275.80, Std Dev: 19946.38, Worst (min): 398864.00, Best (max): 445769.00
+    Runtimes (s)      -> Average: 1.682, Std Dev: 0.042
+
+Parameters: Alpha: 0.999, Initial Temp: 1000.0, Stopping Temp: 100.0
+    Evaluation Scores -> Average: 404741.20, Std Dev: 28299.61, Worst (min): 358262.00, Best (max): 435506.00
+    Runtimes (s)      -> Average: 1.248, Std Dev: 0.026
+
+Parameters: Alpha: 0.999, Initial Temp: 1000.0, Stopping Temp: 200.0
+    Evaluation Scores -> Average: 398549.80, Std Dev: 27307.48, Worst (min): 358389.00, Best (max): 427435.00
+    Runtimes (s)      -> Average: 0.866, Std Dev: 0.024
+
+Parameters: Alpha: 0.999, Initial Temp: 2000.0, Stopping Temp: 50.0
+    Evaluation Scores -> Average: 441291.60, Std Dev: 24395.46, Worst (min): 415283.00, Best (max): 473023.00
+    Runtimes (s)      -> Average: 2.076, Std Dev: 0.027
+
+Parameters: Alpha: 0.999, Initial Temp: 2000.0, Stopping Temp: 100.0
+    Evaluation Scores -> Average: 436908.80, Std Dev: 21021.24, Worst (min): 408523.00, Best (max): 465869.00
+    Runtimes (s)      -> Average: 1.630, Std Dev: 0.040
+
+Parameters: Alpha: 0.999, Initial Temp: 2000.0, Stopping Temp: 200.0
+    Evaluation Scores -> Average: 425666.20, Std Dev: 21618.89, Worst (min): 402586.00, Best (max): 449438.00
+    Runtimes (s)      -> Average: 1.234, Std Dev: 0.037
+
+Overall Results Across All Runs
+-------------------------------
+Total Runs: 270
+Overall Evaluation Score -> Average: 226496.83, Std Dev: 120196.88, Worst (min): 20039.00, Best (max): 473023.00
+Overall Runtime (s)      -> Average: 0.283, Std Dev: 0.483
