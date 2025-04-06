@@ -115,7 +115,7 @@ def update_parameters(*args):
 
 # Main window
 window = tk.Tk()
-window.title("Algorithm Interface")
+window.title("Algorithm Runner")
 
 # Algorithm Selection
 algorithm_label = tk.Label(window, text="Select Algorithm:")
@@ -170,14 +170,12 @@ local_iterations_label = tk.Label(local_frame, text="Max Iterations:")
 local_iterations_label.pack(side=tk.TOP)
 local_iterations_entry = tk.Entry(local_frame, width=10)
 local_iterations_entry.pack(side=tk.TOP)
-local_iterations_entry.insert(0, "1000") #default
+local_iterations_entry.insert(0, "100") #default
 local_neighbors_label = tk.Label(local_frame, text="Number of Neighbors:")
 local_neighbors_label.pack(side=tk.TOP)
 local_neighbors_entry = tk.Entry(local_frame, width=10)
 local_neighbors_entry.pack(side=tk.TOP)
-local_neighbors_entry.insert(0, "10") #default
-local_first_accept_label = tk.Label(local_frame, text="First Accept:")
-local_first_accept_label.pack(side=tk.TOP)
+local_neighbors_entry.insert(0, "5") #default
 local_first_accept_var = tk.BooleanVar(value=True)
 local_first_accept_check = tk.Checkbutton(local_frame, text="Enable First Accept", variable=local_first_accept_var)
 local_first_accept_check.pack(side=tk.TOP)
@@ -199,17 +197,17 @@ tabu_iterations_label = tk.Label(tabu_frame, text="Max Iterations:")
 tabu_iterations_label.pack(side=tk.TOP)
 tabu_iterations_entry = tk.Entry(tabu_frame, width=10)
 tabu_iterations_entry.pack(side=tk.TOP)
-tabu_iterations_entry.insert(0, "1000") #default
-tabu_neighbors_label = tk.Label(tabu_frame, text="Number of Neighbors:")
-tabu_neighbors_label.pack(side=tk.TOP)
-tabu_neighbors_entry = tk.Entry(tabu_frame, width=10)
-tabu_neighbors_entry.pack(side=tk.TOP)
-tabu_neighbors_entry.insert(0, "10") #default
+tabu_iterations_entry.insert(0, "100") #default
 tabu_size_label = tk.Label(tabu_frame, text="Tabu List Size:")
 tabu_size_label.pack(side=tk.TOP)
 tabu_size_entry = tk.Entry(tabu_frame, width=10)
 tabu_size_entry.pack(side=tk.TOP)
 tabu_size_entry.insert(0, "10") #default
+tabu_neighbors_label = tk.Label(tabu_frame, text="Number of Neighbors:")
+tabu_neighbors_label.pack(side=tk.TOP)
+tabu_neighbors_entry = tk.Entry(tabu_frame, width=10)
+tabu_neighbors_entry.pack(side=tk.TOP)
+tabu_neighbors_entry.insert(0, "5") #default
 
 # Iterated Local Search
 ils_frame = tk.Frame(window)
@@ -222,17 +220,17 @@ ils_ils_iterations_label = tk.Label(ils_frame, text="ILS Iterations:")
 ils_ils_iterations_label.pack(side=tk.TOP)
 ils_ils_iterations_entry = tk.Entry(ils_frame, width=10)
 ils_ils_iterations_entry.pack(side=tk.TOP)
-ils_ils_iterations_entry.insert(0, "10") #default
+ils_ils_iterations_entry.insert(0, "20") #default
 ils_neighbors_label = tk.Label(ils_frame, text="Number of Neighbors:")
 ils_neighbors_label.pack(side=tk.TOP)
 ils_neighbors_entry = tk.Entry(ils_frame, width=10)
 ils_neighbors_entry.pack(side=tk.TOP)
-ils_neighbors_entry.insert(0, "10") #default
+ils_neighbors_entry.insert(0, "5") #default
 ils_perturbation_label = tk.Label(ils_frame, text="Perturbation Strength:")
 ils_perturbation_label.pack(side=tk.TOP)
 ils_perturbation_entry = tk.Entry(ils_frame, width=10)
 ils_perturbation_entry.pack(side=tk.TOP)
-ils_perturbation_entry.insert(0, "5") #default
+ils_perturbation_entry.insert(0, "3") #default
 
 # Genetic Algorithm
 genetic_frame = tk.Frame(window)
