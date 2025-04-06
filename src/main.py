@@ -5,19 +5,24 @@ from utils import *
 from algorithms import *
 from tkinter import filedialog, ttk
 
+# Function to run the selected algorithm
 def run_algorithm():
+    # Fetch selected algorithm and dataset
     algorithm = algorithm_var.get()
     data_file = data_file_entry.get()
 
+    # Parse the dataset
     dataTable = read_dataset(data_file)
     if dataTable is None:
         print("\nError reading the dataset.")
         return
 
+    # Create a random initial solution
     solution = None
     initial_solution = createRandomSolution(dataTable)
     initial_solution_score = evaluateSolution(dataTable, initial_solution)
 
+    # For each algorithm, get the parameters and run the algorithm
     print(f"\nRunning {algorithm} on {data_file}")
 
     if algorithm == "Hill Climbing":
@@ -38,6 +43,7 @@ def run_algorithm():
         first_accept = local_first_accept_var.get()
         random_restart = local_random_restart_var.get()
 
+        # If random restart is enabled, get the number of restarts
         if random_restart:
             num_restarts = int(local_random_num_entry.get())
             solution = local_search_random_restart(dataTable, num_restarts, max_iterations, num_neighbors, first_accept)
@@ -69,9 +75,10 @@ def run_algorithm():
         solution = genetic_algorithm(dataTable, population_size, generations, mutation_rate, elitism_percentage)
         print(f"\nGenetic Algorithm params: population_size={population_size}, generations={generations}, mutation_rate={mutation_rate}, elitism_percentage={elitism_percentage}")
 
-    else:
+    else: # Unknown algorithm
         print("Unknown algorithm selected.")
 
+    # Evaluate the final solution, write to output file, and display results
     if solution is not None:
         final_score = evaluateSolution(dataTable, solution)
         result_label.config(text=f"Initial Score: {initial_solution_score:.2f}\nFinal Score: {final_score:.2f}")
@@ -80,14 +87,16 @@ def run_algorithm():
         print(f"Final Score: {final_score:.2f}")
         print("\nSolution written to output.txt")
         print("Algorithm completed successfully.")
-    else:
+    else: # Algorithm failed to find a solution
         result_label.config(text="Algorithm failed to find a solution.")
 
+# Function to select a data file
 def select_file():
     file_path = filedialog.askopenfilename(initialdir="../data", title="Select a Data File")
     data_file_entry.delete(0, tk.END)
     data_file_entry.insert(0, file_path)
 
+# Function to update the displayed parameters based on the selected algorithm
 def update_parameters(*args):
     algorithm = algorithm_var.get()
 
@@ -138,13 +147,14 @@ browse_button = tk.Button(window, text="Browse", command=select_file)
 browse_button.pack(side=tk.TOP)
 
 # Algorithm Parameters - Frames for each algorithm
+
 # Hill Climbing
 hill_frame = tk.Frame(window)
 hill_neighbors_label = tk.Label(hill_frame, text="Number of Neighbors:")
 hill_neighbors_label.pack(side=tk.TOP)
 hill_neighbors_entry = tk.Entry(hill_frame, width=10)
 hill_neighbors_entry.pack(side=tk.TOP)
-hill_neighbors_entry.insert(0, "5") #default
+hill_neighbors_entry.insert(0, "10") #default
 
 # Simulated Annealing
 annealing_frame = tk.Frame(window)
@@ -197,7 +207,7 @@ tabu_iterations_label = tk.Label(tabu_frame, text="Max Iterations:")
 tabu_iterations_label.pack(side=tk.TOP)
 tabu_iterations_entry = tk.Entry(tabu_frame, width=10)
 tabu_iterations_entry.pack(side=tk.TOP)
-tabu_iterations_entry.insert(0, "100") #default
+tabu_iterations_entry.insert(0, "150") #default
 tabu_size_label = tk.Label(tabu_frame, text="Tabu List Size:")
 tabu_size_label.pack(side=tk.TOP)
 tabu_size_entry = tk.Entry(tabu_frame, width=10)
@@ -255,6 +265,7 @@ genetic_elitism_entry = tk.Entry(genetic_frame, width=10)
 genetic_elitism_entry.pack(side=tk.TOP)
 genetic_elitism_entry.insert(0, "1") #default
 
+# Bind the algorithm selection to update parameters
 algorithm_var.trace("w", update_parameters)
 
 # Run Algorithm Button
