@@ -1,10 +1,7 @@
-from xml.dom.minidom import ProcessingInstruction
+from src.utils import *
 
-from src.utils import createRandomSolution, evaluateSolution, select_parents, crossover, mutate, elitism , adaptive_k
-
-
-def genetic_algorithm(graph, population_size=50, generations=100, mutation_rate=0.1, elitism_percentage=1):
-    population = [createRandomSolution(graph) for _ in range(population_size)]
+def genetic_algorithm(dataTable, population_size=50, generations=100, mutation_rate=0.1, elitism_percentage=1):
+    population = [createRandomSolution(dataTable) for _ in range(population_size)]
     elitism_count = int(population_size * elitism_percentage / 100)
 
     patience = generations * 0.1
@@ -12,12 +9,9 @@ def genetic_algorithm(graph, population_size=50, generations=100, mutation_rate=
     best_fitness = 0
     best_solution = None
 
-
     for generation in range(generations):
-
         k = adaptive_k(generation, generations, population_size)
-
-        fitness_scores = [evaluateSolution(graph, solution) for solution in population]
+        fitness_scores = [evaluateSolution(dataTable, solution) for solution in population]
 
         for i, fitness in enumerate(fitness_scores):
             if fitness > best_fitness:
@@ -34,8 +28,7 @@ def genetic_algorithm(graph, population_size=50, generations=100, mutation_rate=
         parents = select_parents(population, fitness_scores,k)
         offspring = crossover(parents)
 
-        mutate(offspring, mutation_rate, graph,fitness_scores)
-        population = elites + sorted(offspring, key=lambda sol: evaluateSolution(graph, sol), reverse=True)[:population_size - elitism_count]
+        mutate(offspring, mutation_rate, dataTable, fitness_scores)
+        population = elites + sorted(offspring, key=lambda sol: evaluateSolution(dataTable, sol), reverse=True)[:population_size - elitism_count]
 
     return best_solution
-

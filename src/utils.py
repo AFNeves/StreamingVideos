@@ -1,5 +1,4 @@
 import random
-import heapq
 
 from copy import deepcopy
 
@@ -111,16 +110,11 @@ def generatePerturbation(dataTable, solution, perturbation_strength=2):
 
     return solution
 
-#Genetic Utils
-
-#Make k adaptive so higher pressure in later generations and lower in earlier generations
 def adaptive_k(gen_number, max_gens, pop_size):
     start_k = 2
     end_k = int(pop_size * 0.15)
     return int(start_k + (end_k - start_k) * (gen_number / max_gens))
 
-
-#Tournament Selection
 def select_parents(population, fitness_scores,k=3):
     selected = []
     for _ in range(len(population)):
@@ -128,7 +122,6 @@ def select_parents(population, fitness_scores,k=3):
         winner = max(tournament, key=lambda x: x[1])[0]
         selected.append(winner)
     return selected
-
 
 def crossover(parents):
     offspring = []
@@ -140,7 +133,6 @@ def crossover(parents):
             child2 = {**parent2, **{k: parent1[k] for k in list(parent1.keys())[split:]}}
             offspring.extend([child1, child2])
     return offspring
-
 
 def mutate(population, mutation_rate, graph, fitness_scores):
     max_fitness = max(fitness_scores) if fitness_scores else 1
@@ -165,5 +157,3 @@ def elitism(population, fitness_scores, elitism_count):
     elite_indices = sorted(range(len(fitness_scores)), key=lambda i: fitness_scores[i], reverse=True)[:elitism_count]
     elites = [population[i] for i in elite_indices]
     return elites
-
-
