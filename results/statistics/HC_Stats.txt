@@ -1,0 +1,32 @@
+Hill Climbing Algorithm Results Summary
+---------------------------------------
+
+Number of Neighbors: 5
+    Evaluation Scores -> Average: 64512.80, Std Dev: 19272.64, Worst (min): 44742.00, Best (max): 88852.00
+    Runtimes (s)      -> Average: 0.001, Std Dev: 0.001
+
+Number of Neighbors: 10
+    Evaluation Scores -> Average: 118186.80, Std Dev: 45364.28, Worst (min): 59431.00, Best (max): 167124.00
+    Runtimes (s)      -> Average: 0.004, Std Dev: 0.002
+
+Number of Neighbors: 15
+    Evaluation Scores -> Average: 70065.40, Std Dev: 38095.38, Worst (min): 25650.00, Best (max): 121961.00
+    Runtimes (s)      -> Average: 0.009, Std Dev: 0.008
+
+Number of Neighbors: 20
+    Evaluation Scores -> Average: 134193.00, Std Dev: 22862.11, Worst (min): 103017.00, Best (max): 158626.00
+    Runtimes (s)      -> Average: 0.024, Std Dev: 0.014
+
+Number of Neighbors: 25
+    Evaluation Scores -> Average: 145763.40, Std Dev: 50111.60, Worst (min): 89972.00, Best (max): 190378.00
+    Runtimes (s)      -> Average: 0.031, Std Dev: 0.016
+
+Number of Neighbors: 50
+    Evaluation Scores -> Average: 230214.00, Std Dev: 65899.82, Worst (min): 132204.00, Best (max): 295701.00
+    Runtimes (s)      -> Average: 0.111, Std Dev: 0.039
+
+Overall Results Across All Runs
+-------------------------------
+Total Runs: 30
+Overall Evaluation Score -> Average: 127155.90, Std Dev: 68589.81, Worst (min): 25650.00, Best (max): 295701.00
+Overall Runtime (s)      -> Average: 0.030, Std Dev: 0.042
