@@ -158,12 +158,6 @@ if __name__ == '__main__':
     print("Tabu Search Score: " + str(evaluateSolution(graph, tabu_best_solution)))
     print("Tabu Search Duration: " + str(round(end - start, 2)) + " seconds\n")
 
-    print("Outputting best solution to file...")
-    write_output("solution.txt", tabu_best_solution)
-
-    print("Local Search Score: " + str(evaluateSolution(graph, local_search_best_solution)))
-    print("Local Search Duration: " + str(round(end - start, 2)) + " seconds")
-
     # ----- Genetic Search -----
 
     start = time.time()
@@ -172,4 +166,11 @@ if __name__ == '__main__':
 
     end = time.time()
     print("Genetic Algorithm Score: " + str(evaluateSolution(graph, genetic_best_solution)))
-    print("Genetic Algorithm Duration: " + str(round(end - start, 2)) + " seconds")
+    print("Genetic Algorithm Duration: " + str(round(end - start, 2)) + " seconds\n")
+
+    print("Outputting best solution to file...")
+    write_output("solution.txt", tabu_best_solution)
+
+    print("Local Search Score: " + str(evaluateSolution(graph, local_search_best_solution)))
+    print("Local Search Duration: " + str(round(end - start, 2)) + " seconds")
+

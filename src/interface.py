@@ -35,8 +35,11 @@ def run_algorithm():
         print(f"Tabu Search params: iterations={max_iterations}, size={tabu_size}")
 
     elif algorithm == "Genetic Algorithm":
-        # Placeholder for Genetic Algorithm parameters
-        print("Genetic Algorithm selected, but parameters not implemented.")
+        population_size = int(genetic_population_entry.get())
+        generations = int(genetic_generations_entry.get())
+        mutation_rate = float(genetic_mutation_entry.get())
+        elitism_percentage = int(genetic_elitism_entry.get())
+        print(f"Genetic Algorithm params: population={population_size}, generations={generations}, mutation_rate={mutation_rate}, elitism={elitism_percentage}")
 
     else:
         print("Unknown algorithm selected.")
@@ -55,6 +58,7 @@ def update_parameters(*args):
     local_frame.pack_forget()
     ils_frame.pack_forget()
     tabu_frame.pack_forget()
+    genetic_frame.pack_forget()
 
     # Show the relevant parameter frame
     if algorithm == "Hill Climbing":
@@ -67,6 +71,8 @@ def update_parameters(*args):
         ils_frame.pack(pady=10)
     elif algorithm == "Tabu Search":
         tabu_frame.pack(pady=10)
+    elif algorithm == "Genetic Algorithm":
+        genetic_frame.pack(pady=10)
 
 # Main window
 window = tk.Tk()
@@ -190,6 +196,32 @@ annealing_stop_temp_label.pack(side=tk.TOP)
 annealing_stop_temp_entry = tk.Entry(annealing_frame, width=10)
 annealing_stop_temp_entry.pack(side=tk.TOP)
 annealing_stop_temp_entry.insert(0, "10") #default
+
+#Genetic frame
+genetic_frame = tk.Frame(window)
+genetic_population_label = tk.Label(genetic_frame, text="Population Size:")
+genetic_population_label.pack(side=tk.TOP)
+genetic_population_entry = tk.Entry(genetic_frame, width=10)
+genetic_population_entry.pack(side=tk.TOP)
+genetic_population_entry.insert(0, "50")  # default
+
+genetic_generations_label = tk.Label(genetic_frame, text="Generations:")
+genetic_generations_label.pack(side=tk.TOP)
+genetic_generations_entry = tk.Entry(genetic_frame, width=10)
+genetic_generations_entry.pack(side=tk.TOP)
+genetic_generations_entry.insert(0, "100")  # default
+
+genetic_mutation_label = tk.Label(genetic_frame, text="Mutation Rate:")
+genetic_mutation_label.pack(side=tk.TOP)
+genetic_mutation_entry = tk.Entry(genetic_frame, width=10)
+genetic_mutation_entry.pack(side=tk.TOP)
+genetic_mutation_entry.insert(0, "0.1")  # default
+
+genetic_elitism_label = tk.Label(genetic_frame, text="Elitism Percentage:")
+genetic_elitism_label.pack(side=tk.TOP)
+genetic_elitism_entry = tk.Entry(genetic_frame, width=10)
+genetic_elitism_entry.pack(side=tk.TOP)
+genetic_elitism_entry.insert(0, "1")  # default
 
 # Run button
 run_button = tk.Button(window, text="Run Algorithm", command=run_algorithm)

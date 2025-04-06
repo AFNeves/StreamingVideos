@@ -118,7 +118,9 @@ def adaptive_k(gen_number, max_gens, pop_size):
     start_k = 2
     end_k = int(pop_size * 0.15)
     return int(start_k + (end_k - start_k) * (gen_number / max_gens))
-#Tournament Selection O(n*k)
+
+
+#Tournament Selection
 def select_parents(population, fitness_scores,k=3):
     selected = []
     for _ in range(len(population)):
@@ -159,22 +161,9 @@ def mutate(population, mutation_rate, graph, fitness_scores):
             elif solution[cache_id]:
                 solution[cache_id].pop(random.randint(0, len(solution[cache_id]) - 1))
 
-#Select the percentage of the best solutions to keep in a gen O(n)
 def elitism(population, fitness_scores, elitism_count):
-    if elitism_count <= 0:
-        return []
+    elite_indices = sorted(range(len(fitness_scores)), key=lambda i: fitness_scores[i], reverse=True)[:elitism_count]
+    elites = [population[i] for i in elite_indices]
+    return elites
 
-    elite = heapq.nlargest(elitism_count, zip(fitness_scores, population), key=lambda x: x[0])
-    return [individual for _, individual in elite]
-
-##def mutate(population, mutation_rate, graph):
-##    for solution in population:
-##        if random.random() < mutation_rate:
-##            cache_id = random.choice(list(solution.keys()))
-##            if random.random() < 0.5:  # Add
-##                video_id = random.choice([v.id for v in graph.videos if v.id not in solution[cache_id]])
-##                solution[cache_id].append(video_id)
-##            else:
-##                if solution[cache_id]:
-##                    solution[cache_id].pop(random.randint(0, len(solution[cache_id]) - 1))
 
