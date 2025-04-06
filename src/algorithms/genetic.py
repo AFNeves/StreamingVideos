@@ -50,7 +50,7 @@ def genetic_algorithm(dataTable, population_size=50, generations=100, mutation_r
         offspring = crossover(parents)
 
         # Apply mutation to the offspring
-        mutate(offspring, mutation_rate, dataTable, fitness_scores)
+        mutate(dataTable, offspring, mutation_rate, fitness_scores)
         population = elites + sorted(offspring, key=lambda sol: evaluateSolution(dataTable, sol), reverse=True)[:population_size - elitism_count]
 
     return best_solution
