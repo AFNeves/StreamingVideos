@@ -1,5 +1,18 @@
 # Streaming Videos Algorithm Runner
 
+This project implements and evaluates several metaheuristic algorithms for optimization problems. It includes a graphical user interface (GUI) for easy algorithm execution and testing scripts for performance evaluation.
+
+**Implemented Algorithms:**
+
+* **Hill Climbing:** A simple iterative improvement algorithm that moves to the best neighboring solution.
+* **Simulated Annealing:** A probabilistic technique that escapes local optima by accepting worse solutions with a decreasing probability.
+* **Local Search:** A general iterative improvement algorithm that explores the neighborhood of a solution.
+* **Tabu Search:** A metaheuristic that avoids cycling by keeping a tabu list of recently visited solutions.
+* **Iterated Local Search:** An algorithm that improves local search by perturbing the solution and reapplying local search.
+* **Genetic Algorithm:** A population-based algorithm inspired by natural selection, using crossover and mutation.
+
+**It is strongly advised to run this project within an Integrated Development Environment (IDE) such as PyCharm, VSCode, or similar. This will help manage dependencies and execute the scripts.**
+
 ### Prerequisites
 
 * Python 3.x installed.
