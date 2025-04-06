@@ -1,26 +1,38 @@
 from src.utils import *
 
-def local_search(graph, max_iterations=100):
-    current_solution = createRandomSolution(graph)
-    best_solution = deepcopy(current_solution)
-    best_score = evaluateSolution(graph, best_solution)
+def local_search(dataTable, initial_solution=None, max_iterations=100, num_neighbors=5, firstAccept=False):
+    best_solution = createRandomSolution(dataTable) if initial_solution is None else initial_solution
+    best_solution_score = evaluateSolution(dataTable, best_solution)
 
     for _ in range(max_iterations):
-        neighbors = generateNeighbors(graph, current_solution)
+        neighbors = generateNeighbors(dataTable, best_solution, num_neighbors)
         best_neighbor = None
         best_neighbor_score = float('-inf')
 
         for neighbor in neighbors:
-            neighbor_score = evaluateSolution(graph, neighbor)
+            neighbor_score = evaluateSolution(dataTable, neighbor)
             if neighbor_score > best_neighbor_score:
                 best_neighbor = neighbor
                 best_neighbor_score = neighbor_score
+                if firstAccept: break
 
-        if best_neighbor_score > best_score:
-            best_solution = deepcopy(best_neighbor)
-            best_score = best_neighbor_score
-            current_solution = deepcopy(best_neighbor)
-        else:
-            break
+        if best_neighbor_score == best_solution_score: break
+
+        best_solution = deepcopy(best_neighbor)
+        best_solution_score = best_neighbor_score
+
+    return best_solution
+
+def local_search_random_restart(dataTable, num_restarts=5, max_iterations=100, num_neighbors=5, firstAccept=False):
+    best_solution = None
+    best_solution_score = float('-inf')
+
+    for _ in range(num_restarts):
+        local_optimum = local_search(dataTable, None, max_iterations, num_neighbors, firstAccept)
+        local_optimum_score = evaluateSolution(dataTable, local_optimum)
+
+        if local_optimum_score > best_solution_score:
+            best_solution = deepcopy(local_optimum)
+            best_solution_score = local_optimum_score
 
     return best_solution
