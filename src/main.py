@@ -18,19 +18,19 @@ def run_algorithm():
     initial_solution = createRandomSolution(dataTable)
     initial_solution_score = evaluateSolution(dataTable, initial_solution)
 
-    print(f"Running {algorithm} on {data_file}")
+    print(f"\nRunning {algorithm} on {data_file}")
 
     if algorithm == "Hill Climbing":
         num_neighbors = int(hill_neighbors_entry.get())
         solution = hillClimbing(dataTable, initial_solution, num_neighbors)
-        print(f"Hill Climbing params: num_neighbors={num_neighbors}")
+        print(f"\nHill Climbing params: num_neighbors={num_neighbors}")
 
     elif algorithm == "Simulated Annealing":
         initial_temp = float(annealing_temp_entry.get())
         cooling_rate = float(annealing_alpha_entry.get())
         stopping_temp = float(annealing_stop_temp_entry.get())
         solution = simulatedAnnealing(dataTable, initial_solution, initial_temp, cooling_rate, stopping_temp)
-        print(f"Simulated Annealing params: temp={initial_temp}, rate={cooling_rate}, stop={stopping_temp}")
+        print(f"\nSimulated Annealing params: temp={initial_temp}, rate={cooling_rate}, stop={stopping_temp}")
 
     elif algorithm == "Local Search":
         max_iterations = int(local_iterations_entry.get())
@@ -41,10 +41,10 @@ def run_algorithm():
         if random_restart:
             num_restarts = int(local_random_num_entry.get())
             solution = local_search_random_restart(dataTable, num_restarts, max_iterations, num_neighbors, first_accept)
-            print(f"Local Search with Random Restart params: restarts={num_restarts}, iterations={max_iterations}, neighbors={num_neighbors}, first_accept={first_accept}")
+            print(f"\nLocal Search with Random Restart params: restarts={num_restarts}, iterations={max_iterations}, neighbors={num_neighbors}, first_accept={first_accept}")
         else:
             solution = local_search(dataTable, initial_solution, max_iterations, num_neighbors, first_accept)
-            print(f"Local Search params: iterations={max_iterations}, neighbors={num_neighbors}, first_accept={first_accept}")
+            print(f"\nLocal Search params: iterations={max_iterations}, neighbors={num_neighbors}, first_accept={first_accept}")
 
     elif algorithm == "Iterated Local Search":
         ls_iterations = int(ils_ls_iterations_entry.get())
@@ -52,14 +52,14 @@ def run_algorithm():
         num_neighbors = int(ils_neighbors_entry.get())
         ils_perturbation = int(ils_perturbation_entry.get())
         solution = iterated_local_search(dataTable, initial_solution, ls_iterations, ils_iterations, num_neighbors, ils_perturbation)
-        print(f"ILS params: ls_iterations={ls_iterations}, ils_iterations={ils_iterations}, num_neighbors={num_neighbors}, perturbation={ils_perturbation}")
+        print(f"\nILS params: ls_iterations={ls_iterations}, ils_iterations={ils_iterations}, num_neighbors={num_neighbors}, perturbation={ils_perturbation}")
 
     elif algorithm == "Tabu Search":
         max_iterations = int(tabu_iterations_entry.get())
         tabu_size = int(tabu_size_entry.get())
         num_neighbors = int(tabu_neighbors_entry.get())
         solution = tabu_search(dataTable, initial_solution, max_iterations, tabu_size, num_neighbors)
-        print(f"Tabu Search params: iterations={max_iterations}, size={tabu_size}")
+        print(f"\nTabu Search params: iterations={max_iterations}, size={tabu_size}")
 
     elif algorithm == "Genetic Algorithm":
         population_size = int(genetic_population_entry.get())
@@ -67,7 +67,7 @@ def run_algorithm():
         mutation_rate = float(genetic_mutation_entry.get())
         elitism_percentage = float(genetic_elitism_entry.get())
         solution = genetic_algorithm(dataTable, population_size, generations, mutation_rate, elitism_percentage)
-        print(f"Genetic Algorithm params: population_size={population_size}, generations={generations}, mutation_rate={mutation_rate}, elitism_percentage={elitism_percentage}")
+        print(f"\nGenetic Algorithm params: population_size={population_size}, generations={generations}, mutation_rate={mutation_rate}, elitism_percentage={elitism_percentage}")
 
     else:
         print("Unknown algorithm selected.")
@@ -76,9 +76,9 @@ def run_algorithm():
         final_score = evaluateSolution(dataTable, solution)
         result_label.config(text=f"Initial Score: {initial_solution_score:.2f}\nFinal Score: {final_score:.2f}")
         write_output("output.txt", solution)
-        print(f"Initial Score: {initial_solution_score:.2f}")
+        print(f"\nInitial Score: {initial_solution_score:.2f}")
         print(f"Final Score: {final_score:.2f}")
-        print("Solution written to output.txt")
+        print("\nSolution written to output.txt")
         print("Algorithm completed successfully.")
     else:
         result_label.config(text="Algorithm failed to find a solution.")
@@ -267,4 +267,8 @@ run_button.pack(side=tk.TOP)
 result_label = tk.Label(window, text="Results will be displayed here.")
 result_label.pack(side=tk.TOP)
 
-window.mainloop()
+if __name__ == "__main__":
+    # Set default algorithm parameters
+    algorithm_var.set(algorithm_choices[0])
+    # Start the GUI main loop
+    window.mainloop()
