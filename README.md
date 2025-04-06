@@ -33,7 +33,9 @@ This project implements and evaluates several metaheuristic algorithms for optim
     ``` 
 
 3.  **Use the GUI:**
-    * A graphical user interface will appear.
+
+    A graphical user interface will appear.
+
     * **Algorithm Selection:** Choose the algorithm to run from the dropdown.
     * **Data File Selection:** Enter the path to the data file or use the "Browse" button. (Data files are in the `data` directory).
     * **Algorithm Parameters:** Input the parameters for the selected algorithm. Default values are provided.
@@ -53,5 +55,4 @@ This project implements and evaluates several metaheuristic algorithms for optim
     python test.py
     ```
 3.  **View Test Results:**
-    * Algorithm output data is written to text files in the `test/results/data` directory.
-    * Statistics on the algorithm results are written to text files in the `test/results/statistics` directory.
+    * Algorithm output data is written to text files in the `test/results/run_{datasetNumber}` directory.
