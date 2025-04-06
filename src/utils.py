@@ -109,3 +109,55 @@ def generatePerturbation(dataTable, solution, perturbation_strength=2):
                 perturbation_strength -= 1
 
     return solution
+
+#Genetic Utils
+
+#Make k adaptive so higher pressure in later generations and lower in earlier generations
+def adaptive_k(gen_number, max_gens, pop_size):
+    start_k = 2
+    end_k = int(pop_size * 0.15)
+    return int(start_k + (end_k - start_k) * (gen_number / max_gens))
+
+#Tournament Selection
+def select_parents(population, fitness_scores,k=3):
+    selected = []
+    for _ in range(len(population)):
+        tournament = random.sample(list(zip(population, fitness_scores)), k)
+        winner = max(tournament, key=lambda x: x[1])[0]
+        selected.append(winner)
+    return selected
+
+def crossover(parents):
+    offspring = []
+    for i in range(0, len(parents), 2):
+        if i + 1 < len(parents):
+            parent1, parent2 = parents[i], parents[i + 1]
+            split = random.randint(0, len(parent1))
+            child1 = {**parent1, **{k: parent2[k] for k in list(parent2.keys())[split:]}}
+            child2 = {**parent2, **{k: parent1[k] for k in list(parent1.keys())[split:]}}
+            offspring.extend([child1, child2])
+    return offspring
+
+def mutate(population, mutation_rate, graph, fitness_scores):
+    max_fitness = max(fitness_scores) if fitness_scores else 1
+
+    for i, solution in enumerate(population):
+        adaptive_rate = mutation_rate * (1 - fitness_scores[i] / max_fitness)
+        if random.random() < adaptive_rate:
+            cache_id = random.choice(list(solution.keys()))
+
+            if random.random() < 0.5 and graph.videos:
+                available_videos = [
+                    v.id for v in graph.videos if v.id not in solution[cache_id]
+                ]
+                if available_videos:
+                    video_id = random.choice(available_videos)
+                    solution[cache_id].append(video_id)
+
+            elif solution[cache_id]:
+                solution[cache_id].pop(random.randint(0, len(solution[cache_id]) - 1))
+
+def elitism(population, fitness_scores, elitism_count):
+    elite_indices = sorted(range(len(fitness_scores)), key=lambda i: fitness_scores[i], reverse=True)[:elitism_count]
+    elites = [population[i] for i in elite_indices]
+    return elites

@@ -24,6 +24,10 @@ num_restarts = [10, 15, 20]
 perturbations = [3, 5, 7]
 tabu_sizes = [5, 10, 15]
 firstAccept = [True, False]
+population_sizes = [50, 100, 150]
+generations_list = [100, 500, 1000]
+mutation_rates = [0.01, 0.05, 0.1]
+elitism_percentages = [1, 5, 10]
 
 # HillClimbing Test Runs
 def testHillClimbing(dataTable):
@@ -157,6 +161,30 @@ def testTabuSearch(dataTable):
                         f.write(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)) + "\n")
     print(100)
 
+# GeneticAlgorithm Test Runs
+def testGeneticAlgorithm(dataTable):
+    doneRuns = 0
+    totalRuns = len(population_sizes) * len(generations_list) * len(mutation_rates) * len(elitism_percentages) * 5
+    print("\nGenetic Algorithm")
+    with open(f"../results/{activeDataset}/geneticAlgorithm.txt", "w") as f:
+        f.write("Testing Genetic Algorithm\n")
+        for population in population_sizes:
+            for generation in generations_list:
+                for mutation in mutation_rates:
+                    for e in elitism_percentages:
+                        f.write("\nPopulation Size: " + str(population))
+                        f.write("\nGenerations: " + str(generation))
+                        f.write("\nMutation Rate: " + str(mutation))
+                        f.write("\nElitism Percentage: " + str(e) + "\n")
+                        print(int((doneRuns / totalRuns) * 100), end=" ")
+                        doneRuns += 5
+                        for n in range(1, 6):
+                            start = time.time()
+                            best_solution = genetic_algorithm(dataTable, population, generation, mutation, e)
+                            end = time.time()
+                            f.write(str(n) + " " + str(evaluateSolution(dataTable, best_solution)) + " " + str(round(end - start, 3)) + "\n")
+    print(100)
+
 # Main Function
 if __name__ == '__main__':
     # Create Testing Directory
@@ -181,5 +209,6 @@ if __name__ == '__main__':
         testRandomRestartsLS(data)
         testIteratedLocalSearch(data)
         testTabuSearch(data)
+        testGeneticAlgorithm(data)
 
     print("\nDone")
