@@ -11,13 +11,13 @@ def run_algorithm():
 
     dataTable = read_dataset(data_file)
     if dataTable is None:
-        print("Error reading the dataset.")
+        print("\nError reading the dataset.")
         return
 
     solution = None
     initial_solution = createRandomSolution(dataTable)
+    initial_solution_score = evaluateSolution(dataTable, initial_solution)
 
-    # Placeholder for running the algorithms
     print(f"Running {algorithm} on {data_file}")
 
     if algorithm == "Hill Climbing":
@@ -48,7 +48,7 @@ def run_algorithm():
 
     elif algorithm == "Iterated Local Search":
         ls_iterations = int(ils_ls_iterations_entry.get())
-        ils_iterations = int(ils_iterations_entry.get())
+        ils_iterations = int(ils_ils_iterations_entry.get())
         num_neighbors = int(ils_neighbors_entry.get())
         ils_perturbation = int(ils_perturbation_entry.get())
         solution = iterated_local_search(dataTable, initial_solution, ls_iterations, ils_iterations, num_neighbors, ils_perturbation)
@@ -73,10 +73,15 @@ def run_algorithm():
         print("Unknown algorithm selected.")
 
     if solution is not None:
+        final_score = evaluateSolution(dataTable, solution)
+        result_label.config(text=f"Initial Score: {initial_solution_score:.2f}\nFinal Score: {final_score:.2f}")
         write_output("output.txt", solution)
-        print(f"Solution written to output.txt")
+        print(f"Initial Score: {initial_solution_score:.2f}")
+        print(f"Final Score: {final_score:.2f}")
+        print("Solution written to output.txt")
+        print("Algorithm completed successfully.")
     else:
-        print("No solution found.")
+        result_label.config(text="Algorithm failed to find a solution.")
 
 def select_file():
     file_path = filedialog.askopenfilename(initialdir="../data", title="Select a Data File")
@@ -110,72 +115,74 @@ def update_parameters(*args):
 
 # Main window
 window = tk.Tk()
-window.title("Algorithm Runner")
+window.title("Algorithm Interface")
 
-# Data file selection
-data_file_label = tk.Label(window, text="Data File:")
-data_file_label.pack(pady=5)
+# Algorithm Selection
+algorithm_label = tk.Label(window, text="Select Algorithm:")
+algorithm_label.pack(side=tk.TOP)
 
-data_file_frame = tk.Frame(window)
-data_file_frame.pack(pady=5)
-
-data_file_entry = tk.Entry(data_file_frame, width=40)
-data_file_entry.pack(side=tk.LEFT)
-
-data_file_button = tk.Button(data_file_frame, text="Browse", command=select_file)
-data_file_button.pack(side=tk.LEFT)
-
-# Algorithm selection
-algorithm_label = tk.Label(window, text="Algorithm:")
-algorithm_label.pack(pady=5)
-
-algorithms = ["Hill Climbing", "Simulated Annealing", "Local Search", "Iterated Local Search", "Tabu Search", "Genetic Algorithm"]
 algorithm_var = tk.StringVar(window)
-algorithm_var.set(algorithms[0])
+algorithm_choices = ["Hill Climbing", "Simulated Annealing", "Local Search", "Tabu Search", "Iterated Local Search", "Genetic Algorithm"]
+algorithm_dropdown = ttk.Combobox(window, textvariable=algorithm_var, values=algorithm_choices)
+algorithm_dropdown.pack(side=tk.TOP)
+algorithm_dropdown.set(algorithm_choices[0]) # Default selection
 
-algorithm_dropdown = ttk.Combobox(window, textvariable=algorithm_var, values=algorithms)
-algorithm_dropdown.pack(pady=5)
-algorithm_var.trace("w", update_parameters)
+# Data File Selection
+data_file_label = tk.Label(window, text="Select Data File:")
+data_file_label.pack(side=tk.TOP)
 
-# Parameter frames
-tabu_frame = tk.Frame(window)
-tabu_iterations_label = tk.Label(tabu_frame, text="Max Iterations:")
-tabu_iterations_label.pack(side=tk.TOP)
-tabu_iterations_entry = tk.Entry(tabu_frame, width=10)
-tabu_iterations_entry.pack(side=tk.TOP)
-tabu_iterations_entry.insert(0, "100") #default
-tabu_size_label = tk.Label(tabu_frame, text="Tabu Size:")
-tabu_size_label.pack(side=tk.TOP)
-tabu_size_entry = tk.Entry(tabu_frame, width=10)
-tabu_size_entry.pack(side=tk.TOP)
-tabu_size_entry.insert(0, "10") #default
-tabu_neighbors_label = tk.Label(tabu_frame, text="Neighbors:")
-tabu_neighbors_label.pack(side=tk.TOP)
-tabu_neighbors_entry = tk.Entry(tabu_frame, width=10)
-tabu_neighbors_entry.pack(side=tk.TOP)
-tabu_neighbors_entry.insert(0, "5") #default
+data_file_entry = tk.Entry(window, width=50)
+data_file_entry.pack(side=tk.TOP)
 
+browse_button = tk.Button(window, text="Browse", command=select_file)
+browse_button.pack(side=tk.TOP)
+
+# Algorithm Parameters - Frames for each algorithm
+# Hill Climbing
+hill_frame = tk.Frame(window)
+hill_neighbors_label = tk.Label(hill_frame, text="Number of Neighbors:")
+hill_neighbors_label.pack(side=tk.TOP)
+hill_neighbors_entry = tk.Entry(hill_frame, width=10)
+hill_neighbors_entry.pack(side=tk.TOP)
+hill_neighbors_entry.insert(0, "5") #default
+
+# Simulated Annealing
+annealing_frame = tk.Frame(window)
+annealing_temp_label = tk.Label(annealing_frame, text="Initial Temperature:")
+annealing_temp_label.pack(side=tk.TOP)
+annealing_temp_entry = tk.Entry(annealing_frame, width=10)
+annealing_temp_entry.pack(side=tk.TOP)
+annealing_temp_entry.insert(0, "100") #default
+annealing_alpha_label = tk.Label(annealing_frame, text="Cooling Rate (Alpha):")
+annealing_alpha_label.pack(side=tk.TOP)
+annealing_alpha_entry = tk.Entry(annealing_frame, width=10)
+annealing_alpha_entry.pack(side=tk.TOP)
+annealing_alpha_entry.insert(0, "0.9") #default
+annealing_stop_temp_label = tk.Label(annealing_frame, text="Stopping Temperature:")
+annealing_stop_temp_label.pack(side=tk.TOP)
+annealing_stop_temp_entry = tk.Entry(annealing_frame, width=10)
+annealing_stop_temp_entry.pack(side=tk.TOP)
+annealing_stop_temp_entry.insert(0, "10") #default
+
+# Local Search
 local_frame = tk.Frame(window)
 local_iterations_label = tk.Label(local_frame, text="Max Iterations:")
 local_iterations_label.pack(side=tk.TOP)
 local_iterations_entry = tk.Entry(local_frame, width=10)
 local_iterations_entry.pack(side=tk.TOP)
-local_iterations_entry.insert(0, "100") #default
-local_neighbors_label = tk.Label(local_frame, text="Neighbors:")
+local_iterations_entry.insert(0, "1000") #default
+local_neighbors_label = tk.Label(local_frame, text="Number of Neighbors:")
 local_neighbors_label.pack(side=tk.TOP)
 local_neighbors_entry = tk.Entry(local_frame, width=10)
 local_neighbors_entry.pack(side=tk.TOP)
-local_neighbors_entry.insert(0, "5") #default
+local_neighbors_entry.insert(0, "10") #default
 local_first_accept_label = tk.Label(local_frame, text="First Accept:")
 local_first_accept_label.pack(side=tk.TOP)
-local_first_accept_var = tk.BooleanVar()
-local_first_accept_check = tk.Checkbutton(local_frame, variable=local_first_accept_var)
+local_first_accept_var = tk.BooleanVar(value=True)
+local_first_accept_check = tk.Checkbutton(local_frame, text="Enable First Accept", variable=local_first_accept_var)
 local_first_accept_check.pack(side=tk.TOP)
-local_first_accept_var.set(False) #default
-local_random_restart_label = tk.Label(local_frame, text="Random Restart:")
-local_random_restart_label.pack(side=tk.TOP)
-local_random_restart_var = tk.BooleanVar()
-local_random_restart_check = tk.Checkbutton(local_frame, variable=local_random_restart_var)
+local_random_restart_var = tk.BooleanVar(value=False)
+local_random_restart_check = tk.Checkbutton(local_frame, text="Enable Random Restart", variable=local_random_restart_var)
 local_random_restart_check.pack(side=tk.TOP)
 local_random_restart_var.set(False) #default
 local_random_num_label = tk.Label(local_frame, text="Random Restart Number:")
@@ -186,51 +193,48 @@ local_random_num_entry.insert(0, "5") #default
 local_random_num_entry.config(state=tk.DISABLED)
 local_random_restart_var.trace("w", lambda *args: local_random_num_entry.config(state=tk.NORMAL if local_random_restart_var.get() else tk.DISABLED))
 
+# Tabu Search
+tabu_frame = tk.Frame(window)
+tabu_iterations_label = tk.Label(tabu_frame, text="Max Iterations:")
+tabu_iterations_label.pack(side=tk.TOP)
+tabu_iterations_entry = tk.Entry(tabu_frame, width=10)
+tabu_iterations_entry.pack(side=tk.TOP)
+tabu_iterations_entry.insert(0, "1000") #default
+tabu_neighbors_label = tk.Label(tabu_frame, text="Number of Neighbors:")
+tabu_neighbors_label.pack(side=tk.TOP)
+tabu_neighbors_entry = tk.Entry(tabu_frame, width=10)
+tabu_neighbors_entry.pack(side=tk.TOP)
+tabu_neighbors_entry.insert(0, "10") #default
+tabu_size_label = tk.Label(tabu_frame, text="Tabu List Size:")
+tabu_size_label.pack(side=tk.TOP)
+tabu_size_entry = tk.Entry(tabu_frame, width=10)
+tabu_size_entry.pack(side=tk.TOP)
+tabu_size_entry.insert(0, "10") #default
+
+# Iterated Local Search
 ils_frame = tk.Frame(window)
-ils_iterations_label = tk.Label(ils_frame, text="ILS Iterations:")
-ils_iterations_label.pack(side=tk.TOP)
-ils_iterations_entry = tk.Entry(ils_frame, width=10)
-ils_iterations_entry.pack(side=tk.TOP)
-ils_iterations_entry.insert(0, "100") #default
 ils_ls_iterations_label = tk.Label(ils_frame, text="LS Iterations:")
 ils_ls_iterations_label.pack(side=tk.TOP)
 ils_ls_iterations_entry = tk.Entry(ils_frame, width=10)
 ils_ls_iterations_entry.pack(side=tk.TOP)
 ils_ls_iterations_entry.insert(0, "100") #default
-ils_neighbors_label = tk.Label(ils_frame, text="ILS Neighbors:")
+ils_ils_iterations_label = tk.Label(ils_frame, text="ILS Iterations:")
+ils_ils_iterations_label.pack(side=tk.TOP)
+ils_ils_iterations_entry = tk.Entry(ils_frame, width=10)
+ils_ils_iterations_entry.pack(side=tk.TOP)
+ils_ils_iterations_entry.insert(0, "10") #default
+ils_neighbors_label = tk.Label(ils_frame, text="Number of Neighbors:")
 ils_neighbors_label.pack(side=tk.TOP)
 ils_neighbors_entry = tk.Entry(ils_frame, width=10)
 ils_neighbors_entry.pack(side=tk.TOP)
-ils_neighbors_entry.insert(0, "5") #default
+ils_neighbors_entry.insert(0, "10") #default
 ils_perturbation_label = tk.Label(ils_frame, text="Perturbation Strength:")
 ils_perturbation_label.pack(side=tk.TOP)
 ils_perturbation_entry = tk.Entry(ils_frame, width=10)
 ils_perturbation_entry.pack(side=tk.TOP)
-ils_perturbation_entry.insert(0, "2") #default
+ils_perturbation_entry.insert(0, "5") #default
 
-hill_frame = tk.Frame(window)
-hill_neighbors_label = tk.Label(hill_frame, text="Neighbors:")
-hill_neighbors_label.pack(side=tk.TOP)
-hill_neighbors_entry = tk.Entry(hill_frame, width=10)
-hill_neighbors_entry.pack(side=tk.TOP)
-hill_neighbors_entry.insert(0, "5") #default
-
-annealing_frame = tk.Frame(window)
-annealing_temp_label = tk.Label(annealing_frame, text="Initial Temperature:")
-annealing_temp_label.pack(side=tk.TOP)
-annealing_temp_entry = tk.Entry(annealing_frame, width=10)
-annealing_temp_entry.pack(side=tk.TOP)
-annealing_alpha_label = tk.Label(annealing_frame, text="Cooling Rate:")
-annealing_alpha_label.pack(side=tk.TOP)
-annealing_alpha_entry = tk.Entry(annealing_frame, width=10)
-annealing_alpha_entry.pack(side=tk.TOP)
-annealing_alpha_entry.insert(0, "0.99") #default
-annealing_stop_temp_label = tk.Label(annealing_frame, text="Stopping Temperature:")
-annealing_stop_temp_label.pack(side=tk.TOP)
-annealing_stop_temp_entry = tk.Entry(annealing_frame, width=10)
-annealing_stop_temp_entry.pack(side=tk.TOP)
-annealing_stop_temp_entry.insert(0, "10") #default
-
+# Genetic Algorithm
 genetic_frame = tk.Frame(window)
 genetic_population_label = tk.Label(genetic_frame, text="Population Size:")
 genetic_population_label.pack(side=tk.TOP)
@@ -253,12 +257,14 @@ genetic_elitism_entry = tk.Entry(genetic_frame, width=10)
 genetic_elitism_entry.pack(side=tk.TOP)
 genetic_elitism_entry.insert(0, "1") #default
 
-# Run button
+algorithm_var.trace("w", update_parameters)
+
+# Run Algorithm Button
 run_button = tk.Button(window, text="Run Algorithm", command=run_algorithm)
-run_button.pack(pady=20)
+run_button.pack(side=tk.TOP)
 
-# Initialize parameters
-update_parameters()
+# Result Display
+result_label = tk.Label(window, text="Results will be displayed here.")
+result_label.pack(side=tk.TOP)
 
-if __name__ == "__main__":
-    window.mainloop()
+window.mainloop()
