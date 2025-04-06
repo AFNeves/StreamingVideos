@@ -1,0 +1,433 @@
+Testing Local Search
+
+First Accept: True
+Iterations: 100
+Number of Neighbors: 5
+1 124547 0.0
+2 45793 0.0
+3 126677 0.0
+4 97216 0.001
+5 35279 0.0
+
+First Accept: True
+Iterations: 100
+Number of Neighbors: 10
+1 107040 0.001
+2 94308 0.001
+3 107353 0.001
+4 44525 0.001
+5 56303 0.001
+
+First Accept: True
+Iterations: 100
+Number of Neighbors: 15
+1 144228 0.001
+2 31624 0.002
+3 56624 0.002
+4 48260 0.002
+5 103532 0.002
+
+First Accept: True
+Iterations: 1000
+Number of Neighbors: 5
+1 75366 0.0
+2 47159 0.0
+3 47702 0.001
+4 75438 0.0
+5 73295 0.001
+
+First Accept: True
+Iterations: 1000
+Number of Neighbors: 10
+1 43790 0.001
+2 108297 0.001
+3 58778 0.001
+4 68539 0.001
+5 98526 0.001
+
+First Accept: True
+Iterations: 1000
+Number of Neighbors: 15
+1 118325 0.001
+2 19629 0.002
+3 61860 0.002
+4 145664 0.001
+5 41799 0.001
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 5
+1 41520 0.0
+2 56761 0.001
+3 110900 0.0
+4 82897 0.001
+5 48578 0.0
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 10
+1 50654 0.001
+2 54131 0.001
+3 94403 0.001
+4 41465 0.001
+5 73657 0.001
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 15
+1 17766 0.001
+2 62872 0.001
+3 59099 0.001
+4 125707 0.001
+5 102717 0.001
+
+First Accept: True
+Iterations: 10000
+Number of Neighbors: 5
+1 65483 0.001
+2 48274 0.0
+3 92059 0.0
+4 85681 0.001
+5 32734 0.0
+
+First Accept: True
+Iterations: 10000
+Number of Neighbors: 10
+1 114836 0.001
+2 146781 0.001
+3 119828 0.001
+4 104844 0.001
+5 61881 0.001
+
+First Accept: True
+Iterations: 10000
+Number of Neighbors: 15
+1 91901 0.001
+2 82893 0.001
+3 122459 0.001
+4 34173 0.001
+5 38581 0.001
+
+First Accept: False
+Iterations: 100
+Number of Neighbors: 5
+1 36101 0.0
+2 44733 0.001
+3 17997 0.001
+4 77727 0.002
+5 50536 0.001
+
+First Accept: False
+Iterations: 100
+Number of Neighbors: 10
+1 64451 0.006
+2 130257 0.006
+3 111777 0.001
+4 124823 0.004
+5 161038 0.002
+
+First Accept: False
+Iterations: 100
+Number of Neighbors: 15
+1 84718 0.008
+2 61104 0.006
+3 93609 0.003
+4 103160 0.013
+5 167261 0.033
+
+First Accept: False
+Iterations: 1000
+Number of Neighbors: 5
+1 18362 0.001
+2 86612 0.002
+3 53262 0.001
+4 63776 0.001
+5 37457 0.001
+
+First Accept: False
+Iterations: 1000
+Number of Neighbors: 10
+1 103507 0.002
+2 106238 0.007
+3 88707 0.006
+4 185056 0.005
+5 24443 0.005
+
+First Accept: False
+Iterations: 1000
+Number of Neighbors: 15
+1 124740 0.008
+2 183450 0.02
+3 204228 0.024
+4 56780 0.001
+5 59990 0.006
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 5
+1 85085 0.001
+2 40714 0.0
+3 102966 0.003
+4 43509 0.002
+5 69701 0.001
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 10
+1 105368 0.002
+2 75961 0.003
+3 69699 0.002
+4 131544 0.013
+5 72293 0.004
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 15
+1 84965 0.009
+2 64205 0.001
+3 81963 0.008
+4 118644 0.009
+5 58942 0.001
+
+First Accept: False
+Iterations: 10000
+Number of Neighbors: 5
+1 52814 0.001
+2 31304 0.001
+3 106137 0.003
+4 49951 0.001
+5 24462 0.001
+
+First Accept: False
+Iterations: 10000
+Number of Neighbors: 10
+1 113358 0.004
+2 44430 0.002
+3 219993 0.012
+4 75233 0.002
+5 38039 0.001
+
+First Accept: False
+Iterations: 10000
+Number of Neighbors: 15
+1 129201 0.015
+2 114544 0.008
+3 117978 0.018
+4 120890 0.014
+5 67139 0.003
+
+First Accept: True
+Iterations: 500
+Number of Neighbors: 10
+1 49960 0.001
+2 55235 0.001
+3 68502 0.001
+4 59979 0.001
+5 60357 0.001
+
+First Accept: True
+Iterations: 500
+Number of Neighbors: 25
+1 42909 0.001
+2 88614 0.002
+3 32133 0.001
+4 64945 0.001
+5 19972 0.001
+
+First Accept: True
+Iterations: 500
+Number of Neighbors: 50
+1 64132 0.006
+2 55789 0.01
+3 48776 0.003
+4 25888 0.003
+5 69055 0.003
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 10
+1 61512 0.001
+2 74554 0.002
+3 38562 0.001
+4 77083 0.001
+5 98695 0.001
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 25
+1 42745 0.006
+2 24168 0.002
+3 94340 0.002
+4 26210 0.003
+5 37561 0.003
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 50
+1 50326 0.003
+2 77092 0.003
+3 92554 0.003
+4 100576 0.003
+5 118308 0.017
+
+First Accept: True
+Iterations: 25000
+Number of Neighbors: 10
+1 76471 0.001
+2 110174 0.001
+3 45857 0.001
+4 75400 0.001
+5 44288 0.001
+
+First Accept: True
+Iterations: 25000
+Number of Neighbors: 25
+1 43274 0.002
+2 117818 0.002
+3 76160 0.003
+4 57550 0.002
+5 122139 0.002
+
+First Accept: True
+Iterations: 25000
+Number of Neighbors: 50
+1 59485 0.003
+2 39376 0.003
+3 39519 0.003
+4 54794 0.006
+5 46351 0.003
+
+First Accept: True
+Iterations: 50000
+Number of Neighbors: 10
+1 27510 0.001
+2 132503 0.001
+3 108432 0.001
+4 35218 0.001
+5 63792 0.001
+
+First Accept: True
+Iterations: 50000
+Number of Neighbors: 25
+1 59668 0.002
+2 45687 0.002
+3 58273 0.002
+4 110011 0.002
+5 78194 0.001
+
+First Accept: True
+Iterations: 50000
+Number of Neighbors: 50
+1 51246 0.011
+2 105547 0.005
+3 162357 0.003
+4 60619 0.003
+5 40749 0.003
+
+First Accept: False
+Iterations: 500
+Number of Neighbors: 10
+1 112067 0.002
+2 57527 0.004
+3 57376 0.003
+4 101094 0.005
+5 151926 0.006
+
+First Accept: False
+Iterations: 500
+Number of Neighbors: 25
+1 248652 0.043
+2 120155 0.02
+3 167896 0.013
+4 101477 0.01
+5 208280 0.05
+
+First Accept: False
+Iterations: 500
+Number of Neighbors: 50
+1 119752 0.108
+2 216481 0.141
+3 89848 0.053
+4 187065 0.092
+5 179360 0.097
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 10
+1 90545 0.005
+2 111524 0.003
+3 101443 0.001
+4 143099 0.005
+5 133757 0.006
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 25
+1 116643 0.038
+2 77268 0.003
+3 175710 0.056
+4 155835 0.03
+5 154289 0.04
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 50
+1 244094 0.092
+2 162103 0.078
+3 263828 0.192
+4 218597 0.111
+5 212417 0.112
+
+First Accept: False
+Iterations: 25000
+Number of Neighbors: 10
+1 81888 0.002
+2 103390 0.007
+3 124761 0.003
+4 138099 0.002
+5 89359 0.003
+
+First Accept: False
+Iterations: 25000
+Number of Neighbors: 25
+1 122654 0.034
+2 123285 0.034
+3 175738 0.03
+4 59458 0.013
+5 52714 0.002
+
+First Accept: False
+Iterations: 25000
+Number of Neighbors: 50
+1 209134 0.169
+2 183113 0.085
+3 180425 0.103
+4 187184 0.092
+5 119445 0.031
+
+First Accept: False
+Iterations: 50000
+Number of Neighbors: 10
+1 91457 0.002
+2 97940 0.003
+3 38013 0.004
+4 46418 0.001
+5 69585 0.001
+
+First Accept: False
+Iterations: 50000
+Number of Neighbors: 25
+1 138514 0.02
+2 86417 0.002
+3 183634 0.033
+4 182643 0.025
+5 276288 0.051
+
+First Accept: False
+Iterations: 50000
+Number of Neighbors: 50
+1 168426 0.107
+2 143206 0.105
+3 228563 0.128
+4 212662 0.101
+5 175787 0.095
