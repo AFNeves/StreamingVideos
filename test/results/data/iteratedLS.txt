@@ -1,0 +1,2161 @@
+Testing Iterated Local Search
+
+LS Iterations: 100
+ILS Iterations: 10
+Number of Neighbors: 5
+Number of Perturbations: 3
+1 106951 0.014
+2 172202 0.018
+3 88828 0.012
+4 91290 0.014
+5 143871 0.013
+
+LS Iterations: 100
+ILS Iterations: 10
+Number of Neighbors: 5
+Number of Perturbations: 5
+1 118036 0.017
+2 147482 0.012
+3 170262 0.014
+4 57248 0.01
+5 152313 0.014
+
+LS Iterations: 100
+ILS Iterations: 10
+Number of Neighbors: 5
+Number of Perturbations: 7
+1 216685 0.016
+2 114750 0.014
+3 86115 0.014
+4 119970 0.014
+5 120071 0.014
+
+LS Iterations: 100
+ILS Iterations: 10
+Number of Neighbors: 10
+Number of Perturbations: 3
+1 147319 0.03
+2 221335 0.046
+3 131859 0.023
+4 159511 0.033
+5 219520 0.034
+
+LS Iterations: 100
+ILS Iterations: 10
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 230163 0.044
+2 260541 0.047
+3 165964 0.035
+4 263952 0.043
+5 178051 0.027
+
+LS Iterations: 100
+ILS Iterations: 10
+Number of Neighbors: 10
+Number of Perturbations: 7
+1 239342 0.042
+2 213230 0.037
+3 214622 0.036
+4 151771 0.027
+5 171281 0.034
+
+LS Iterations: 100
+ILS Iterations: 10
+Number of Neighbors: 15
+Number of Perturbations: 3
+1 168677 0.059
+2 269625 0.061
+3 187189 0.067
+4 191268 0.072
+5 265356 0.07
+
+LS Iterations: 100
+ILS Iterations: 10
+Number of Neighbors: 15
+Number of Perturbations: 5
+1 280560 0.072
+2 200558 0.059
+3 259013 0.071
+4 178812 0.063
+5 217957 0.083
+
+LS Iterations: 100
+ILS Iterations: 10
+Number of Neighbors: 15
+Number of Perturbations: 7
+1 219269 0.048
+2 214780 0.091
+3 237915 0.074
+4 191568 0.081
+5 263002 0.09
+
+LS Iterations: 100
+ILS Iterations: 50
+Number of Neighbors: 5
+Number of Perturbations: 3
+1 256155 0.09
+2 165547 0.062
+3 185006 0.072
+4 148741 0.069
+5 213944 0.068
+
+LS Iterations: 100
+ILS Iterations: 50
+Number of Neighbors: 5
+Number of Perturbations: 5
+1 159483 0.079
+2 136552 0.086
+3 174672 0.062
+4 217364 0.076
+5 166607 0.074
+
+LS Iterations: 100
+ILS Iterations: 50
+Number of Neighbors: 5
+Number of Perturbations: 7
+1 212389 0.081
+2 144670 0.058
+3 169775 0.065
+4 233338 0.072
+5 173774 0.082
+
+LS Iterations: 100
+ILS Iterations: 50
+Number of Neighbors: 10
+Number of Perturbations: 3
+1 261809 0.189
+2 241480 0.161
+3 266693 0.173
+4 303839 0.189
+5 219433 0.17
+
+LS Iterations: 100
+ILS Iterations: 50
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 275767 0.162
+2 244502 0.154
+3 219036 0.146
+4 270098 0.187
+5 226076 0.175
+
+LS Iterations: 100
+ILS Iterations: 50
+Number of Neighbors: 10
+Number of Perturbations: 7
+1 290662 0.198
+2 211711 0.215
+3 250190 0.195
+4 222456 0.202
+5 241597 0.174
+
+LS Iterations: 100
+ILS Iterations: 50
+Number of Neighbors: 15
+Number of Perturbations: 3
+1 338616 0.386
+2 316114 0.331
+3 295080 0.301
+4 348722 0.404
+5 341823 0.359
+
+LS Iterations: 100
+ILS Iterations: 50
+Number of Neighbors: 15
+Number of Perturbations: 5
+1 354533 0.348
+2 315236 0.323
+3 285933 0.287
+4 309188 0.357
+5 291983 0.37
+
+LS Iterations: 100
+ILS Iterations: 50
+Number of Neighbors: 15
+Number of Perturbations: 7
+1 280949 0.344
+2 266096 0.325
+3 266945 0.392
+4 312061 0.356
+5 290164 0.377
+
+LS Iterations: 100
+ILS Iterations: 100
+Number of Neighbors: 5
+Number of Perturbations: 3
+1 264992 0.155
+2 216322 0.123
+3 173210 0.147
+4 183662 0.149
+5 219732 0.166
+
+LS Iterations: 100
+ILS Iterations: 100
+Number of Neighbors: 5
+Number of Perturbations: 5
+1 244702 0.155
+2 159087 0.132
+3 157997 0.114
+4 187526 0.154
+5 238639 0.163
+
+LS Iterations: 100
+ILS Iterations: 100
+Number of Neighbors: 5
+Number of Perturbations: 7
+1 199811 0.183
+2 215579 0.184
+3 190242 0.147
+4 185319 0.138
+5 219737 0.151
+
+LS Iterations: 100
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 3
+1 285208 0.34
+2 259046 0.371
+3 259654 0.406
+4 260025 0.385
+5 262020 0.308
+
+LS Iterations: 100
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 267511 0.437
+2 234680 0.364
+3 336161 0.439
+4 288643 0.443
+5 249295 0.365
+
+LS Iterations: 100
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 7
+1 260370 0.367
+2 283080 0.323
+3 274917 0.428
+4 287555 0.374
+5 236475 0.378
+
+LS Iterations: 100
+ILS Iterations: 100
+Number of Neighbors: 15
+Number of Perturbations: 3
+1 356533 0.651
+2 312631 0.748
+3 327772 0.666
+4 317362 0.738
+5 350603 0.644
+
+LS Iterations: 100
+ILS Iterations: 100
+Number of Neighbors: 15
+Number of Perturbations: 5
+1 352684 0.681
+2 301207 0.748
+3 331308 0.765
+4 285670 0.714
+5 293309 0.664
+
+LS Iterations: 100
+ILS Iterations: 100
+Number of Neighbors: 15
+Number of Perturbations: 7
+1 313923 0.732
+2 338212 0.815
+3 305635 0.685
+4 298818 0.758
+5 313292 0.75
+
+LS Iterations: 1000
+ILS Iterations: 10
+Number of Neighbors: 5
+Number of Perturbations: 3
+1 72308 0.008
+2 96439 0.014
+3 67458 0.013
+4 166955 0.02
+5 110973 0.016
+
+LS Iterations: 1000
+ILS Iterations: 10
+Number of Neighbors: 5
+Number of Perturbations: 5
+1 160030 0.013
+2 124690 0.011
+3 88945 0.014
+4 169042 0.011
+5 128049 0.011
+
+LS Iterations: 1000
+ILS Iterations: 10
+Number of Neighbors: 5
+Number of Perturbations: 7
+1 177561 0.013
+2 157201 0.014
+3 117942 0.014
+4 104422 0.013
+5 130014 0.013
+
+LS Iterations: 1000
+ILS Iterations: 10
+Number of Neighbors: 10
+Number of Perturbations: 3
+1 198398 0.041
+2 151132 0.049
+3 117301 0.028
+4 187092 0.03
+5 182614 0.033
+
+LS Iterations: 1000
+ILS Iterations: 10
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 97841 0.023
+2 139901 0.032
+3 128670 0.036
+4 278045 0.036
+5 125086 0.03
+
+LS Iterations: 1000
+ILS Iterations: 10
+Number of Neighbors: 10
+Number of Perturbations: 7
+1 144645 0.03
+2 220574 0.039
+3 148713 0.027
+4 205403 0.058
+5 228400 0.037
+
+LS Iterations: 1000
+ILS Iterations: 10
+Number of Neighbors: 15
+Number of Perturbations: 3
+1 158110 0.059
+2 264274 0.081
+3 235759 0.063
+4 212984 0.063
+5 242139 0.074
+
+LS Iterations: 1000
+ILS Iterations: 10
+Number of Neighbors: 15
+Number of Perturbations: 5
+1 210158 0.093
+2 213342 0.058
+3 305261 0.088
+4 269257 0.084
+5 197039 0.068
+
+LS Iterations: 1000
+ILS Iterations: 10
+Number of Neighbors: 15
+Number of Perturbations: 7
+1 178453 0.059
+2 276911 0.069
+3 244018 0.086
+4 138307 0.059
+5 201796 0.076
+
+LS Iterations: 1000
+ILS Iterations: 50
+Number of Neighbors: 5
+Number of Perturbations: 3
+1 126081 0.065
+2 134250 0.069
+3 122265 0.068
+4 118330 0.063
+5 239711 0.068
+
+LS Iterations: 1000
+ILS Iterations: 50
+Number of Neighbors: 5
+Number of Perturbations: 5
+1 184138 0.064
+2 177568 0.068
+3 192473 0.068
+4 135201 0.056
+5 232329 0.071
+
+LS Iterations: 1000
+ILS Iterations: 50
+Number of Neighbors: 5
+Number of Perturbations: 7
+1 198147 0.075
+2 146428 0.072
+3 211577 0.077
+4 131783 0.069
+5 176634 0.069
+
+LS Iterations: 1000
+ILS Iterations: 50
+Number of Neighbors: 10
+Number of Perturbations: 3
+1 211669 0.167
+2 198590 0.157
+3 181351 0.151
+4 255058 0.164
+5 252848 0.21
+
+LS Iterations: 1000
+ILS Iterations: 50
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 212236 0.153
+2 220177 0.171
+3 262160 0.2
+4 210188 0.188
+5 221369 0.182
+
+LS Iterations: 1000
+ILS Iterations: 50
+Number of Neighbors: 10
+Number of Perturbations: 7
+1 233601 0.191
+2 257214 0.218
+3 228409 0.175
+4 237770 0.154
+5 237630 0.168
+
+LS Iterations: 1000
+ILS Iterations: 50
+Number of Neighbors: 15
+Number of Perturbations: 3
+1 332339 0.351
+2 299454 0.366
+3 299793 0.393
+4 305887 0.312
+5 363912 0.415
+
+LS Iterations: 1000
+ILS Iterations: 50
+Number of Neighbors: 15
+Number of Perturbations: 5
+1 255036 0.384
+2 319793 0.391
+3 268280 0.31
+4 276401 0.323
+5 319901 0.395
+
+LS Iterations: 1000
+ILS Iterations: 50
+Number of Neighbors: 15
+Number of Perturbations: 7
+1 292517 0.289
+2 322119 0.407
+3 341754 0.43
+4 325605 0.354
+5 296197 0.387
+
+LS Iterations: 1000
+ILS Iterations: 100
+Number of Neighbors: 5
+Number of Perturbations: 3
+1 219289 0.157
+2 203189 0.113
+3 204482 0.142
+4 205496 0.144
+5 202760 0.149
+
+LS Iterations: 1000
+ILS Iterations: 100
+Number of Neighbors: 5
+Number of Perturbations: 5
+1 224593 0.14
+2 252468 0.177
+3 254200 0.142
+4 275579 0.18
+5 182783 0.168
+
+LS Iterations: 1000
+ILS Iterations: 100
+Number of Neighbors: 5
+Number of Perturbations: 7
+1 236720 0.159
+2 186625 0.141
+3 160199 0.167
+4 178987 0.19
+5 137321 0.153
+
+LS Iterations: 1000
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 3
+1 292931 0.381
+2 268567 0.338
+3 238813 0.356
+4 269044 0.373
+5 294190 0.375
+
+LS Iterations: 1000
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 279937 0.355
+2 269942 0.374
+3 209767 0.342
+4 347354 0.416
+5 228719 0.353
+
+LS Iterations: 1000
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 7
+1 286335 0.385
+2 289941 0.417
+3 278928 0.407
+4 284747 0.392
+5 271047 0.454
+
+LS Iterations: 1000
+ILS Iterations: 100
+Number of Neighbors: 15
+Number of Perturbations: 3
+1 284372 0.697
+2 363668 0.687
+3 300350 0.626
+4 292960 0.688
+5 315502 0.644
+
+LS Iterations: 1000
+ILS Iterations: 100
+Number of Neighbors: 15
+Number of Perturbations: 5
+1 304213 0.68
+2 327085 0.681
+3 320535 0.81
+4 330749 0.731
+5 318687 0.755
+
+LS Iterations: 1000
+ILS Iterations: 100
+Number of Neighbors: 15
+Number of Perturbations: 7
+1 344376 0.707
+2 304971 0.708
+3 284233 0.714
+4 309592 0.748
+5 282829 0.773
+
+LS Iterations: 5000
+ILS Iterations: 10
+Number of Neighbors: 5
+Number of Perturbations: 3
+1 106593 0.013
+2 143119 0.01
+3 114874 0.012
+4 97070 0.014
+5 131605 0.011
+
+LS Iterations: 5000
+ILS Iterations: 10
+Number of Neighbors: 5
+Number of Perturbations: 5
+1 120109 0.009
+2 81590 0.014
+3 92588 0.016
+4 106151 0.016
+5 142246 0.016
+
+LS Iterations: 5000
+ILS Iterations: 10
+Number of Neighbors: 5
+Number of Perturbations: 7
+1 113762 0.012
+2 108449 0.013
+3 114769 0.014
+4 86665 0.011
+5 84555 0.013
+
+LS Iterations: 5000
+ILS Iterations: 10
+Number of Neighbors: 10
+Number of Perturbations: 3
+1 78933 0.032
+2 150773 0.031
+3 238104 0.037
+4 219156 0.026
+5 133359 0.027
+
+LS Iterations: 5000
+ILS Iterations: 10
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 185707 0.031
+2 214488 0.057
+3 125570 0.02
+4 162464 0.035
+5 152304 0.025
+
+LS Iterations: 5000
+ILS Iterations: 10
+Number of Neighbors: 10
+Number of Perturbations: 7
+1 131883 0.036
+2 162153 0.029
+3 268506 0.051
+4 241717 0.044
+5 163459 0.033
+
+LS Iterations: 5000
+ILS Iterations: 10
+Number of Neighbors: 15
+Number of Perturbations: 3
+1 257246 0.059
+2 192935 0.056
+3 231078 0.068
+4 244082 0.066
+5 220663 0.054
+
+LS Iterations: 5000
+ILS Iterations: 10
+Number of Neighbors: 15
+Number of Perturbations: 5
+1 177829 0.06
+2 222084 0.074
+3 181693 0.054
+4 211018 0.058
+5 150125 0.086
+
+LS Iterations: 5000
+ILS Iterations: 10
+Number of Neighbors: 15
+Number of Perturbations: 7
+1 239410 0.073
+2 186223 0.054
+3 174189 0.081
+4 300334 0.087
+5 282258 0.091
+
+LS Iterations: 5000
+ILS Iterations: 50
+Number of Neighbors: 5
+Number of Perturbations: 3
+1 157058 0.066
+2 193169 0.074
+3 216689 0.066
+4 206960 0.061
+5 222317 0.074
+
+LS Iterations: 5000
+ILS Iterations: 50
+Number of Neighbors: 5
+Number of Perturbations: 5
+1 198659 0.071
+2 168814 0.068
+3 254806 0.075
+4 234951 0.072
+5 228984 0.088
+
+LS Iterations: 5000
+ILS Iterations: 50
+Number of Neighbors: 5
+Number of Perturbations: 7
+1 187545 0.073
+2 148467 0.082
+3 164023 0.067
+4 142258 0.079
+5 131667 0.079
+
+LS Iterations: 5000
+ILS Iterations: 50
+Number of Neighbors: 10
+Number of Perturbations: 3
+1 244383 0.173
+2 238049 0.189
+3 287408 0.169
+4 263494 0.203
+5 223364 0.168
+
+LS Iterations: 5000
+ILS Iterations: 50
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 271810 0.196
+2 257809 0.173
+3 255594 0.166
+4 236629 0.162
+5 246259 0.195
+
+LS Iterations: 5000
+ILS Iterations: 50
+Number of Neighbors: 10
+Number of Perturbations: 7
+1 258053 0.216
+2 216044 0.179
+3 240912 0.167
+4 258716 0.198
+5 260753 0.208
+
+LS Iterations: 5000
+ILS Iterations: 50
+Number of Neighbors: 15
+Number of Perturbations: 3
+1 304689 0.342
+2 318690 0.346
+3 301371 0.301
+4 301485 0.362
+5 289079 0.361
+
+LS Iterations: 5000
+ILS Iterations: 50
+Number of Neighbors: 15
+Number of Perturbations: 5
+1 288241 0.299
+2 248428 0.347
+3 311429 0.345
+4 314647 0.321
+5 289717 0.355
+
+LS Iterations: 5000
+ILS Iterations: 50
+Number of Neighbors: 15
+Number of Perturbations: 7
+1 315221 0.367
+2 323106 0.347
+3 288979 0.314
+4 308378 0.32
+5 300800 0.354
+
+LS Iterations: 5000
+ILS Iterations: 100
+Number of Neighbors: 5
+Number of Perturbations: 3
+1 232969 0.158
+2 270466 0.119
+3 207012 0.169
+4 221294 0.155
+5 196714 0.13
+
+LS Iterations: 5000
+ILS Iterations: 100
+Number of Neighbors: 5
+Number of Perturbations: 5
+1 257815 0.172
+2 195318 0.164
+3 221110 0.14
+4 184247 0.16
+5 223926 0.169
+
+LS Iterations: 5000
+ILS Iterations: 100
+Number of Neighbors: 5
+Number of Perturbations: 7
+1 187707 0.156
+2 218101 0.166
+3 201377 0.164
+4 214814 0.152
+5 220923 0.177
+
+LS Iterations: 5000
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 3
+1 297228 0.369
+2 296834 0.383
+3 311831 0.33
+4 270862 0.408
+5 263859 0.396
+
+LS Iterations: 5000
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 266119 0.378
+2 254408 0.418
+3 275883 0.366
+4 256297 0.414
+5 246683 0.43
+
+LS Iterations: 5000
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 7
+1 325256 0.412
+2 262016 0.396
+3 243037 0.39
+4 238711 0.364
+5 262787 0.337
+
+LS Iterations: 5000
+ILS Iterations: 100
+Number of Neighbors: 15
+Number of Perturbations: 3
+1 315787 0.675
+2 369331 0.694
+3 320520 0.721
+4 350662 0.662
+5 280625 0.696
+
+LS Iterations: 5000
+ILS Iterations: 100
+Number of Neighbors: 15
+Number of Perturbations: 5
+1 333280 0.747
+2 294057 0.644
+3 340943 0.692
+4 294314 0.671
+5 317063 0.682
+
+LS Iterations: 5000
+ILS Iterations: 100
+Number of Neighbors: 15
+Number of Perturbations: 7
+1 332317 0.742
+2 289429 0.672
+3 298953 0.801
+4 312876 0.843
+5 332993 0.699
+
+LS Iterations: 10000
+ILS Iterations: 10
+Number of Neighbors: 5
+Number of Perturbations: 3
+1 120334 0.01
+2 70916 0.009
+3 71784 0.013
+4 99291 0.013
+5 82217 0.008
+
+LS Iterations: 10000
+ILS Iterations: 10
+Number of Neighbors: 5
+Number of Perturbations: 5
+1 126714 0.012
+2 88169 0.011
+3 118112 0.01
+4 172956 0.016
+5 178096 0.016
+
+LS Iterations: 10000
+ILS Iterations: 10
+Number of Neighbors: 5
+Number of Perturbations: 7
+1 137522 0.012
+2 139232 0.012
+3 185287 0.015
+4 145236 0.016
+5 100009 0.018
+
+LS Iterations: 10000
+ILS Iterations: 10
+Number of Neighbors: 10
+Number of Perturbations: 3
+1 199863 0.04
+2 177431 0.037
+3 133456 0.041
+4 120034 0.032
+5 149277 0.038
+
+LS Iterations: 10000
+ILS Iterations: 10
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 188416 0.027
+2 134943 0.026
+3 199313 0.04
+4 166045 0.039
+5 148480 0.035
+
+LS Iterations: 10000
+ILS Iterations: 10
+Number of Neighbors: 10
+Number of Perturbations: 7
+1 246829 0.038
+2 124643 0.032
+3 158363 0.024
+4 173321 0.034
+5 151959 0.035
+
+LS Iterations: 10000
+ILS Iterations: 10
+Number of Neighbors: 15
+Number of Perturbations: 3
+1 233214 0.05
+2 256943 0.068
+3 161416 0.069
+4 158344 0.05
+5 191002 0.061
+
+LS Iterations: 10000
+ILS Iterations: 10
+Number of Neighbors: 15
+Number of Perturbations: 5
+1 164183 0.083
+2 252459 0.061
+3 159770 0.053
+4 218727 0.076
+5 243331 0.075
+
+LS Iterations: 10000
+ILS Iterations: 10
+Number of Neighbors: 15
+Number of Perturbations: 7
+1 116453 0.062
+2 248118 0.073
+3 233458 0.079
+4 240357 0.088
+5 223638 0.08
+
+LS Iterations: 10000
+ILS Iterations: 50
+Number of Neighbors: 5
+Number of Perturbations: 3
+1 232110 0.069
+2 220867 0.083
+3 217246 0.066
+4 148979 0.069
+5 189022 0.063
+
+LS Iterations: 10000
+ILS Iterations: 50
+Number of Neighbors: 5
+Number of Perturbations: 5
+1 209391 0.076
+2 136447 0.063
+3 209780 0.068
+4 166153 0.067
+5 172684 0.07
+
+LS Iterations: 10000
+ILS Iterations: 50
+Number of Neighbors: 5
+Number of Perturbations: 7
+1 209445 0.085
+2 144137 0.085
+3 167624 0.077
+4 209555 0.092
+5 198378 0.087
+
+LS Iterations: 10000
+ILS Iterations: 50
+Number of Neighbors: 10
+Number of Perturbations: 3
+1 281214 0.157
+2 230169 0.154
+3 270598 0.14
+4 276667 0.179
+5 252085 0.182
+
+LS Iterations: 10000
+ILS Iterations: 50
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 236300 0.15
+2 317927 0.204
+3 207767 0.185
+4 239163 0.194
+5 270113 0.176
+
+LS Iterations: 10000
+ILS Iterations: 50
+Number of Neighbors: 10
+Number of Perturbations: 7
+1 198111 0.169
+2 246654 0.203
+3 222933 0.22
+4 202910 0.184
+5 287852 0.207
+
+LS Iterations: 10000
+ILS Iterations: 50
+Number of Neighbors: 15
+Number of Perturbations: 3
+1 282544 0.314
+2 279543 0.3
+3 331360 0.35
+4 339942 0.299
+5 335447 0.351
+
+LS Iterations: 10000
+ILS Iterations: 50
+Number of Neighbors: 15
+Number of Perturbations: 5
+1 318825 0.309
+2 333499 0.323
+3 301789 0.359
+4 323374 0.347
+5 285867 0.333
+
+LS Iterations: 10000
+ILS Iterations: 50
+Number of Neighbors: 15
+Number of Perturbations: 7
+1 302286 0.367
+2 298832 0.387
+3 316787 0.359
+4 292544 0.383
+5 291878 0.386
+
+LS Iterations: 10000
+ILS Iterations: 100
+Number of Neighbors: 5
+Number of Perturbations: 3
+1 255852 0.156
+2 215236 0.154
+3 185582 0.159
+4 222896 0.149
+5 177582 0.165
+
+LS Iterations: 10000
+ILS Iterations: 100
+Number of Neighbors: 5
+Number of Perturbations: 5
+1 184366 0.151
+2 197885 0.16
+3 207456 0.138
+4 212665 0.14
+5 198300 0.161
+
+LS Iterations: 10000
+ILS Iterations: 100
+Number of Neighbors: 5
+Number of Perturbations: 7
+1 233218 0.188
+2 218258 0.15
+3 165201 0.171
+4 192752 0.167
+5 197986 0.137
+
+LS Iterations: 10000
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 3
+1 267733 0.371
+2 280791 0.396
+3 292645 0.346
+4 291328 0.343
+5 327104 0.332
+
+LS Iterations: 10000
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 232843 0.379
+2 284787 0.35
+3 238387 0.367
+4 283422 0.387
+5 263238 0.391
+
+LS Iterations: 10000
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 7
+1 267864 0.375
+2 293456 0.401
+3 266210 0.43
+4 329832 0.405
+5 240052 0.368
+
+LS Iterations: 10000
+ILS Iterations: 100
+Number of Neighbors: 15
+Number of Perturbations: 3
+1 291429 0.63
+2 342533 0.677
+3 300437 0.69
+4 323243 0.679
+5 302359 0.609
+
+LS Iterations: 10000
+ILS Iterations: 100
+Number of Neighbors: 15
+Number of Perturbations: 5
+1 307525 0.748
+2 324603 0.7
+3 345979 0.702
+4 327700 0.684
+5 320319 0.686
+
+LS Iterations: 10000
+ILS Iterations: 100
+Number of Neighbors: 15
+Number of Perturbations: 7
+1 335049 0.743
+2 322374 0.818
+3 338552 0.821
+4 322950 0.766
+5 329200 0.712
+
+LS Iterations: 500
+ILS Iterations: 25
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 159711 0.073
+2 239411 0.09
+3 165934 0.068
+4 243879 0.089
+5 195955 0.106
+
+LS Iterations: 500
+ILS Iterations: 25
+Number of Neighbors: 10
+Number of Perturbations: 10
+1 194791 0.114
+2 260545 0.088
+3 256632 0.107
+4 235440 0.127
+5 205235 0.098
+
+LS Iterations: 500
+ILS Iterations: 25
+Number of Neighbors: 10
+Number of Perturbations: 15
+1 202959 0.09
+2 207690 0.099
+3 156995 0.096
+4 204408 0.102
+5 242016 0.095
+
+LS Iterations: 500
+ILS Iterations: 25
+Number of Neighbors: 25
+Number of Perturbations: 5
+1 297719 0.398
+2 260395 0.299
+3 322528 0.483
+4 316866 0.417
+5 339928 0.468
+
+LS Iterations: 500
+ILS Iterations: 25
+Number of Neighbors: 25
+Number of Perturbations: 10
+1 286998 0.464
+2 326232 0.421
+3 370706 0.612
+4 308382 0.478
+5 372530 0.485
+
+LS Iterations: 500
+ILS Iterations: 25
+Number of Neighbors: 25
+Number of Perturbations: 15
+1 352661 0.489
+2 373596 0.53
+3 387922 0.518
+4 330648 0.541
+5 341645 0.626
+
+LS Iterations: 500
+ILS Iterations: 25
+Number of Neighbors: 50
+Number of Perturbations: 5
+1 391772 1.08
+2 380943 1.034
+3 372810 0.937
+4 397740 1.116
+5 374484 1.17
+
+LS Iterations: 500
+ILS Iterations: 25
+Number of Neighbors: 50
+Number of Perturbations: 10
+1 347630 1.174
+2 338562 1.111
+3 350090 1.109
+4 384236 1.596
+5 370357 1.198
+
+LS Iterations: 500
+ILS Iterations: 25
+Number of Neighbors: 50
+Number of Perturbations: 15
+1 397354 1.333
+2 403358 1.562
+3 387190 1.536
+4 387455 1.42
+5 390170 1.631
+
+LS Iterations: 500
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 286033 0.395
+2 296195 0.372
+3 255693 0.382
+4 266001 0.385
+5 252848 0.429
+
+LS Iterations: 500
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 10
+1 283300 0.396
+2 273609 0.411
+3 277089 0.442
+4 263640 0.471
+5 239431 0.438
+
+LS Iterations: 500
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 15
+1 260194 0.399
+2 286755 0.473
+3 240406 0.488
+4 322042 0.478
+5 249257 0.466
+
+LS Iterations: 500
+ILS Iterations: 100
+Number of Neighbors: 25
+Number of Perturbations: 5
+1 370874 1.781
+2 350560 1.416
+3 360845 1.606
+4 364360 1.62
+5 370938 1.764
+
+LS Iterations: 500
+ILS Iterations: 100
+Number of Neighbors: 25
+Number of Perturbations: 10
+1 370090 1.651
+2 355381 1.943
+3 361669 1.903
+4 354196 1.672
+5 358635 1.936
+
+LS Iterations: 500
+ILS Iterations: 100
+Number of Neighbors: 25
+Number of Perturbations: 15
+1 365242 2.016
+2 370584 1.767
+3 380180 1.819
+4 343191 1.767
+5 349368 1.953
+
+LS Iterations: 500
+ILS Iterations: 100
+Number of Neighbors: 50
+Number of Perturbations: 5
+1 389367 3.608
+2 400036 4.584
+3 389715 4.214
+4 416526 4.389
+5 393472 4.372
+
+LS Iterations: 500
+ILS Iterations: 100
+Number of Neighbors: 50
+Number of Perturbations: 10
+1 392353 4.118
+2 382882 4.673
+3 412596 5.601
+4 394045 4.332
+5 392526 4.789
+
+LS Iterations: 500
+ILS Iterations: 100
+Number of Neighbors: 50
+Number of Perturbations: 15
+1 368921 4.687
+2 421185 4.941
+3 394408 4.59
+4 411171 4.715
+5 391281 5.466
+
+LS Iterations: 500
+ILS Iterations: 250
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 301963 0.989
+2 283383 0.944
+3 267763 1.045
+4 278800 0.909
+5 332857 1.001
+
+LS Iterations: 500
+ILS Iterations: 250
+Number of Neighbors: 10
+Number of Perturbations: 10
+1 283217 1.067
+2 298473 1.116
+3 275969 1.085
+4 283693 1.134
+5 257032 1.112
+
+LS Iterations: 500
+ILS Iterations: 250
+Number of Neighbors: 10
+Number of Perturbations: 15
+1 279269 1.09
+2 295090 0.984
+3 284232 1.146
+4 280644 1.133
+5 276828 1.107
+
+LS Iterations: 500
+ILS Iterations: 250
+Number of Neighbors: 25
+Number of Perturbations: 5
+1 395840 4.058
+2 376234 4.154
+3 361518 3.848
+4 378283 3.958
+5 362867 3.732
+
+LS Iterations: 500
+ILS Iterations: 250
+Number of Neighbors: 25
+Number of Perturbations: 10
+1 379636 5.263
+2 371615 4.669
+3 364792 4.859
+4 358527 4.491
+5 376653 4.677
+
+LS Iterations: 500
+ILS Iterations: 250
+Number of Neighbors: 25
+Number of Perturbations: 15
+1 363443 5.065
+2 365258 4.84
+3 371673 4.933
+4 371146 4.65
+5 380989 4.98
+
+LS Iterations: 500
+ILS Iterations: 250
+Number of Neighbors: 50
+Number of Perturbations: 5
+1 396356 10.164
+2 400365 10.731
+3 399374 10.708
+4 406091 9.299
+5 413961 10.727
+
+LS Iterations: 500
+ILS Iterations: 250
+Number of Neighbors: 50
+Number of Perturbations: 10
+1 417669 10.766
+2 395120 11.908
+3 402548 13.304
+4 400313 11.787
+5 418732 11.65
+
+LS Iterations: 500
+ILS Iterations: 250
+Number of Neighbors: 50
+Number of Perturbations: 15
+1 399834 13.175
+2 421197 13.092
+3 404334 14.536
+4 386113 12.93
+5 422965 13.765
+
+LS Iterations: 5000
+ILS Iterations: 25
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 248570 0.11
+2 214923 0.095
+3 255752 0.092
+4 244890 0.104
+5 195161 0.096
+
+LS Iterations: 5000
+ILS Iterations: 25
+Number of Neighbors: 10
+Number of Perturbations: 10
+1 224303 0.1
+2 230618 0.076
+3 266096 0.105
+4 225292 0.086
+5 203309 0.114
+
+LS Iterations: 5000
+ILS Iterations: 25
+Number of Neighbors: 10
+Number of Perturbations: 15
+1 202428 0.115
+2 133432 0.106
+3 245386 0.112
+4 178461 0.093
+5 210330 0.106
+
+LS Iterations: 5000
+ILS Iterations: 25
+Number of Neighbors: 25
+Number of Perturbations: 5
+1 300330 0.387
+2 319698 0.372
+3 404924 0.492
+4 313361 0.399
+5 293820 0.426
+
+LS Iterations: 5000
+ILS Iterations: 25
+Number of Neighbors: 25
+Number of Perturbations: 10
+1 356919 0.503
+2 326581 0.418
+3 357903 0.457
+4 319867 0.416
+5 350229 0.426
+
+LS Iterations: 5000
+ILS Iterations: 25
+Number of Neighbors: 25
+Number of Perturbations: 15
+1 335455 0.489
+2 345345 0.479
+3 310407 0.533
+4 344657 0.506
+5 332140 0.512
+
+LS Iterations: 5000
+ILS Iterations: 25
+Number of Neighbors: 50
+Number of Perturbations: 5
+1 400450 1.121
+2 384558 1.082
+3 366743 1.178
+4 413556 1.383
+5 392863 1.04
+
+LS Iterations: 5000
+ILS Iterations: 25
+Number of Neighbors: 50
+Number of Perturbations: 10
+1 392535 1.331
+2 390988 1.399
+3 403156 1.374
+4 397301 1.35
+5 404725 1.285
+
+LS Iterations: 5000
+ILS Iterations: 25
+Number of Neighbors: 50
+Number of Perturbations: 15
+1 417109 1.479
+2 423251 1.378
+3 375054 1.58
+4 413914 1.435
+5 408342 1.404
+
+LS Iterations: 5000
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 304462 0.405
+2 312645 0.387
+3 265244 0.368
+4 299286 0.396
+5 239107 0.413
+
+LS Iterations: 5000
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 10
+1 254362 0.416
+2 269082 0.418
+3 226291 0.431
+4 271108 0.395
+5 298375 0.397
+
+LS Iterations: 5000
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 15
+1 251414 0.4
+2 293454 0.403
+3 274862 0.446
+4 268773 0.438
+5 255713 0.391
+
+LS Iterations: 5000
+ILS Iterations: 100
+Number of Neighbors: 25
+Number of Perturbations: 5
+1 366768 1.81
+2 362919 1.506
+3 313776 1.627
+4 395424 1.428
+5 359383 1.608
+
+LS Iterations: 5000
+ILS Iterations: 100
+Number of Neighbors: 25
+Number of Perturbations: 10
+1 358264 1.76
+2 341502 1.721
+3 361750 1.761
+4 334122 1.852
+5 336994 1.517
+
+LS Iterations: 5000
+ILS Iterations: 100
+Number of Neighbors: 25
+Number of Perturbations: 15
+1 354396 1.943
+2 353949 1.829
+3 324049 1.788
+4 368813 2.067
+5 360555 2.112
+
+LS Iterations: 5000
+ILS Iterations: 100
+Number of Neighbors: 50
+Number of Perturbations: 5
+1 392923 4.228
+2 398020 4.1
+3 403353 4.306
+4 390351 4.246
+5 416938 4.379
+
+LS Iterations: 5000
+ILS Iterations: 100
+Number of Neighbors: 50
+Number of Perturbations: 10
+1 415284 5.201
+2 415722 4.634
+3 409782 5.086
+4 394877 4.86
+5 389310 4.357
+
+LS Iterations: 5000
+ILS Iterations: 100
+Number of Neighbors: 50
+Number of Perturbations: 15
+1 392120 6.208
+2 378135 5.308
+3 406175 5.268
+4 397022 5.589
+5 380874 5.055
+
+LS Iterations: 5000
+ILS Iterations: 250
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 305176 1.026
+2 313218 1.096
+3 250357 1.021
+4 308549 1.002
+5 293987 1.102
+
+LS Iterations: 5000
+ILS Iterations: 250
+Number of Neighbors: 10
+Number of Perturbations: 10
+1 286665 1.164
+2 281219 1.057
+3 277924 1.205
+4 263748 0.988
+5 283218 1.016
+
+LS Iterations: 5000
+ILS Iterations: 250
+Number of Neighbors: 10
+Number of Perturbations: 15
+1 298332 1.126
+2 261520 1.139
+3 287781 1.181
+4 269015 1.126
+5 263557 1.056
+
+LS Iterations: 5000
+ILS Iterations: 250
+Number of Neighbors: 25
+Number of Perturbations: 5
+1 363270 3.858
+2 410801 3.402
+3 367086 4.099
+4 361672 4.048
+5 366338 3.832
+
+LS Iterations: 5000
+ILS Iterations: 250
+Number of Neighbors: 25
+Number of Perturbations: 10
+1 377504 4.818
+2 368205 4.341
+3 381525 4.233
+4 371829 4.424
+5 368463 4.701
+
+LS Iterations: 5000
+ILS Iterations: 250
+Number of Neighbors: 25
+Number of Perturbations: 15
+1 369439 5.142
+2 381519 5.207
+3 379590 4.803
+4 376066 4.532
+5 363396 4.893
+
+LS Iterations: 5000
+ILS Iterations: 250
+Number of Neighbors: 50
+Number of Perturbations: 5
+1 401722 10.292
+2 401283 9.922
+3 402786 11.923
+4 413925 9.861
+5 414173 11.786
+
+LS Iterations: 5000
+ILS Iterations: 250
+Number of Neighbors: 50
+Number of Perturbations: 10
+1 399228 11.808
+2 397599 11.746
+3 416402 12.297
+4 413711 10.247
+5 424824 12.314
+
+LS Iterations: 5000
+ILS Iterations: 250
+Number of Neighbors: 50
+Number of Perturbations: 15
+1 387503 13.566
+2 420175 13.765
+3 397687 13.908
+4 417807 13.719
+5 399027 12.87
+
+LS Iterations: 25000
+ILS Iterations: 25
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 283017 0.08
+2 265250 0.081
+3 222266 0.081
+4 158227 0.078
+5 239882 0.112
+
+LS Iterations: 25000
+ILS Iterations: 25
+Number of Neighbors: 10
+Number of Perturbations: 10
+1 155689 0.081
+2 150759 0.08
+3 140843 0.095
+4 178236 0.103
+5 134211 0.094
+
+LS Iterations: 25000
+ILS Iterations: 25
+Number of Neighbors: 10
+Number of Perturbations: 15
+1 201567 0.101
+2 201944 0.121
+3 247865 0.127
+4 187491 0.101
+5 250484 0.11
+
+LS Iterations: 25000
+ILS Iterations: 25
+Number of Neighbors: 25
+Number of Perturbations: 5
+1 327718 0.492
+2 333483 0.354
+3 313253 0.398
+4 355395 0.375
+5 352090 0.42
+
+LS Iterations: 25000
+ILS Iterations: 25
+Number of Neighbors: 25
+Number of Perturbations: 10
+1 358374 0.529
+2 323878 0.48
+3 357984 0.516
+4 282893 0.351
+5 341923 0.459
+
+LS Iterations: 25000
+ILS Iterations: 25
+Number of Neighbors: 25
+Number of Perturbations: 15
+1 279272 0.596
+2 329288 0.471
+3 290093 0.468
+4 294922 0.467
+5 313864 0.465
+
+LS Iterations: 25000
+ILS Iterations: 25
+Number of Neighbors: 50
+Number of Perturbations: 5
+1 344545 0.873
+2 379667 0.994
+3 352675 0.99
+4 332575 0.889
+5 401035 1.092
+
+LS Iterations: 25000
+ILS Iterations: 25
+Number of Neighbors: 50
+Number of Perturbations: 10
+1 367866 1.304
+2 429616 1.21
+3 382163 1.435
+4 407349 1.422
+5 382936 1.347
+
+LS Iterations: 25000
+ILS Iterations: 25
+Number of Neighbors: 50
+Number of Perturbations: 15
+1 383699 1.434
+2 404941 1.417
+3 403208 1.428
+4 423942 1.66
+5 383618 1.355
+
+LS Iterations: 25000
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 222973 0.393
+2 298692 0.376
+3 292183 0.34
+4 234295 0.335
+5 228783 0.375
+
+LS Iterations: 25000
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 10
+1 284200 0.413
+2 320648 0.407
+3 249307 0.404
+4 222170 0.348
+5 258545 0.411
+
+LS Iterations: 25000
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 15
+1 223376 0.422
+2 271110 0.365
+3 226017 0.388
+4 237220 0.426
+5 238879 0.476
+
+LS Iterations: 25000
+ILS Iterations: 100
+Number of Neighbors: 25
+Number of Perturbations: 5
+1 364073 1.593
+2 372090 1.604
+3 376589 1.691
+4 361140 1.679
+5 361697 1.643
+
+LS Iterations: 25000
+ILS Iterations: 100
+Number of Neighbors: 25
+Number of Perturbations: 10
+1 367813 1.811
+2 365188 1.834
+3 364169 1.874
+4 358364 1.73
+5 361884 2.036
+
+LS Iterations: 25000
+ILS Iterations: 100
+Number of Neighbors: 25
+Number of Perturbations: 15
+1 338667 1.918
+2 342868 1.754
+3 348249 1.978
+4 360376 1.876
+5 331837 1.83
+
+LS Iterations: 25000
+ILS Iterations: 100
+Number of Neighbors: 50
+Number of Perturbations: 5
+1 386899 4.22
+2 377703 3.927
+3 410505 4.183
+4 406942 4.174
+5 372792 3.251
+
+LS Iterations: 25000
+ILS Iterations: 100
+Number of Neighbors: 50
+Number of Perturbations: 10
+1 387974 4.742
+2 400885 4.585
+3 419536 4.769
+4 390196 4.817
+5 386701 4.803
+
+LS Iterations: 25000
+ILS Iterations: 100
+Number of Neighbors: 50
+Number of Perturbations: 15
+1 386224 5.428
+2 380316 4.561
+3 388783 5.525
+4 377430 4.675
+5 409311 5.241
+
+LS Iterations: 25000
+ILS Iterations: 250
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 299839 1.029
+2 284274 1.028
+3 271352 1.067
+4 296713 1.045
+5 305825 1.063
+
+LS Iterations: 25000
+ILS Iterations: 250
+Number of Neighbors: 10
+Number of Perturbations: 10
+1 267099 0.982
+2 264903 1.001
+3 308733 1.094
+4 265749 0.973
+5 290550 1.115
+
+LS Iterations: 25000
+ILS Iterations: 250
+Number of Neighbors: 10
+Number of Perturbations: 15
+1 293080 1.037
+2 277013 1.107
+3 251778 1.156
+4 252008 1.025
+5 272315 1.018
+
+LS Iterations: 25000
+ILS Iterations: 250
+Number of Neighbors: 25
+Number of Perturbations: 5
+1 386878 4.59
+2 385079 3.623
+3 382800 4.27
+4 381479 3.902
+5 360614 4.041
+
+LS Iterations: 25000
+ILS Iterations: 250
+Number of Neighbors: 25
+Number of Perturbations: 10
+1 364013 4.558
+2 365217 4.274
+3 389532 4.407
+4 366415 4.651
+5 377450 4.68
+
+LS Iterations: 25000
+ILS Iterations: 250
+Number of Neighbors: 25
+Number of Perturbations: 15
+1 385949 4.938
+2 348815 4.66
+3 379113 4.806
+4 335982 4.407
+5 354683 4.903
+
+LS Iterations: 25000
+ILS Iterations: 250
+Number of Neighbors: 50
+Number of Perturbations: 5
+1 402188 10.695
+2 422855 11.319
+3 401443 8.6
+4 381022 9.941
+5 392441 10.442
+
+LS Iterations: 25000
+ILS Iterations: 250
+Number of Neighbors: 50
+Number of Perturbations: 10
+1 424142 12.225
+2 404438 10.744
+3 413562 12.567
+4 393578 11.73
+5 409901 11.81
+
+LS Iterations: 25000
+ILS Iterations: 250
+Number of Neighbors: 50
+Number of Perturbations: 15
+1 408599 13.259
+2 397466 13.83
+3 394153 12.473
+4 399997 13.02
+5 416909 13.519
+
+LS Iterations: 50000
+ILS Iterations: 25
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 264487 0.08
+2 199031 0.088
+3 182913 0.082
+4 139539 0.073
+5 273425 0.108
+
+LS Iterations: 50000
+ILS Iterations: 25
+Number of Neighbors: 10
+Number of Perturbations: 10
+1 182323 0.1
+2 189865 0.099
+3 257578 0.112
+4 201951 0.073
+5 216053 0.095
+
+LS Iterations: 50000
+ILS Iterations: 25
+Number of Neighbors: 10
+Number of Perturbations: 15
+1 210865 0.131
+2 186131 0.084
+3 249163 0.106
+4 203557 0.126
+5 185585 0.088
+
+LS Iterations: 50000
+ILS Iterations: 25
+Number of Neighbors: 25
+Number of Perturbations: 5
+1 345996 0.367
+2 300462 0.364
+3 354593 0.405
+4 376280 0.428
+5 334341 0.342
+
+LS Iterations: 50000
+ILS Iterations: 25
+Number of Neighbors: 25
+Number of Perturbations: 10
+1 373974 0.509
+2 328844 0.423
+3 301317 0.41
+4 330357 0.547
+5 298061 0.445
+
+LS Iterations: 50000
+ILS Iterations: 25
+Number of Neighbors: 25
+Number of Perturbations: 15
+1 366143 0.642
+2 299304 0.424
+3 367972 0.545
+4 343698 0.519
+5 304780 0.481
+
+LS Iterations: 50000
+ILS Iterations: 25
+Number of Neighbors: 50
+Number of Perturbations: 5
+1 374595 1.019
+2 393491 0.987
+3 346363 0.882
+4 407566 1.096
+5 391928 1.025
+
+LS Iterations: 50000
+ILS Iterations: 25
+Number of Neighbors: 50
+Number of Perturbations: 10
+1 349455 1.043
+2 345099 1.129
+3 386338 1.394
+4 376014 1.116
+5 379888 1.274
+
+LS Iterations: 50000
+ILS Iterations: 25
+Number of Neighbors: 50
+Number of Perturbations: 15
+1 395122 1.547
+2 363003 1.372
+3 387945 1.229
+4 360868 1.31
+5 382379 1.279
+
+LS Iterations: 50000
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 288286 0.459
+2 248750 0.386
+3 340757 0.373
+4 252813 0.375
+5 253988 0.418
+
+LS Iterations: 50000
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 10
+1 241045 0.409
+2 260734 0.403
+3 245329 0.382
+4 291162 0.378
+5 283382 0.406
+
+LS Iterations: 50000
+ILS Iterations: 100
+Number of Neighbors: 10
+Number of Perturbations: 15
+1 257842 0.431
+2 292036 0.445
+3 213905 0.457
+4 276321 0.454
+5 263023 0.453
+
+LS Iterations: 50000
+ILS Iterations: 100
+Number of Neighbors: 25
+Number of Perturbations: 5
+1 366152 1.494
+2 372747 1.799
+3 365026 1.511
+4 339768 1.424
+5 365522 1.699
+
+LS Iterations: 50000
+ILS Iterations: 100
+Number of Neighbors: 25
+Number of Perturbations: 10
+1 347942 1.536
+2 376879 1.898
+3 357915 1.653
+4 399386 1.688
+5 377090 1.816
+
+LS Iterations: 50000
+ILS Iterations: 100
+Number of Neighbors: 25
+Number of Perturbations: 15
+1 361980 2.082
+2 397423 2.053
+3 354850 2.046
+4 333022 1.985
+5 345368 1.897
+
+LS Iterations: 50000
+ILS Iterations: 100
+Number of Neighbors: 50
+Number of Perturbations: 5
+1 412765 3.703
+2 426106 3.827
+3 410487 3.841
+4 391123 3.993
+5 397266 3.721
+
+LS Iterations: 50000
+ILS Iterations: 100
+Number of Neighbors: 50
+Number of Perturbations: 10
+1 403867 5.296
+2 376047 4.498
+3 362639 4.355
+4 388306 4.412
+5 403483 5.108
+
+LS Iterations: 50000
+ILS Iterations: 100
+Number of Neighbors: 50
+Number of Perturbations: 15
+1 381058 4.862
+2 403469 5.462
+3 408569 5.364
+4 408670 6.098
+5 378452 5.203
+
+LS Iterations: 50000
+ILS Iterations: 250
+Number of Neighbors: 10
+Number of Perturbations: 5
+1 295388 1.013
+2 267343 0.954
+3 300843 1.04
+4 300718 0.945
+5 314866 0.994
+
+LS Iterations: 50000
+ILS Iterations: 250
+Number of Neighbors: 10
+Number of Perturbations: 10
+1 298216 1.044
+2 305507 1.121
+3 280274 1.055
+4 269021 1.023
+5 266250 0.961
+
+LS Iterations: 50000
+ILS Iterations: 250
+Number of Neighbors: 10
+Number of Perturbations: 15
+1 306217 1.091
+2 260073 1.023
+3 271042 1.155
+4 306975 1.192
+5 305283 1.129
+
+LS Iterations: 50000
+ILS Iterations: 250
+Number of Neighbors: 25
+Number of Perturbations: 5
+1 382117 3.949
+2 345112 3.879
+3 386855 3.877
+4 374957 4.322
+5 364127 4.424
+
+LS Iterations: 50000
+ILS Iterations: 250
+Number of Neighbors: 25
+Number of Perturbations: 10
+1 351581 4.045
+2 389400 4.538
+3 385956 4.645
+4 374050 4.813
+5 373505 4.337
+
+LS Iterations: 50000
+ILS Iterations: 250
+Number of Neighbors: 25
+Number of Perturbations: 15
+1 361169 4.558
+2 355045 4.737
+3 375352 5.217
+4 350583 5.406
+5 363788 4.823
+
+LS Iterations: 50000
+ILS Iterations: 250
+Number of Neighbors: 50
+Number of Perturbations: 5
+1 404137 10.147
+2 401548 12.033
+3 400412 13.377
+4 396911 9.286
+5 417332 10.278
+
+LS Iterations: 50000
+ILS Iterations: 250
+Number of Neighbors: 50
+Number of Perturbations: 10
+1 407351 10.831
+2 411997 11.311
+3 419528 12.497
+4 390297 10.422
+5 392940 11.501
+
+LS Iterations: 50000
+ILS Iterations: 250
+Number of Neighbors: 50
+Number of Perturbations: 15
+1 408280 13.323
+2 401470 13.909
+3 388548 12.968
+4 400705 12.712
+5 428438 12.968

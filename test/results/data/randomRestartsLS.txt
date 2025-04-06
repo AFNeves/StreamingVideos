@@ -1,0 +1,1441 @@
+Testing Random Restarts LS
+
+First Accept: True
+Iterations: 100
+Number of Neighbors: 5
+Number of Restarts: 10
+1 123147 0.005
+2 75600 0.007
+3 103923 0.005
+4 132044 0.005
+5 157523 0.005
+
+First Accept: True
+Iterations: 100
+Number of Neighbors: 5
+Number of Restarts: 15
+1 126744 0.007
+2 146263 0.008
+3 114151 0.009
+4 141667 0.008
+5 123348 0.009
+
+First Accept: True
+Iterations: 100
+Number of Neighbors: 5
+Number of Restarts: 20
+1 148774 0.013
+2 133167 0.011
+3 88487 0.013
+4 105247 0.012
+5 133583 0.01
+
+First Accept: True
+Iterations: 100
+Number of Neighbors: 10
+Number of Restarts: 10
+1 142763 0.01
+2 121753 0.011
+3 156686 0.01
+4 100990 0.009
+5 137185 0.01
+
+First Accept: True
+Iterations: 100
+Number of Neighbors: 10
+Number of Restarts: 15
+1 88472 0.012
+2 113854 0.015
+3 111108 0.015
+4 132440 0.014
+5 157202 0.014
+
+First Accept: True
+Iterations: 100
+Number of Neighbors: 10
+Number of Restarts: 20
+1 121661 0.017
+2 111253 0.018
+3 175730 0.018
+4 169459 0.021
+5 105788 0.021
+
+First Accept: True
+Iterations: 100
+Number of Neighbors: 15
+Number of Restarts: 10
+1 92634 0.012
+2 88850 0.011
+3 110297 0.011
+4 129050 0.012
+5 126086 0.014
+
+First Accept: True
+Iterations: 100
+Number of Neighbors: 15
+Number of Restarts: 15
+1 123874 0.019
+2 91967 0.019
+3 149241 0.02
+4 113133 0.018
+5 147081 0.019
+
+First Accept: True
+Iterations: 100
+Number of Neighbors: 15
+Number of Restarts: 20
+1 132017 0.022
+2 143186 0.025
+3 149532 0.024
+4 120777 0.023
+5 128539 0.021
+
+First Accept: True
+Iterations: 1000
+Number of Neighbors: 5
+Number of Restarts: 10
+1 132825 0.007
+2 112560 0.007
+3 132693 0.005
+4 107051 0.006
+5 121197 0.006
+
+First Accept: True
+Iterations: 1000
+Number of Neighbors: 5
+Number of Restarts: 15
+1 124789 0.007
+2 121283 0.008
+3 128200 0.009
+4 127432 0.009
+5 126105 0.01
+
+First Accept: True
+Iterations: 1000
+Number of Neighbors: 5
+Number of Restarts: 20
+1 134104 0.011
+2 142374 0.011
+3 147835 0.01
+4 116043 0.011
+5 149167 0.014
+
+First Accept: True
+Iterations: 1000
+Number of Neighbors: 10
+Number of Restarts: 10
+1 134128 0.013
+2 108203 0.008
+3 94028 0.01
+4 115924 0.012
+5 101365 0.009
+
+First Accept: True
+Iterations: 1000
+Number of Neighbors: 10
+Number of Restarts: 15
+1 142147 0.014
+2 118500 0.012
+3 139677 0.013
+4 135819 0.014
+5 110821 0.013
+
+First Accept: True
+Iterations: 1000
+Number of Neighbors: 10
+Number of Restarts: 20
+1 121239 0.016
+2 160430 0.018
+3 138203 0.02
+4 149989 0.017
+5 111756 0.018
+
+First Accept: True
+Iterations: 1000
+Number of Neighbors: 15
+Number of Restarts: 10
+1 86510 0.015
+2 107979 0.015
+3 103096 0.01
+4 104438 0.012
+5 109805 0.011
+
+First Accept: True
+Iterations: 1000
+Number of Neighbors: 15
+Number of Restarts: 15
+1 105901 0.017
+2 139793 0.019
+3 111655 0.023
+4 137089 0.018
+5 116804 0.018
+
+First Accept: True
+Iterations: 1000
+Number of Neighbors: 15
+Number of Restarts: 20
+1 138963 0.028
+2 118770 0.024
+3 136732 0.03
+4 99998 0.022
+5 175649 0.026
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 5
+Number of Restarts: 10
+1 138811 0.005
+2 135533 0.005
+3 109402 0.006
+4 102246 0.006
+5 131937 0.005
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 5
+Number of Restarts: 15
+1 85905 0.009
+2 128523 0.01
+3 139447 0.009
+4 86312 0.01
+5 124901 0.009
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 5
+Number of Restarts: 20
+1 72286 0.011
+2 109594 0.009
+3 157830 0.013
+4 145774 0.011
+5 140103 0.009
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 10
+Number of Restarts: 10
+1 124570 0.009
+2 146597 0.009
+3 126766 0.008
+4 159944 0.008
+5 130907 0.011
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 10
+Number of Restarts: 15
+1 94374 0.015
+2 150327 0.013
+3 89312 0.014
+4 115073 0.015
+5 154239 0.017
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 10
+Number of Restarts: 20
+1 128627 0.021
+2 129750 0.018
+3 127840 0.019
+4 111100 0.016
+5 129881 0.018
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 15
+Number of Restarts: 10
+1 93632 0.013
+2 136886 0.012
+3 127778 0.018
+4 114489 0.019
+5 120650 0.012
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 15
+Number of Restarts: 15
+1 110538 0.02
+2 129371 0.023
+3 150704 0.016
+4 103826 0.021
+5 142331 0.02
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 15
+Number of Restarts: 20
+1 99080 0.022
+2 150355 0.027
+3 142472 0.025
+4 100146 0.023
+5 176559 0.03
+
+First Accept: True
+Iterations: 10000
+Number of Neighbors: 5
+Number of Restarts: 10
+1 102048 0.006
+2 139744 0.005
+3 138633 0.006
+4 131730 0.006
+5 104254 0.005
+
+First Accept: True
+Iterations: 10000
+Number of Neighbors: 5
+Number of Restarts: 15
+1 160008 0.011
+2 146762 0.007
+3 149263 0.009
+4 104800 0.008
+5 120766 0.008
+
+First Accept: True
+Iterations: 10000
+Number of Neighbors: 5
+Number of Restarts: 20
+1 128540 0.011
+2 121590 0.013
+3 131670 0.011
+4 130201 0.01
+5 141438 0.011
+
+First Accept: True
+Iterations: 10000
+Number of Neighbors: 10
+Number of Restarts: 10
+1 136698 0.008
+2 123396 0.008
+3 120242 0.011
+4 142937 0.008
+5 91827 0.012
+
+First Accept: True
+Iterations: 10000
+Number of Neighbors: 10
+Number of Restarts: 15
+1 128491 0.014
+2 109056 0.012
+3 128223 0.012
+4 121355 0.017
+5 115186 0.013
+
+First Accept: True
+Iterations: 10000
+Number of Neighbors: 10
+Number of Restarts: 20
+1 106623 0.022
+2 135212 0.018
+3 111546 0.018
+4 140995 0.016
+5 124992 0.022
+
+First Accept: True
+Iterations: 10000
+Number of Neighbors: 15
+Number of Restarts: 10
+1 102826 0.015
+2 114334 0.016
+3 93288 0.011
+4 127729 0.013
+5 87151 0.015
+
+First Accept: True
+Iterations: 10000
+Number of Neighbors: 15
+Number of Restarts: 15
+1 118774 0.017
+2 116472 0.022
+3 139754 0.02
+4 110858 0.019
+5 155323 0.021
+
+First Accept: True
+Iterations: 10000
+Number of Neighbors: 15
+Number of Restarts: 20
+1 122029 0.024
+2 134433 0.024
+3 133609 0.032
+4 111970 0.023
+5 154772 0.026
+
+First Accept: False
+Iterations: 100
+Number of Neighbors: 5
+Number of Restarts: 10
+1 156680 0.014
+2 94006 0.01
+3 125993 0.013
+4 141684 0.013
+5 118584 0.014
+
+First Accept: False
+Iterations: 100
+Number of Neighbors: 5
+Number of Restarts: 15
+1 127725 0.017
+2 177655 0.021
+3 171170 0.016
+4 138140 0.023
+5 142645 0.016
+
+First Accept: False
+Iterations: 100
+Number of Neighbors: 5
+Number of Restarts: 20
+1 159590 0.022
+2 141894 0.024
+3 137233 0.024
+4 159586 0.023
+5 111809 0.021
+
+First Accept: False
+Iterations: 100
+Number of Neighbors: 10
+Number of Restarts: 10
+1 160447 0.042
+2 122945 0.03
+3 130550 0.029
+4 131739 0.04
+5 176804 0.048
+
+First Accept: False
+Iterations: 100
+Number of Neighbors: 10
+Number of Restarts: 15
+1 137919 0.066
+2 199437 0.067
+3 134555 0.05
+4 176781 0.057
+5 140847 0.059
+
+First Accept: False
+Iterations: 100
+Number of Neighbors: 10
+Number of Restarts: 20
+1 161177 0.066
+2 161964 0.061
+3 179849 0.078
+4 185710 0.076
+5 171972 0.105
+
+First Accept: False
+Iterations: 100
+Number of Neighbors: 15
+Number of Restarts: 10
+1 188857 0.121
+2 196336 0.09
+3 208241 0.073
+4 172505 0.095
+5 167376 0.105
+
+First Accept: False
+Iterations: 100
+Number of Neighbors: 15
+Number of Restarts: 15
+1 149670 0.127
+2 154611 0.114
+3 216791 0.126
+4 202219 0.147
+5 194577 0.106
+
+First Accept: False
+Iterations: 100
+Number of Neighbors: 15
+Number of Restarts: 20
+1 155329 0.128
+2 156617 0.167
+3 244328 0.172
+4 172999 0.221
+5 242828 0.2
+
+First Accept: False
+Iterations: 1000
+Number of Neighbors: 5
+Number of Restarts: 10
+1 139834 0.01
+2 136564 0.01
+3 106687 0.01
+4 144069 0.011
+5 168410 0.012
+
+First Accept: False
+Iterations: 1000
+Number of Neighbors: 5
+Number of Restarts: 15
+1 94886 0.018
+2 134176 0.023
+3 143013 0.02
+4 117923 0.015
+5 156815 0.016
+
+First Accept: False
+Iterations: 1000
+Number of Neighbors: 5
+Number of Restarts: 20
+1 156873 0.022
+2 168635 0.023
+3 171386 0.018
+4 104083 0.023
+5 135338 0.026
+
+First Accept: False
+Iterations: 1000
+Number of Neighbors: 10
+Number of Restarts: 10
+1 145339 0.031
+2 129913 0.045
+3 139418 0.034
+4 114442 0.041
+5 127097 0.039
+
+First Accept: False
+Iterations: 1000
+Number of Neighbors: 10
+Number of Restarts: 15
+1 177658 0.063
+2 165454 0.053
+3 188526 0.047
+4 199194 0.043
+5 172779 0.053
+
+First Accept: False
+Iterations: 1000
+Number of Neighbors: 10
+Number of Restarts: 20
+1 174045 0.08
+2 146071 0.059
+3 164636 0.07
+4 197078 0.072
+5 205386 0.078
+
+First Accept: False
+Iterations: 1000
+Number of Neighbors: 15
+Number of Restarts: 10
+1 187543 0.1
+2 199089 0.147
+3 199911 0.116
+4 189417 0.095
+5 245143 0.082
+
+First Accept: False
+Iterations: 1000
+Number of Neighbors: 15
+Number of Restarts: 15
+1 157250 0.08
+2 216026 0.142
+3 182720 0.122
+4 190239 0.143
+5 204455 0.112
+
+First Accept: False
+Iterations: 1000
+Number of Neighbors: 15
+Number of Restarts: 20
+1 212169 0.202
+2 189912 0.213
+3 206720 0.151
+4 178118 0.213
+5 169151 0.138
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 5
+Number of Restarts: 10
+1 138282 0.013
+2 116050 0.01
+3 149099 0.015
+4 90609 0.012
+5 113267 0.011
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 5
+Number of Restarts: 15
+1 109458 0.014
+2 126999 0.021
+3 113120 0.015
+4 130668 0.012
+5 152615 0.012
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 5
+Number of Restarts: 20
+1 112246 0.023
+2 124315 0.024
+3 147736 0.027
+4 126843 0.021
+5 123642 0.03
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 10
+Number of Restarts: 10
+1 122816 0.034
+2 121089 0.027
+3 77959 0.025
+4 127687 0.036
+5 142368 0.033
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 10
+Number of Restarts: 15
+1 151999 0.053
+2 156485 0.059
+3 169720 0.048
+4 145515 0.047
+5 128997 0.059
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 10
+Number of Restarts: 20
+1 146267 0.09
+2 195755 0.072
+3 194100 0.068
+4 148280 0.071
+5 151038 0.065
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 15
+Number of Restarts: 10
+1 129357 0.082
+2 148699 0.075
+3 184646 0.097
+4 191333 0.077
+5 181680 0.121
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 15
+Number of Restarts: 15
+1 170033 0.127
+2 193091 0.193
+3 161646 0.131
+4 183815 0.127
+5 206974 0.185
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 15
+Number of Restarts: 20
+1 222036 0.176
+2 192708 0.229
+3 226984 0.222
+4 201178 0.236
+5 158383 0.228
+
+First Accept: False
+Iterations: 10000
+Number of Neighbors: 5
+Number of Restarts: 10
+1 137789 0.015
+2 124005 0.007
+3 130228 0.007
+4 111640 0.009
+5 109239 0.01
+
+First Accept: False
+Iterations: 10000
+Number of Neighbors: 5
+Number of Restarts: 15
+1 132330 0.021
+2 155625 0.018
+3 194231 0.018
+4 128705 0.016
+5 161516 0.013
+
+First Accept: False
+Iterations: 10000
+Number of Neighbors: 5
+Number of Restarts: 20
+1 160132 0.025
+2 120147 0.017
+3 149775 0.023
+4 127226 0.02
+5 148234 0.023
+
+First Accept: False
+Iterations: 10000
+Number of Neighbors: 10
+Number of Restarts: 10
+1 126134 0.035
+2 132575 0.044
+3 134698 0.042
+4 140370 0.043
+5 175905 0.046
+
+First Accept: False
+Iterations: 10000
+Number of Neighbors: 10
+Number of Restarts: 15
+1 178348 0.043
+2 149131 0.067
+3 187699 0.052
+4 183467 0.039
+5 181714 0.057
+
+First Accept: False
+Iterations: 10000
+Number of Neighbors: 10
+Number of Restarts: 20
+1 147501 0.083
+2 153835 0.056
+3 172798 0.088
+4 154532 0.085
+5 187942 0.068
+
+First Accept: False
+Iterations: 10000
+Number of Neighbors: 15
+Number of Restarts: 10
+1 151325 0.103
+2 170417 0.077
+3 136153 0.071
+4 202388 0.088
+5 218729 0.122
+
+First Accept: False
+Iterations: 10000
+Number of Neighbors: 15
+Number of Restarts: 15
+1 187023 0.13
+2 189323 0.128
+3 161421 0.147
+4 224479 0.138
+5 164733 0.106
+
+First Accept: False
+Iterations: 10000
+Number of Neighbors: 15
+Number of Restarts: 20
+1 218461 0.147
+2 217633 0.276
+3 233176 0.224
+4 225133 0.123
+5 244466 0.252
+
+First Accept: True
+Iterations: 500
+Number of Neighbors: 10
+Number of Restarts: 25
+1 131562 0.022
+2 122023 0.023
+3 146786 0.029
+4 116660 0.022
+5 135538 0.021
+
+First Accept: True
+Iterations: 500
+Number of Neighbors: 10
+Number of Restarts: 50
+1 121276 0.047
+2 150592 0.047
+3 122482 0.052
+4 158987 0.052
+5 148722 0.051
+
+First Accept: True
+Iterations: 500
+Number of Neighbors: 10
+Number of Restarts: 100
+1 169355 0.089
+2 149174 0.098
+3 202466 0.088
+4 151480 0.101
+5 127737 0.09
+
+First Accept: True
+Iterations: 500
+Number of Neighbors: 25
+Number of Restarts: 25
+1 147464 0.046
+2 141810 0.051
+3 133881 0.056
+4 116530 0.053
+5 126762 0.068
+
+First Accept: True
+Iterations: 500
+Number of Neighbors: 25
+Number of Restarts: 50
+1 170455 0.088
+2 127536 0.101
+3 150611 0.107
+4 118699 0.103
+5 128646 0.09
+
+First Accept: True
+Iterations: 500
+Number of Neighbors: 25
+Number of Restarts: 100
+1 150873 0.19
+2 148808 0.2
+3 134303 0.195
+4 135771 0.213
+5 135232 0.189
+
+First Accept: True
+Iterations: 500
+Number of Neighbors: 50
+Number of Restarts: 25
+1 133254 0.097
+2 130854 0.105
+3 114217 0.094
+4 150701 0.098
+5 122706 0.118
+
+First Accept: True
+Iterations: 500
+Number of Neighbors: 50
+Number of Restarts: 50
+1 137203 0.195
+2 141610 0.193
+3 181182 0.196
+4 143196 0.195
+5 132561 0.216
+
+First Accept: True
+Iterations: 500
+Number of Neighbors: 50
+Number of Restarts: 100
+1 159315 0.401
+2 149309 0.422
+3 144867 0.366
+4 143585 0.384
+5 168921 0.391
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 10
+Number of Restarts: 25
+1 127126 0.023
+2 125002 0.025
+3 128560 0.023
+4 118578 0.021
+5 160446 0.021
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 10
+Number of Restarts: 50
+1 128571 0.047
+2 150804 0.046
+3 161214 0.049
+4 136842 0.045
+5 138275 0.044
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 10
+Number of Restarts: 100
+1 152627 0.099
+2 138137 0.1
+3 151837 0.104
+4 145938 0.093
+5 126366 0.087
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 25
+Number of Restarts: 25
+1 120552 0.048
+2 136509 0.054
+3 143472 0.052
+4 162019 0.054
+5 89252 0.051
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 25
+Number of Restarts: 50
+1 173974 0.1
+2 126683 0.102
+3 164137 0.098
+4 141447 0.112
+5 148912 0.101
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 25
+Number of Restarts: 100
+1 134147 0.209
+2 166318 0.198
+3 140525 0.207
+4 156086 0.217
+5 154566 0.199
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 50
+Number of Restarts: 25
+1 157425 0.103
+2 136056 0.094
+3 104994 0.117
+4 117556 0.102
+5 122120 0.081
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 50
+Number of Restarts: 50
+1 146769 0.179
+2 138916 0.183
+3 148774 0.217
+4 145817 0.182
+5 157117 0.188
+
+First Accept: True
+Iterations: 5000
+Number of Neighbors: 50
+Number of Restarts: 100
+1 152677 0.383
+2 146075 0.393
+3 161219 0.395
+4 138856 0.4
+5 160573 0.389
+
+First Accept: True
+Iterations: 25000
+Number of Neighbors: 10
+Number of Restarts: 25
+1 123779 0.021
+2 174319 0.022
+3 101156 0.026
+4 130859 0.025
+5 121222 0.024
+
+First Accept: True
+Iterations: 25000
+Number of Neighbors: 10
+Number of Restarts: 50
+1 135479 0.049
+2 148537 0.044
+3 175007 0.048
+4 137060 0.045
+5 126030 0.045
+
+First Accept: True
+Iterations: 25000
+Number of Neighbors: 10
+Number of Restarts: 100
+1 166740 0.104
+2 155854 0.097
+3 148453 0.089
+4 183080 0.09
+5 144302 0.098
+
+First Accept: True
+Iterations: 25000
+Number of Neighbors: 25
+Number of Restarts: 25
+1 158957 0.048
+2 156660 0.056
+3 139456 0.047
+4 137309 0.05
+5 126909 0.051
+
+First Accept: True
+Iterations: 25000
+Number of Neighbors: 25
+Number of Restarts: 50
+1 153629 0.106
+2 122095 0.098
+3 138443 0.105
+4 143834 0.108
+5 147148 0.097
+
+First Accept: True
+Iterations: 25000
+Number of Neighbors: 25
+Number of Restarts: 100
+1 154532 0.212
+2 170107 0.208
+3 143972 0.201
+4 141106 0.199
+5 174400 0.242
+
+First Accept: True
+Iterations: 25000
+Number of Neighbors: 50
+Number of Restarts: 25
+1 150429 0.102
+2 119677 0.097
+3 157988 0.116
+4 138543 0.095
+5 111430 0.089
+
+First Accept: True
+Iterations: 25000
+Number of Neighbors: 50
+Number of Restarts: 50
+1 137422 0.214
+2 133287 0.2
+3 142946 0.188
+4 158504 0.199
+5 141733 0.197
+
+First Accept: True
+Iterations: 25000
+Number of Neighbors: 50
+Number of Restarts: 100
+1 147315 0.389
+2 147967 0.394
+3 143170 0.382
+4 145312 0.418
+5 141006 0.384
+
+First Accept: True
+Iterations: 50000
+Number of Neighbors: 10
+Number of Restarts: 25
+1 126946 0.02
+2 115657 0.023
+3 169774 0.024
+4 161562 0.025
+5 145678 0.023
+
+First Accept: True
+Iterations: 50000
+Number of Neighbors: 10
+Number of Restarts: 50
+1 150568 0.045
+2 155398 0.05
+3 129011 0.051
+4 146983 0.042
+5 136088 0.049
+
+First Accept: True
+Iterations: 50000
+Number of Neighbors: 10
+Number of Restarts: 100
+1 169575 0.088
+2 158029 0.089
+3 158040 0.093
+4 187532 0.096
+5 186998 0.096
+
+First Accept: True
+Iterations: 50000
+Number of Neighbors: 25
+Number of Restarts: 25
+1 109776 0.047
+2 146101 0.055
+3 135312 0.049
+4 136584 0.053
+5 136497 0.05
+
+First Accept: True
+Iterations: 50000
+Number of Neighbors: 25
+Number of Restarts: 50
+1 131760 0.095
+2 150061 0.094
+3 182202 0.118
+4 140149 0.099
+5 149719 0.104
+
+First Accept: True
+Iterations: 50000
+Number of Neighbors: 25
+Number of Restarts: 100
+1 167250 0.213
+2 170418 0.206
+3 131318 0.207
+4 170083 0.209
+5 138456 0.202
+
+First Accept: True
+Iterations: 50000
+Number of Neighbors: 50
+Number of Restarts: 25
+1 135527 0.101
+2 118925 0.087
+3 145694 0.1
+4 144615 0.095
+5 148017 0.104
+
+First Accept: True
+Iterations: 50000
+Number of Neighbors: 50
+Number of Restarts: 50
+1 134265 0.185
+2 126888 0.206
+3 149672 0.197
+4 150690 0.176
+5 197985 0.168
+
+First Accept: True
+Iterations: 50000
+Number of Neighbors: 50
+Number of Restarts: 100
+1 183352 0.379
+2 147252 0.371
+3 166140 0.424
+4 164448 0.42
+5 145465 0.394
+
+First Accept: False
+Iterations: 500
+Number of Neighbors: 10
+Number of Restarts: 25
+1 175018 0.098
+2 162157 0.074
+3 149456 0.097
+4 217805 0.124
+5 182527 0.119
+
+First Accept: False
+Iterations: 500
+Number of Neighbors: 10
+Number of Restarts: 50
+1 209412 0.183
+2 181208 0.208
+3 181143 0.214
+4 185057 0.199
+5 181839 0.218
+
+First Accept: False
+Iterations: 500
+Number of Neighbors: 10
+Number of Restarts: 100
+1 175139 0.397
+2 169142 0.367
+3 175800 0.398
+4 167280 0.398
+5 198861 0.392
+
+First Accept: False
+Iterations: 500
+Number of Neighbors: 25
+Number of Restarts: 25
+1 258568 0.636
+2 256331 0.697
+3 248476 0.862
+4 217884 0.726
+5 235236 0.783
+
+First Accept: False
+Iterations: 500
+Number of Neighbors: 25
+Number of Restarts: 50
+1 247264 1.416
+2 258299 1.583
+3 271993 1.608
+4 261957 1.402
+5 216983 1.442
+
+First Accept: False
+Iterations: 500
+Number of Neighbors: 25
+Number of Restarts: 100
+1 295403 3.053
+2 257136 2.653
+3 254916 2.743
+4 262173 2.875
+5 299352 2.728
+
+First Accept: False
+Iterations: 500
+Number of Neighbors: 50
+Number of Restarts: 25
+1 267717 2.368
+2 274025 2.548
+3 287108 2.512
+4 278406 2.696
+5 286061 2.665
+
+First Accept: False
+Iterations: 500
+Number of Neighbors: 50
+Number of Restarts: 50
+1 301526 5.271
+2 297020 5.171
+3 291571 5.357
+4 287725 5.385
+5 297538 5.424
+
+First Accept: False
+Iterations: 500
+Number of Neighbors: 50
+Number of Restarts: 100
+1 284677 10.645
+2 298743 10.714
+3 339433 10.429
+4 298580 11.055
+5 316945 10.704
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 10
+Number of Restarts: 25
+1 146937 0.068
+2 142580 0.098
+3 157497 0.078
+4 161784 0.092
+5 232462 0.113
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 10
+Number of Restarts: 50
+1 163039 0.207
+2 200206 0.205
+3 170175 0.188
+4 143083 0.234
+5 196794 0.182
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 10
+Number of Restarts: 100
+1 179343 0.386
+2 221941 0.452
+3 193847 0.345
+4 157860 0.375
+5 175431 0.334
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 25
+Number of Restarts: 25
+1 244631 0.736
+2 239002 0.73
+3 254342 0.717
+4 243249 0.715
+5 238501 0.792
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 25
+Number of Restarts: 50
+1 269169 1.267
+2 244363 1.271
+3 225650 1.604
+4 225618 1.365
+5 269002 1.347
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 25
+Number of Restarts: 100
+1 274654 2.958
+2 281210 2.799
+3 279156 3.139
+4 267625 3.018
+5 265262 2.737
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 50
+Number of Restarts: 25
+1 300633 2.67
+2 324973 2.662
+3 284817 2.58
+4 325145 2.668
+5 292472 2.803
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 50
+Number of Restarts: 50
+1 305693 5.155
+2 320513 5.158
+3 295291 5.335
+4 299922 5.182
+5 287463 5.283
+
+First Accept: False
+Iterations: 5000
+Number of Neighbors: 50
+Number of Restarts: 100
+1 312001 10.245
+2 307458 10.525
+3 305549 11.108
+4 303769 10.987
+5 307892 11.145
+
+First Accept: False
+Iterations: 25000
+Number of Neighbors: 10
+Number of Restarts: 25
+1 144689 0.075
+2 180863 0.101
+3 164020 0.116
+4 147441 0.096
+5 155047 0.105
+
+First Accept: False
+Iterations: 25000
+Number of Neighbors: 10
+Number of Restarts: 50
+1 205369 0.22
+2 191103 0.193
+3 206742 0.235
+4 183133 0.206
+5 154311 0.188
+
+First Accept: False
+Iterations: 25000
+Number of Neighbors: 10
+Number of Restarts: 100
+1 174049 0.333
+2 182766 0.379
+3 205109 0.421
+4 184570 0.412
+5 189999 0.37
+
+First Accept: False
+Iterations: 25000
+Number of Neighbors: 25
+Number of Restarts: 25
+1 258804 0.682
+2 260110 0.686
+3 202897 0.704
+4 209241 0.588
+5 226796 0.687
+
+First Accept: False
+Iterations: 25000
+Number of Neighbors: 25
+Number of Restarts: 50
+1 304225 1.408
+2 237361 1.424
+3 246501 1.567
+4 275409 1.508
+5 241393 1.538
+
+First Accept: False
+Iterations: 25000
+Number of Neighbors: 25
+Number of Restarts: 100
+1 266124 2.842
+2 278709 3.018
+3 270225 2.841
+4 269241 2.868
+5 240060 2.771
+
+First Accept: False
+Iterations: 25000
+Number of Neighbors: 50
+Number of Restarts: 25
+1 356891 2.823
+2 320818 3.019
+3 313259 2.641
+4 303931 2.526
+5 274483 2.464
+
+First Accept: False
+Iterations: 25000
+Number of Neighbors: 50
+Number of Restarts: 50
+1 323860 5.451
+2 305628 5.3
+3 307266 5.644
+4 322554 5.395
+5 299965 5.261
+
+First Accept: False
+Iterations: 25000
+Number of Neighbors: 50
+Number of Restarts: 100
+1 297378 10.415
+2 304474 10.135
+3 322515 10.191
+4 321044 10.687
+5 308114 10.659
+
+First Accept: False
+Iterations: 50000
+Number of Neighbors: 10
+Number of Restarts: 25
+1 185812 0.099
+2 167068 0.09
+3 161039 0.092
+4 159393 0.099
+5 157040 0.098
+
+First Accept: False
+Iterations: 50000
+Number of Neighbors: 10
+Number of Restarts: 50
+1 158049 0.161
+2 172135 0.2
+3 192875 0.194
+4 189266 0.179
+5 189734 0.229
+
+First Accept: False
+Iterations: 50000
+Number of Neighbors: 10
+Number of Restarts: 100
+1 169429 0.433
+2 184103 0.381
+3 151540 0.392
+4 169460 0.413
+5 165188 0.396
+
+First Accept: False
+Iterations: 50000
+Number of Neighbors: 25
+Number of Restarts: 25
+1 261709 0.751
+2 253937 0.717
+3 250513 0.722
+4 240291 0.714
+5 241212 0.745
+
+First Accept: False
+Iterations: 50000
+Number of Neighbors: 25
+Number of Restarts: 50
+1 237757 1.316
+2 250226 1.38
+3 272435 1.473
+4 235455 1.325
+5 278422 1.536
+
+First Accept: False
+Iterations: 50000
+Number of Neighbors: 25
+Number of Restarts: 100
+1 291673 3.23
+2 253170 3.117
+3 259217 2.914
+4 254982 3.001
+5 241214 2.894
+
+First Accept: False
+Iterations: 50000
+Number of Neighbors: 50
+Number of Restarts: 25
+1 273960 2.772
+2 292200 2.753
+3 294823 2.569
+4 307713 2.577
+5 299275 2.647
+
+First Accept: False
+Iterations: 50000
+Number of Neighbors: 50
+Number of Restarts: 50
+1 291623 5.242
+2 307426 5.541
+3 318248 5.432
+4 320392 5.41
+5 310614 5.035
+
+First Accept: False
+Iterations: 50000
+Number of Neighbors: 50
+Number of Restarts: 100
+1 314480 10.315
+2 312214 10.287
+3 306927 10.719
+4 303774 10.73
+5 308832 10.362

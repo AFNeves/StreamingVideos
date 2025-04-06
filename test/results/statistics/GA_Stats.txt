@@ -1,0 +1,584 @@
+Genetic Algorithm Results Summary
+---------------------------------
+
+Parameters: Population Size: 50, Generations: 100, Mutation Rate: 0.01, Elitism Percentage: 1
+    Evaluation Scores -> Average: 231038.20, Std Dev: 16893.64, Worst (min): 212538.00, Best (max): 252603.00
+    Runtimes (s)      -> Average: 0.087, Std Dev: 0.013
+
+Parameters: Population Size: 50, Generations: 100, Mutation Rate: 0.01, Elitism Percentage: 5
+    Evaluation Scores -> Average: 235974.00, Std Dev: 18271.41, Worst (min): 212307.00, Best (max): 250517.00
+    Runtimes (s)      -> Average: 0.076, Std Dev: 0.007
+
+Parameters: Population Size: 50, Generations: 100, Mutation Rate: 0.01, Elitism Percentage: 10
+    Evaluation Scores -> Average: 254412.20, Std Dev: 25455.72, Worst (min): 214806.00, Best (max): 285144.00
+    Runtimes (s)      -> Average: 0.081, Std Dev: 0.013
+
+Parameters: Population Size: 50, Generations: 100, Mutation Rate: 0.05, Elitism Percentage: 1
+    Evaluation Scores -> Average: 244045.40, Std Dev: 12991.21, Worst (min): 225189.00, Best (max): 259795.00
+    Runtimes (s)      -> Average: 0.096, Std Dev: 0.009
+
+Parameters: Population Size: 50, Generations: 100, Mutation Rate: 0.05, Elitism Percentage: 5
+    Evaluation Scores -> Average: 244867.80, Std Dev: 18699.90, Worst (min): 224920.00, Best (max): 274996.00
+    Runtimes (s)      -> Average: 0.099, Std Dev: 0.017
+
+Parameters: Population Size: 50, Generations: 100, Mutation Rate: 0.05, Elitism Percentage: 10
+    Evaluation Scores -> Average: 249201.60, Std Dev: 27890.96, Worst (min): 203824.00, Best (max): 277895.00
+    Runtimes (s)      -> Average: 0.075, Std Dev: 0.012
+
+Parameters: Population Size: 50, Generations: 100, Mutation Rate: 0.1, Elitism Percentage: 1
+    Evaluation Scores -> Average: 244079.00, Std Dev: 17180.74, Worst (min): 217411.00, Best (max): 263479.00
+    Runtimes (s)      -> Average: 0.075, Std Dev: 0.007
+
+Parameters: Population Size: 50, Generations: 100, Mutation Rate: 0.1, Elitism Percentage: 5
+    Evaluation Scores -> Average: 231323.40, Std Dev: 13729.46, Worst (min): 215585.00, Best (max): 252211.00
+    Runtimes (s)      -> Average: 0.072, Std Dev: 0.008
+
+Parameters: Population Size: 50, Generations: 100, Mutation Rate: 0.1, Elitism Percentage: 10
+    Evaluation Scores -> Average: 240191.40, Std Dev: 27899.21, Worst (min): 202058.00, Best (max): 275389.00
+    Runtimes (s)      -> Average: 0.067, Std Dev: 0.007
+
+Parameters: Population Size: 50, Generations: 500, Mutation Rate: 0.005, Elitism Percentage: 1
+    Evaluation Scores -> Average: 260101.20, Std Dev: 27965.96, Worst (min): 233545.00, Best (max): 306950.00
+    Runtimes (s)      -> Average: 0.216, Std Dev: 0.017
+
+Parameters: Population Size: 50, Generations: 500, Mutation Rate: 0.005, Elitism Percentage: 5
+    Evaluation Scores -> Average: 237083.00, Std Dev: 42758.01, Worst (min): 166786.00, Best (max): 279099.00
+    Runtimes (s)      -> Average: 0.184, Std Dev: 0.016
+
+Parameters: Population Size: 50, Generations: 500, Mutation Rate: 0.005, Elitism Percentage: 10
+    Evaluation Scores -> Average: 256874.40, Std Dev: 13722.78, Worst (min): 238924.00, Best (max): 270537.00
+    Runtimes (s)      -> Average: 0.203, Std Dev: 0.013
+
+Parameters: Population Size: 50, Generations: 500, Mutation Rate: 0.01, Elitism Percentage: 1
+    Evaluation Scores -> Average: 237082.20, Std Dev: 10001.67, Worst (min): 217223.00, Best (max): 249414.00
+    Runtimes (s)      -> Average: 0.197, Std Dev: 0.016
+
+Parameters: Population Size: 50, Generations: 500, Mutation Rate: 0.01, Elitism Percentage: 5
+    Evaluation Scores -> Average: 243509.50, Std Dev: 16131.34, Worst (min): 217639.00, Best (max): 275376.00
+    Runtimes (s)      -> Average: 0.191, Std Dev: 0.011
+
+Parameters: Population Size: 50, Generations: 500, Mutation Rate: 0.01, Elitism Percentage: 10
+    Evaluation Scores -> Average: 243618.40, Std Dev: 26841.45, Worst (min): 204009.00, Best (max): 280432.00
+    Runtimes (s)      -> Average: 0.186, Std Dev: 0.008
+
+Parameters: Population Size: 50, Generations: 500, Mutation Rate: 0.05, Elitism Percentage: 1
+    Evaluation Scores -> Average: 243569.50, Std Dev: 17056.74, Worst (min): 206205.00, Best (max): 263813.00
+    Runtimes (s)      -> Average: 0.197, Std Dev: 0.014
+
+Parameters: Population Size: 50, Generations: 500, Mutation Rate: 0.05, Elitism Percentage: 5
+    Evaluation Scores -> Average: 239636.60, Std Dev: 22471.57, Worst (min): 192197.00, Best (max): 270831.00
+    Runtimes (s)      -> Average: 0.186, Std Dev: 0.015
+
+Parameters: Population Size: 50, Generations: 500, Mutation Rate: 0.05, Elitism Percentage: 10
+    Evaluation Scores -> Average: 245201.20, Std Dev: 13557.11, Worst (min): 223041.00, Best (max): 268332.00
+    Runtimes (s)      -> Average: 0.188, Std Dev: 0.012
+
+Parameters: Population Size: 50, Generations: 500, Mutation Rate: 0.1, Elitism Percentage: 1
+    Evaluation Scores -> Average: 229989.20, Std Dev: 22051.90, Worst (min): 205634.00, Best (max): 255684.00
+    Runtimes (s)      -> Average: 0.190, Std Dev: 0.008
+
+Parameters: Population Size: 50, Generations: 500, Mutation Rate: 0.1, Elitism Percentage: 5
+    Evaluation Scores -> Average: 240426.00, Std Dev: 26006.45, Worst (min): 209206.00, Best (max): 281169.00
+    Runtimes (s)      -> Average: 0.189, Std Dev: 0.010
+
+Parameters: Population Size: 50, Generations: 500, Mutation Rate: 0.1, Elitism Percentage: 10
+    Evaluation Scores -> Average: 233301.60, Std Dev: 35447.31, Worst (min): 196368.00, Best (max): 284939.00
+    Runtimes (s)      -> Average: 0.182, Std Dev: 0.013
+
+Parameters: Population Size: 50, Generations: 1000, Mutation Rate: 0.01, Elitism Percentage: 1
+    Evaluation Scores -> Average: 238616.40, Std Dev: 32664.57, Worst (min): 198708.00, Best (max): 284054.00
+    Runtimes (s)      -> Average: 0.325, Std Dev: 0.024
+
+Parameters: Population Size: 50, Generations: 1000, Mutation Rate: 0.01, Elitism Percentage: 5
+    Evaluation Scores -> Average: 245679.80, Std Dev: 30517.51, Worst (min): 215085.00, Best (max): 296703.00
+    Runtimes (s)      -> Average: 0.331, Std Dev: 0.018
+
+Parameters: Population Size: 50, Generations: 1000, Mutation Rate: 0.01, Elitism Percentage: 10
+    Evaluation Scores -> Average: 249432.00, Std Dev: 20179.59, Worst (min): 229679.00, Best (max): 276582.00
+    Runtimes (s)      -> Average: 0.348, Std Dev: 0.009
+
+Parameters: Population Size: 50, Generations: 1000, Mutation Rate: 0.05, Elitism Percentage: 1
+    Evaluation Scores -> Average: 231403.80, Std Dev: 28669.94, Worst (min): 194486.00, Best (max): 272432.00
+    Runtimes (s)      -> Average: 0.339, Std Dev: 0.014
+
+Parameters: Population Size: 50, Generations: 1000, Mutation Rate: 0.05, Elitism Percentage: 5
+    Evaluation Scores -> Average: 239643.00, Std Dev: 30096.45, Worst (min): 216600.00, Best (max): 290395.00
+    Runtimes (s)      -> Average: 0.372, Std Dev: 0.035
+
+Parameters: Population Size: 50, Generations: 1000, Mutation Rate: 0.05, Elitism Percentage: 10
+    Evaluation Scores -> Average: 260159.60, Std Dev: 27962.44, Worst (min): 236639.00, Best (max): 297399.00
+    Runtimes (s)      -> Average: 0.390, Std Dev: 0.010
+
+Parameters: Population Size: 50, Generations: 1000, Mutation Rate: 0.1, Elitism Percentage: 1
+    Evaluation Scores -> Average: 235871.20, Std Dev: 20922.61, Worst (min): 221209.00, Best (max): 272468.00
+    Runtimes (s)      -> Average: 0.401, Std Dev: 0.014
+
+Parameters: Population Size: 50, Generations: 1000, Mutation Rate: 0.1, Elitism Percentage: 5
+    Evaluation Scores -> Average: 234900.00, Std Dev: 39487.52, Worst (min): 183676.00, Best (max): 287473.00
+    Runtimes (s)      -> Average: 0.407, Std Dev: 0.021
+
+Parameters: Population Size: 50, Generations: 1000, Mutation Rate: 0.1, Elitism Percentage: 10
+    Evaluation Scores -> Average: 240124.80, Std Dev: 24405.72, Worst (min): 204484.00, Best (max): 270395.00
+    Runtimes (s)      -> Average: 0.398, Std Dev: 0.010
+
+Parameters: Population Size: 50, Generations: 2000, Mutation Rate: 0.005, Elitism Percentage: 1
+    Evaluation Scores -> Average: 247552.20, Std Dev: 15456.61, Worst (min): 235245.00, Best (max): 267206.00
+    Runtimes (s)      -> Average: 0.649, Std Dev: 0.023
+
+Parameters: Population Size: 50, Generations: 2000, Mutation Rate: 0.005, Elitism Percentage: 5
+    Evaluation Scores -> Average: 245894.80, Std Dev: 8624.89, Worst (min): 237697.00, Best (max): 256550.00
+    Runtimes (s)      -> Average: 0.637, Std Dev: 0.019
+
+Parameters: Population Size: 50, Generations: 2000, Mutation Rate: 0.005, Elitism Percentage: 10
+    Evaluation Scores -> Average: 248225.00, Std Dev: 21364.88, Worst (min): 217258.00, Best (max): 272968.00
+    Runtimes (s)      -> Average: 0.633, Std Dev: 0.016
+
+Parameters: Population Size: 50, Generations: 2000, Mutation Rate: 0.01, Elitism Percentage: 1
+    Evaluation Scores -> Average: 237934.60, Std Dev: 20982.64, Worst (min): 214209.00, Best (max): 268178.00
+    Runtimes (s)      -> Average: 0.677, Std Dev: 0.027
+
+Parameters: Population Size: 50, Generations: 2000, Mutation Rate: 0.01, Elitism Percentage: 5
+    Evaluation Scores -> Average: 231800.80, Std Dev: 25679.12, Worst (min): 206626.00, Best (max): 269845.00
+    Runtimes (s)      -> Average: 0.651, Std Dev: 0.056
+
+Parameters: Population Size: 50, Generations: 2000, Mutation Rate: 0.01, Elitism Percentage: 10
+    Evaluation Scores -> Average: 242134.80, Std Dev: 24006.54, Worst (min): 212538.00, Best (max): 273497.00
+    Runtimes (s)      -> Average: 0.638, Std Dev: 0.037
+
+Parameters: Population Size: 50, Generations: 2000, Mutation Rate: 0.05, Elitism Percentage: 1
+    Evaluation Scores -> Average: 251149.20, Std Dev: 24697.10, Worst (min): 225883.00, Best (max): 286661.00
+    Runtimes (s)      -> Average: 0.647, Std Dev: 0.021
+
+Parameters: Population Size: 50, Generations: 2000, Mutation Rate: 0.05, Elitism Percentage: 5
+    Evaluation Scores -> Average: 265249.20, Std Dev: 14266.58, Worst (min): 240485.00, Best (max): 274244.00
+    Runtimes (s)      -> Average: 0.659, Std Dev: 0.005
+
+Parameters: Population Size: 50, Generations: 2000, Mutation Rate: 0.05, Elitism Percentage: 10
+    Evaluation Scores -> Average: 257410.60, Std Dev: 43948.56, Worst (min): 217678.00, Best (max): 323010.00
+    Runtimes (s)      -> Average: 0.641, Std Dev: 0.016
+
+Parameters: Population Size: 50, Generations: 5000, Mutation Rate: 0.005, Elitism Percentage: 1
+    Evaluation Scores -> Average: 240778.80, Std Dev: 26745.66, Worst (min): 210634.00, Best (max): 274700.00
+    Runtimes (s)      -> Average: 1.558, Std Dev: 0.068
+
+Parameters: Population Size: 50, Generations: 5000, Mutation Rate: 0.005, Elitism Percentage: 5
+    Evaluation Scores -> Average: 232076.20, Std Dev: 30648.20, Worst (min): 203004.00, Best (max): 275246.00
+    Runtimes (s)      -> Average: 1.558, Std Dev: 0.071
+
+Parameters: Population Size: 50, Generations: 5000, Mutation Rate: 0.005, Elitism Percentage: 10
+    Evaluation Scores -> Average: 267826.00, Std Dev: 21025.40, Worst (min): 247357.00, Best (max): 291187.00
+    Runtimes (s)      -> Average: 1.601, Std Dev: 0.133
+
+Parameters: Population Size: 50, Generations: 5000, Mutation Rate: 0.01, Elitism Percentage: 1
+    Evaluation Scores -> Average: 255168.00, Std Dev: 14892.61, Worst (min): 229905.00, Best (max): 266162.00
+    Runtimes (s)      -> Average: 1.880, Std Dev: 0.095
+
+Parameters: Population Size: 50, Generations: 5000, Mutation Rate: 0.01, Elitism Percentage: 5
+    Evaluation Scores -> Average: 243588.40, Std Dev: 11628.53, Worst (min): 226288.00, Best (max): 257952.00
+    Runtimes (s)      -> Average: 1.805, Std Dev: 0.045
+
+Parameters: Population Size: 50, Generations: 5000, Mutation Rate: 0.01, Elitism Percentage: 10
+    Evaluation Scores -> Average: 247699.60, Std Dev: 17849.39, Worst (min): 226796.00, Best (max): 275557.00
+    Runtimes (s)      -> Average: 1.776, Std Dev: 0.054
+
+Parameters: Population Size: 50, Generations: 5000, Mutation Rate: 0.05, Elitism Percentage: 1
+    Evaluation Scores -> Average: 255753.60, Std Dev: 14632.06, Worst (min): 239311.00, Best (max): 268264.00
+    Runtimes (s)      -> Average: 1.825, Std Dev: 0.027
+
+Parameters: Population Size: 50, Generations: 5000, Mutation Rate: 0.05, Elitism Percentage: 5
+    Evaluation Scores -> Average: 233699.00, Std Dev: 5602.49, Worst (min): 226572.00, Best (max): 241080.00
+    Runtimes (s)      -> Average: 1.821, Std Dev: 0.154
+
+Parameters: Population Size: 50, Generations: 5000, Mutation Rate: 0.05, Elitism Percentage: 10
+    Evaluation Scores -> Average: 245757.60, Std Dev: 26611.83, Worst (min): 215822.00, Best (max): 278816.00
+    Runtimes (s)      -> Average: 1.912, Std Dev: 0.177
+
+Parameters: Population Size: 100, Generations: 100, Mutation Rate: 0.01, Elitism Percentage: 1
+    Evaluation Scores -> Average: 281093.80, Std Dev: 17073.43, Worst (min): 259620.00, Best (max): 304691.00
+    Runtimes (s)      -> Average: 0.161, Std Dev: 0.025
+
+Parameters: Population Size: 100, Generations: 100, Mutation Rate: 0.01, Elitism Percentage: 5
+    Evaluation Scores -> Average: 264185.40, Std Dev: 13459.09, Worst (min): 252150.00, Best (max): 283162.00
+    Runtimes (s)      -> Average: 0.179, Std Dev: 0.017
+
+Parameters: Population Size: 100, Generations: 100, Mutation Rate: 0.01, Elitism Percentage: 10
+    Evaluation Scores -> Average: 294781.00, Std Dev: 20321.84, Worst (min): 278269.00, Best (max): 321901.00
+    Runtimes (s)      -> Average: 0.162, Std Dev: 0.006
+
+Parameters: Population Size: 100, Generations: 100, Mutation Rate: 0.05, Elitism Percentage: 1
+    Evaluation Scores -> Average: 272468.80, Std Dev: 22951.25, Worst (min): 240996.00, Best (max): 299457.00
+    Runtimes (s)      -> Average: 0.172, Std Dev: 0.017
+
+Parameters: Population Size: 100, Generations: 100, Mutation Rate: 0.05, Elitism Percentage: 5
+    Evaluation Scores -> Average: 275443.20, Std Dev: 17499.01, Worst (min): 245455.00, Best (max): 290432.00
+    Runtimes (s)      -> Average: 0.171, Std Dev: 0.018
+
+Parameters: Population Size: 100, Generations: 100, Mutation Rate: 0.05, Elitism Percentage: 10
+    Evaluation Scores -> Average: 273712.80, Std Dev: 26075.61, Worst (min): 237955.00, Best (max): 308541.00
+    Runtimes (s)      -> Average: 0.172, Std Dev: 0.025
+
+Parameters: Population Size: 100, Generations: 100, Mutation Rate: 0.1, Elitism Percentage: 1
+    Evaluation Scores -> Average: 268946.20, Std Dev: 31948.51, Worst (min): 225969.00, Best (max): 300927.00
+    Runtimes (s)      -> Average: 0.163, Std Dev: 0.018
+
+Parameters: Population Size: 100, Generations: 100, Mutation Rate: 0.1, Elitism Percentage: 5
+    Evaluation Scores -> Average: 285143.40, Std Dev: 18791.33, Worst (min): 268161.00, Best (max): 305459.00
+    Runtimes (s)      -> Average: 0.167, Std Dev: 0.022
+
+Parameters: Population Size: 100, Generations: 100, Mutation Rate: 0.1, Elitism Percentage: 10
+    Evaluation Scores -> Average: 267411.20, Std Dev: 29570.96, Worst (min): 218255.00, Best (max): 292307.00
+    Runtimes (s)      -> Average: 0.157, Std Dev: 0.021
+
+Parameters: Population Size: 100, Generations: 500, Mutation Rate: 0.005, Elitism Percentage: 1
+    Evaluation Scores -> Average: 289358.20, Std Dev: 9504.56, Worst (min): 279551.00, Best (max): 303657.00
+    Runtimes (s)      -> Average: 0.489, Std Dev: 0.026
+
+Parameters: Population Size: 100, Generations: 500, Mutation Rate: 0.005, Elitism Percentage: 5
+    Evaluation Scores -> Average: 270047.20, Std Dev: 17319.52, Worst (min): 246766.00, Best (max): 288600.00
+    Runtimes (s)      -> Average: 0.484, Std Dev: 0.046
+
+Parameters: Population Size: 100, Generations: 500, Mutation Rate: 0.005, Elitism Percentage: 10
+    Evaluation Scores -> Average: 275086.80, Std Dev: 14653.33, Worst (min): 263405.00, Best (max): 300616.00
+    Runtimes (s)      -> Average: 0.459, Std Dev: 0.029
+
+Parameters: Population Size: 100, Generations: 500, Mutation Rate: 0.01, Elitism Percentage: 1
+    Evaluation Scores -> Average: 290829.50, Std Dev: 20821.42, Worst (min): 257462.00, Best (max): 316566.00
+    Runtimes (s)      -> Average: 0.493, Std Dev: 0.026
+
+Parameters: Population Size: 100, Generations: 500, Mutation Rate: 0.01, Elitism Percentage: 5
+    Evaluation Scores -> Average: 278566.50, Std Dev: 21535.75, Worst (min): 239352.00, Best (max): 306430.00
+    Runtimes (s)      -> Average: 0.473, Std Dev: 0.020
+
+Parameters: Population Size: 100, Generations: 500, Mutation Rate: 0.01, Elitism Percentage: 10
+    Evaluation Scores -> Average: 273941.70, Std Dev: 14020.50, Worst (min): 248985.00, Best (max): 294693.00
+    Runtimes (s)      -> Average: 0.482, Std Dev: 0.030
+
+Parameters: Population Size: 100, Generations: 500, Mutation Rate: 0.05, Elitism Percentage: 1
+    Evaluation Scores -> Average: 285971.20, Std Dev: 15913.68, Worst (min): 263381.00, Best (max): 303245.00
+    Runtimes (s)      -> Average: 0.490, Std Dev: 0.021
+
+Parameters: Population Size: 100, Generations: 500, Mutation Rate: 0.05, Elitism Percentage: 5
+    Evaluation Scores -> Average: 274423.80, Std Dev: 17707.38, Worst (min): 242867.00, Best (max): 297533.00
+    Runtimes (s)      -> Average: 0.465, Std Dev: 0.028
+
+Parameters: Population Size: 100, Generations: 500, Mutation Rate: 0.05, Elitism Percentage: 10
+    Evaluation Scores -> Average: 276389.80, Std Dev: 22166.26, Worst (min): 241187.00, Best (max): 303827.00
+    Runtimes (s)      -> Average: 0.471, Std Dev: 0.038
+
+Parameters: Population Size: 100, Generations: 500, Mutation Rate: 0.1, Elitism Percentage: 1
+    Evaluation Scores -> Average: 268681.40, Std Dev: 26760.73, Worst (min): 226855.00, Best (max): 296518.00
+    Runtimes (s)      -> Average: 0.491, Std Dev: 0.031
+
+Parameters: Population Size: 100, Generations: 500, Mutation Rate: 0.1, Elitism Percentage: 5
+    Evaluation Scores -> Average: 280212.80, Std Dev: 20058.32, Worst (min): 249057.00, Best (max): 299600.00
+    Runtimes (s)      -> Average: 0.453, Std Dev: 0.032
+
+Parameters: Population Size: 100, Generations: 500, Mutation Rate: 0.1, Elitism Percentage: 10
+    Evaluation Scores -> Average: 260566.20, Std Dev: 21383.65, Worst (min): 243302.00, Best (max): 295989.00
+    Runtimes (s)      -> Average: 0.479, Std Dev: 0.027
+
+Parameters: Population Size: 100, Generations: 1000, Mutation Rate: 0.01, Elitism Percentage: 1
+    Evaluation Scores -> Average: 274511.40, Std Dev: 30953.21, Worst (min): 246079.00, Best (max): 324758.00
+    Runtimes (s)      -> Average: 1.098, Std Dev: 0.131
+
+Parameters: Population Size: 100, Generations: 1000, Mutation Rate: 0.01, Elitism Percentage: 5
+    Evaluation Scores -> Average: 278673.40, Std Dev: 27863.10, Worst (min): 236322.00, Best (max): 306415.00
+    Runtimes (s)      -> Average: 1.169, Std Dev: 0.288
+
+Parameters: Population Size: 100, Generations: 1000, Mutation Rate: 0.01, Elitism Percentage: 10
+    Evaluation Scores -> Average: 276233.60, Std Dev: 9413.49, Worst (min): 267927.00, Best (max): 288052.00
+    Runtimes (s)      -> Average: 1.091, Std Dev: 0.198
+
+Parameters: Population Size: 100, Generations: 1000, Mutation Rate: 0.05, Elitism Percentage: 1
+    Evaluation Scores -> Average: 278484.00, Std Dev: 19548.78, Worst (min): 248861.00, Best (max): 302478.00
+    Runtimes (s)      -> Average: 0.890, Std Dev: 0.070
+
+Parameters: Population Size: 100, Generations: 1000, Mutation Rate: 0.05, Elitism Percentage: 5
+    Evaluation Scores -> Average: 285726.20, Std Dev: 11476.19, Worst (min): 277235.00, Best (max): 305271.00
+    Runtimes (s)      -> Average: 1.012, Std Dev: 0.125
+
+Parameters: Population Size: 100, Generations: 1000, Mutation Rate: 0.05, Elitism Percentage: 10
+    Evaluation Scores -> Average: 279214.20, Std Dev: 17828.62, Worst (min): 257144.00, Best (max): 300583.00
+    Runtimes (s)      -> Average: 0.858, Std Dev: 0.082
+
+Parameters: Population Size: 100, Generations: 1000, Mutation Rate: 0.1, Elitism Percentage: 1
+    Evaluation Scores -> Average: 278742.40, Std Dev: 11025.65, Worst (min): 269616.00, Best (max): 295890.00
+    Runtimes (s)      -> Average: 0.859, Std Dev: 0.058
+
+Parameters: Population Size: 100, Generations: 1000, Mutation Rate: 0.1, Elitism Percentage: 5
+    Evaluation Scores -> Average: 239367.00, Std Dev: 45632.12, Worst (min): 175368.00, Best (max): 281016.00
+    Runtimes (s)      -> Average: 0.778, Std Dev: 0.030
+
+Parameters: Population Size: 100, Generations: 1000, Mutation Rate: 0.1, Elitism Percentage: 10
+    Evaluation Scores -> Average: 287383.00, Std Dev: 20723.72, Worst (min): 266564.00, Best (max): 321415.00
+    Runtimes (s)      -> Average: 0.847, Std Dev: 0.030
+
+Parameters: Population Size: 100, Generations: 2000, Mutation Rate: 0.005, Elitism Percentage: 1
+    Evaluation Scores -> Average: 280399.60, Std Dev: 10789.90, Worst (min): 265269.00, Best (max): 294416.00
+    Runtimes (s)      -> Average: 1.628, Std Dev: 0.067
+
+Parameters: Population Size: 100, Generations: 2000, Mutation Rate: 0.005, Elitism Percentage: 5
+    Evaluation Scores -> Average: 289473.60, Std Dev: 11835.04, Worst (min): 272419.00, Best (max): 303629.00
+    Runtimes (s)      -> Average: 1.585, Std Dev: 0.038
+
+Parameters: Population Size: 100, Generations: 2000, Mutation Rate: 0.005, Elitism Percentage: 10
+    Evaluation Scores -> Average: 285812.60, Std Dev: 7740.86, Worst (min): 276283.00, Best (max): 293065.00
+    Runtimes (s)      -> Average: 1.537, Std Dev: 0.054
+
+Parameters: Population Size: 100, Generations: 2000, Mutation Rate: 0.01, Elitism Percentage: 1
+    Evaluation Scores -> Average: 275550.40, Std Dev: 18592.77, Worst (min): 260896.00, Best (max): 307330.00
+    Runtimes (s)      -> Average: 1.581, Std Dev: 0.034
+
+Parameters: Population Size: 100, Generations: 2000, Mutation Rate: 0.01, Elitism Percentage: 5
+    Evaluation Scores -> Average: 273213.80, Std Dev: 13439.76, Worst (min): 254177.00, Best (max): 284961.00
+    Runtimes (s)      -> Average: 1.569, Std Dev: 0.066
+
+Parameters: Population Size: 100, Generations: 2000, Mutation Rate: 0.01, Elitism Percentage: 10
+    Evaluation Scores -> Average: 274297.80, Std Dev: 19992.35, Worst (min): 259270.00, Best (max): 305257.00
+    Runtimes (s)      -> Average: 1.545, Std Dev: 0.059
+
+Parameters: Population Size: 100, Generations: 2000, Mutation Rate: 0.05, Elitism Percentage: 1
+    Evaluation Scores -> Average: 272512.60, Std Dev: 28426.15, Worst (min): 224159.00, Best (max): 293064.00
+    Runtimes (s)      -> Average: 1.817, Std Dev: 0.371
+
+Parameters: Population Size: 100, Generations: 2000, Mutation Rate: 0.05, Elitism Percentage: 5
+    Evaluation Scores -> Average: 279765.20, Std Dev: 24212.75, Worst (min): 255389.00, Best (max): 308073.00
+    Runtimes (s)      -> Average: 17.716, Std Dev: 36.634
+
+Parameters: Population Size: 100, Generations: 2000, Mutation Rate: 0.05, Elitism Percentage: 10
+    Evaluation Scores -> Average: 280452.40, Std Dev: 11826.87, Worst (min): 273005.00, Best (max): 300769.00
+    Runtimes (s)      -> Average: 1.412, Std Dev: 0.094
+
+Parameters: Population Size: 100, Generations: 5000, Mutation Rate: 0.005, Elitism Percentage: 1
+    Evaluation Scores -> Average: 275199.00, Std Dev: 11717.07, Worst (min): 257069.00, Best (max): 286053.00
+    Runtimes (s)      -> Average: 3.160, Std Dev: 0.060
+
+Parameters: Population Size: 100, Generations: 5000, Mutation Rate: 0.005, Elitism Percentage: 5
+    Evaluation Scores -> Average: 278504.80, Std Dev: 20767.13, Worst (min): 254487.00, Best (max): 310376.00
+    Runtimes (s)      -> Average: 3.496, Std Dev: 0.423
+
+Parameters: Population Size: 100, Generations: 5000, Mutation Rate: 0.005, Elitism Percentage: 10
+    Evaluation Scores -> Average: 280629.00, Std Dev: 15245.52, Worst (min): 267834.00, Best (max): 305997.00
+    Runtimes (s)      -> Average: 3.969, Std Dev: 0.200
+
+Parameters: Population Size: 100, Generations: 5000, Mutation Rate: 0.01, Elitism Percentage: 1
+    Evaluation Scores -> Average: 274291.20, Std Dev: 12950.84, Worst (min): 256811.00, Best (max): 291860.00
+    Runtimes (s)      -> Average: 3.701, Std Dev: 0.098
+
+Parameters: Population Size: 100, Generations: 5000, Mutation Rate: 0.01, Elitism Percentage: 5
+    Evaluation Scores -> Average: 272434.40, Std Dev: 18151.05, Worst (min): 247273.00, Best (max): 291680.00
+    Runtimes (s)      -> Average: 3.789, Std Dev: 0.043
+
+Parameters: Population Size: 100, Generations: 5000, Mutation Rate: 0.01, Elitism Percentage: 10
+    Evaluation Scores -> Average: 271884.80, Std Dev: 26826.07, Worst (min): 244413.00, Best (max): 313988.00
+    Runtimes (s)      -> Average: 3.820, Std Dev: 0.137
+
+Parameters: Population Size: 100, Generations: 5000, Mutation Rate: 0.05, Elitism Percentage: 1
+    Evaluation Scores -> Average: 263419.40, Std Dev: 10374.21, Worst (min): 248474.00, Best (max): 275118.00
+    Runtimes (s)      -> Average: 3.841, Std Dev: 0.163
+
+Parameters: Population Size: 100, Generations: 5000, Mutation Rate: 0.05, Elitism Percentage: 5
+    Evaluation Scores -> Average: 291901.40, Std Dev: 20899.33, Worst (min): 264437.00, Best (max): 318756.00
+    Runtimes (s)      -> Average: 3.854, Std Dev: 0.105
+
+Parameters: Population Size: 100, Generations: 5000, Mutation Rate: 0.05, Elitism Percentage: 10
+    Evaluation Scores -> Average: 276636.00, Std Dev: 10158.71, Worst (min): 264857.00, Best (max): 290728.00
+    Runtimes (s)      -> Average: 3.848, Std Dev: 0.087
+
+Parameters: Population Size: 150, Generations: 100, Mutation Rate: 0.01, Elitism Percentage: 1
+    Evaluation Scores -> Average: 289191.40, Std Dev: 22510.66, Worst (min): 264272.00, Best (max): 310509.00
+    Runtimes (s)      -> Average: 0.253, Std Dev: 0.019
+
+Parameters: Population Size: 150, Generations: 100, Mutation Rate: 0.01, Elitism Percentage: 5
+    Evaluation Scores -> Average: 304327.00, Std Dev: 7878.00, Worst (min): 295169.00, Best (max): 315095.00
+    Runtimes (s)      -> Average: 0.251, Std Dev: 0.026
+
+Parameters: Population Size: 150, Generations: 100, Mutation Rate: 0.01, Elitism Percentage: 10
+    Evaluation Scores -> Average: 280842.00, Std Dev: 19651.95, Worst (min): 262800.00, Best (max): 303002.00
+    Runtimes (s)      -> Average: 0.241, Std Dev: 0.026
+
+Parameters: Population Size: 150, Generations: 100, Mutation Rate: 0.05, Elitism Percentage: 1
+    Evaluation Scores -> Average: 284506.60, Std Dev: 10616.16, Worst (min): 269565.00, Best (max): 299349.00
+    Runtimes (s)      -> Average: 0.249, Std Dev: 0.028
+
+Parameters: Population Size: 150, Generations: 100, Mutation Rate: 0.05, Elitism Percentage: 5
+    Evaluation Scores -> Average: 294019.00, Std Dev: 30193.85, Worst (min): 243010.00, Best (max): 317431.00
+    Runtimes (s)      -> Average: 0.242, Std Dev: 0.029
+
+Parameters: Population Size: 150, Generations: 100, Mutation Rate: 0.05, Elitism Percentage: 10
+    Evaluation Scores -> Average: 288817.60, Std Dev: 6433.76, Worst (min): 282999.00, Best (max): 299560.00
+    Runtimes (s)      -> Average: 0.248, Std Dev: 0.035
+
+Parameters: Population Size: 150, Generations: 100, Mutation Rate: 0.1, Elitism Percentage: 1
+    Evaluation Scores -> Average: 271005.60, Std Dev: 14886.13, Worst (min): 260751.00, Best (max): 297232.00
+    Runtimes (s)      -> Average: 0.252, Std Dev: 0.026
+
+Parameters: Population Size: 150, Generations: 100, Mutation Rate: 0.1, Elitism Percentage: 5
+    Evaluation Scores -> Average: 278926.00, Std Dev: 16522.18, Worst (min): 256211.00, Best (max): 302476.00
+    Runtimes (s)      -> Average: 0.272, Std Dev: 0.035
+
+Parameters: Population Size: 150, Generations: 100, Mutation Rate: 0.1, Elitism Percentage: 10
+    Evaluation Scores -> Average: 291743.20, Std Dev: 19876.39, Worst (min): 265853.00, Best (max): 320980.00
+    Runtimes (s)      -> Average: 0.252, Std Dev: 0.019
+
+Parameters: Population Size: 150, Generations: 500, Mutation Rate: 0.005, Elitism Percentage: 1
+    Evaluation Scores -> Average: 300091.00, Std Dev: 28799.26, Worst (min): 259871.00, Best (max): 334449.00
+    Runtimes (s)      -> Average: 0.835, Std Dev: 0.069
+
+Parameters: Population Size: 150, Generations: 500, Mutation Rate: 0.005, Elitism Percentage: 5
+    Evaluation Scores -> Average: 292318.20, Std Dev: 16556.50, Worst (min): 277914.00, Best (max): 312674.00
+    Runtimes (s)      -> Average: 0.746, Std Dev: 0.032
+
+Parameters: Population Size: 150, Generations: 500, Mutation Rate: 0.005, Elitism Percentage: 10
+    Evaluation Scores -> Average: 295917.00, Std Dev: 6770.63, Worst (min): 289476.00, Best (max): 305066.00
+    Runtimes (s)      -> Average: 0.758, Std Dev: 0.047
+
+Parameters: Population Size: 150, Generations: 500, Mutation Rate: 0.01, Elitism Percentage: 1
+    Evaluation Scores -> Average: 301457.90, Std Dev: 11178.57, Worst (min): 281097.00, Best (max): 321934.00
+    Runtimes (s)      -> Average: 0.789, Std Dev: 0.042
+
+Parameters: Population Size: 150, Generations: 500, Mutation Rate: 0.01, Elitism Percentage: 5
+    Evaluation Scores -> Average: 291808.60, Std Dev: 12015.45, Worst (min): 270752.00, Best (max): 311401.00
+    Runtimes (s)      -> Average: 0.762, Std Dev: 0.018
+
+Parameters: Population Size: 150, Generations: 500, Mutation Rate: 0.01, Elitism Percentage: 10
+    Evaluation Scores -> Average: 294137.20, Std Dev: 20395.59, Worst (min): 269755.00, Best (max): 340731.00
+    Runtimes (s)      -> Average: 0.765, Std Dev: 0.026
+
+Parameters: Population Size: 150, Generations: 500, Mutation Rate: 0.05, Elitism Percentage: 1
+    Evaluation Scores -> Average: 296014.00, Std Dev: 24757.15, Worst (min): 258766.00, Best (max): 345087.00
+    Runtimes (s)      -> Average: 0.788, Std Dev: 0.066
+
+Parameters: Population Size: 150, Generations: 500, Mutation Rate: 0.05, Elitism Percentage: 5
+    Evaluation Scores -> Average: 295318.30, Std Dev: 19086.44, Worst (min): 262096.00, Best (max): 334769.00
+    Runtimes (s)      -> Average: 0.763, Std Dev: 0.037
+
+Parameters: Population Size: 150, Generations: 500, Mutation Rate: 0.05, Elitism Percentage: 10
+    Evaluation Scores -> Average: 292041.00, Std Dev: 27315.14, Worst (min): 236686.00, Best (max): 330631.00
+    Runtimes (s)      -> Average: 0.757, Std Dev: 0.050
+
+Parameters: Population Size: 150, Generations: 500, Mutation Rate: 0.1, Elitism Percentage: 1
+    Evaluation Scores -> Average: 256485.60, Std Dev: 38192.54, Worst (min): 192829.00, Best (max): 285000.00
+    Runtimes (s)      -> Average: 0.754, Std Dev: 0.069
+
+Parameters: Population Size: 150, Generations: 500, Mutation Rate: 0.1, Elitism Percentage: 5
+    Evaluation Scores -> Average: 298500.20, Std Dev: 54322.35, Worst (min): 221873.00, Best (max): 366153.00
+    Runtimes (s)      -> Average: 0.793, Std Dev: 0.075
+
+Parameters: Population Size: 150, Generations: 500, Mutation Rate: 0.1, Elitism Percentage: 10
+    Evaluation Scores -> Average: 288828.20, Std Dev: 16152.48, Worst (min): 266078.00, Best (max): 306241.00
+    Runtimes (s)      -> Average: 0.734, Std Dev: 0.053
+
+Parameters: Population Size: 150, Generations: 1000, Mutation Rate: 0.01, Elitism Percentage: 1
+    Evaluation Scores -> Average: 301956.00, Std Dev: 14556.91, Worst (min): 286012.00, Best (max): 324940.00
+    Runtimes (s)      -> Average: 1.399, Std Dev: 0.056
+
+Parameters: Population Size: 150, Generations: 1000, Mutation Rate: 0.01, Elitism Percentage: 5
+    Evaluation Scores -> Average: 285216.00, Std Dev: 12176.23, Worst (min): 275020.00, Best (max): 304019.00
+    Runtimes (s)      -> Average: 1.335, Std Dev: 0.027
+
+Parameters: Population Size: 150, Generations: 1000, Mutation Rate: 0.01, Elitism Percentage: 10
+    Evaluation Scores -> Average: 312292.00, Std Dev: 14402.01, Worst (min): 294758.00, Best (max): 334620.00
+    Runtimes (s)      -> Average: 1.319, Std Dev: 0.052
+
+Parameters: Population Size: 150, Generations: 1000, Mutation Rate: 0.05, Elitism Percentage: 1
+    Evaluation Scores -> Average: 277013.40, Std Dev: 23552.68, Worst (min): 250200.00, Best (max): 305090.00
+    Runtimes (s)      -> Average: 1.382, Std Dev: 0.055
+
+Parameters: Population Size: 150, Generations: 1000, Mutation Rate: 0.05, Elitism Percentage: 5
+    Evaluation Scores -> Average: 312818.00, Std Dev: 34947.51, Worst (min): 252488.00, Best (max): 340134.00
+    Runtimes (s)      -> Average: 1.348, Std Dev: 0.107
+
+Parameters: Population Size: 150, Generations: 1000, Mutation Rate: 0.05, Elitism Percentage: 10
+    Evaluation Scores -> Average: 307031.40, Std Dev: 14042.69, Worst (min): 296575.00, Best (max): 331690.00
+    Runtimes (s)      -> Average: 1.958, Std Dev: 1.055
+
+Parameters: Population Size: 150, Generations: 1000, Mutation Rate: 0.1, Elitism Percentage: 1
+    Evaluation Scores -> Average: 249161.60, Std Dev: 44799.07, Worst (min): 197013.00, Best (max): 284123.00
+    Runtimes (s)      -> Average: 17.930, Std Dev: 36.639
+
+Parameters: Population Size: 150, Generations: 1000, Mutation Rate: 0.1, Elitism Percentage: 5
+    Evaluation Scores -> Average: 282116.20, Std Dev: 24416.48, Worst (min): 261896.00, Best (max): 321210.00
+    Runtimes (s)      -> Average: 1.203, Std Dev: 0.077
+
+Parameters: Population Size: 150, Generations: 1000, Mutation Rate: 0.1, Elitism Percentage: 10
+    Evaluation Scores -> Average: 297759.40, Std Dev: 15151.56, Worst (min): 273406.00, Best (max): 311739.00
+    Runtimes (s)      -> Average: 1.163, Std Dev: 0.077
+
+Parameters: Population Size: 150, Generations: 2000, Mutation Rate: 0.005, Elitism Percentage: 1
+    Evaluation Scores -> Average: 310371.00, Std Dev: 11428.88, Worst (min): 295215.00, Best (max): 326810.00
+    Runtimes (s)      -> Average: 2.599, Std Dev: 0.236
+
+Parameters: Population Size: 150, Generations: 2000, Mutation Rate: 0.005, Elitism Percentage: 5
+    Evaluation Scores -> Average: 301324.80, Std Dev: 17542.33, Worst (min): 280664.00, Best (max): 321156.00
+    Runtimes (s)      -> Average: 23.873, Std Dev: 48.325
+
+Parameters: Population Size: 150, Generations: 2000, Mutation Rate: 0.005, Elitism Percentage: 10
+    Evaluation Scores -> Average: 292690.40, Std Dev: 20535.48, Worst (min): 260311.00, Best (max): 316207.00
+    Runtimes (s)      -> Average: 2.043, Std Dev: 0.081
+
+Parameters: Population Size: 150, Generations: 2000, Mutation Rate: 0.01, Elitism Percentage: 1
+    Evaluation Scores -> Average: 279564.40, Std Dev: 9300.92, Worst (min): 266858.00, Best (max): 291599.00
+    Runtimes (s)      -> Average: 2.156, Std Dev: 0.192
+
+Parameters: Population Size: 150, Generations: 2000, Mutation Rate: 0.01, Elitism Percentage: 5
+    Evaluation Scores -> Average: 319404.40, Std Dev: 23677.32, Worst (min): 290996.00, Best (max): 352988.00
+    Runtimes (s)      -> Average: 2.453, Std Dev: 0.066
+
+Parameters: Population Size: 150, Generations: 2000, Mutation Rate: 0.01, Elitism Percentage: 10
+    Evaluation Scores -> Average: 287695.00, Std Dev: 14757.36, Worst (min): 277643.00, Best (max): 313225.00
+    Runtimes (s)      -> Average: 2.410, Std Dev: 0.049
+
+Parameters: Population Size: 150, Generations: 2000, Mutation Rate: 0.05, Elitism Percentage: 1
+    Evaluation Scores -> Average: 290959.20, Std Dev: 7090.59, Worst (min): 284566.00, Best (max): 300384.00
+    Runtimes (s)      -> Average: 2.526, Std Dev: 0.051
+
+Parameters: Population Size: 150, Generations: 2000, Mutation Rate: 0.05, Elitism Percentage: 5
+    Evaluation Scores -> Average: 298636.60, Std Dev: 39585.05, Worst (min): 238333.00, Best (max): 334894.00
+    Runtimes (s)      -> Average: 2.481, Std Dev: 0.051
+
+Parameters: Population Size: 150, Generations: 2000, Mutation Rate: 0.05, Elitism Percentage: 10
+    Evaluation Scores -> Average: 288841.60, Std Dev: 12274.84, Worst (min): 275439.00, Best (max): 304413.00
+    Runtimes (s)      -> Average: 2.454, Std Dev: 0.087
+
+Parameters: Population Size: 150, Generations: 5000, Mutation Rate: 0.005, Elitism Percentage: 1
+    Evaluation Scores -> Average: 303001.60, Std Dev: 18247.90, Worst (min): 282740.00, Best (max): 329321.00
+    Runtimes (s)      -> Average: 5.907, Std Dev: 0.102
+
+Parameters: Population Size: 150, Generations: 5000, Mutation Rate: 0.005, Elitism Percentage: 5
+    Evaluation Scores -> Average: 289771.60, Std Dev: 17912.91, Worst (min): 265144.00, Best (max): 311691.00
+    Runtimes (s)      -> Average: 5.948, Std Dev: 0.219
+
+Parameters: Population Size: 150, Generations: 5000, Mutation Rate: 0.005, Elitism Percentage: 10
+    Evaluation Scores -> Average: 298870.00, Std Dev: 8452.66, Worst (min): 287300.00, Best (max): 307370.00
+    Runtimes (s)      -> Average: 5.966, Std Dev: 0.367
+
+Parameters: Population Size: 150, Generations: 5000, Mutation Rate: 0.01, Elitism Percentage: 1
+    Evaluation Scores -> Average: 310659.40, Std Dev: 12014.30, Worst (min): 299781.00, Best (max): 326189.00
+    Runtimes (s)      -> Average: 67.590, Std Dev: 137.655
+
+Parameters: Population Size: 150, Generations: 5000, Mutation Rate: 0.01, Elitism Percentage: 5
+    Evaluation Scores -> Average: 296883.00, Std Dev: 28091.87, Worst (min): 259118.00, Best (max): 330511.00
+    Runtimes (s)      -> Average: 4.864, Std Dev: 0.082
+
+Parameters: Population Size: 150, Generations: 5000, Mutation Rate: 0.01, Elitism Percentage: 10
+    Evaluation Scores -> Average: 301363.80, Std Dev: 14217.53, Worst (min): 285910.00, Best (max): 316461.00
+    Runtimes (s)      -> Average: 5.326, Std Dev: 0.525
+
+Parameters: Population Size: 150, Generations: 5000, Mutation Rate: 0.05, Elitism Percentage: 1
+    Evaluation Scores -> Average: 294604.60, Std Dev: 32342.99, Worst (min): 248142.00, Best (max): 337146.00
+    Runtimes (s)      -> Average: 5.777, Std Dev: 0.177
+
+Parameters: Population Size: 150, Generations: 5000, Mutation Rate: 0.05, Elitism Percentage: 5
+    Evaluation Scores -> Average: 296717.40, Std Dev: 24886.59, Worst (min): 256742.00, Best (max): 321663.00
+    Runtimes (s)      -> Average: 5.768, Std Dev: 0.182
+
+Parameters: Population Size: 150, Generations: 5000, Mutation Rate: 0.05, Elitism Percentage: 10
+    Evaluation Scores -> Average: 287764.40, Std Dev: 13362.64, Worst (min): 267780.00, Best (max): 302309.00
+    Runtimes (s)      -> Average: 5.866, Std Dev: 0.212
+
+Overall Results Across All Runs
+-------------------------------
+Total Runs: 810
+Overall Evaluation Score -> Average: 271341.53, Std Dev: 30286.49, Worst (min): 166786.00, Best (max): 366153.00
+Overall Runtime (s)      -> Average: 1.931, Std Dev: 12.398

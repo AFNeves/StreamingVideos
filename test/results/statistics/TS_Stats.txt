@@ -1,0 +1,292 @@
+Tabu Search Results Summary
+---------------------------
+
+Parameters: Iterations: 100, Tabu List Size: 5, Number of Neighbors: 5
+    Evaluation Scores -> Average: 254969.40, Std Dev: 51512.93, Worst (min): 220244.00, Best (max): 343361.00
+    Runtimes (s)      -> Average: 0.058, Std Dev: 0.004
+
+Parameters: Iterations: 100, Tabu List Size: 5, Number of Neighbors: 10
+    Evaluation Scores -> Average: 298769.80, Std Dev: 47312.17, Worst (min): 224059.00, Best (max): 340923.00
+    Runtimes (s)      -> Average: 0.120, Std Dev: 0.006
+
+Parameters: Iterations: 100, Tabu List Size: 5, Number of Neighbors: 15
+    Evaluation Scores -> Average: 310385.00, Std Dev: 30576.86, Worst (min): 274668.00, Best (max): 342967.00
+    Runtimes (s)      -> Average: 0.175, Std Dev: 0.005
+
+Parameters: Iterations: 100, Tabu List Size: 10, Number of Neighbors: 5
+    Evaluation Scores -> Average: 237943.40, Std Dev: 43517.92, Worst (min): 181891.00, Best (max): 280803.00
+    Runtimes (s)      -> Average: 0.060, Std Dev: 0.003
+
+Parameters: Iterations: 100, Tabu List Size: 10, Number of Neighbors: 10
+    Evaluation Scores -> Average: 277669.40, Std Dev: 41411.14, Worst (min): 212102.00, Best (max): 313755.00
+    Runtimes (s)      -> Average: 0.122, Std Dev: 0.005
+
+Parameters: Iterations: 100, Tabu List Size: 10, Number of Neighbors: 15
+    Evaluation Scores -> Average: 327034.40, Std Dev: 18810.94, Worst (min): 308400.00, Best (max): 350497.00
+    Runtimes (s)      -> Average: 0.187, Std Dev: 0.004
+
+Parameters: Iterations: 100, Tabu List Size: 15, Number of Neighbors: 5
+    Evaluation Scores -> Average: 252560.00, Std Dev: 32941.68, Worst (min): 208551.00, Best (max): 294909.00
+    Runtimes (s)      -> Average: 0.059, Std Dev: 0.001
+
+Parameters: Iterations: 100, Tabu List Size: 15, Number of Neighbors: 10
+    Evaluation Scores -> Average: 323981.40, Std Dev: 48386.72, Worst (min): 243414.00, Best (max): 362106.00
+    Runtimes (s)      -> Average: 0.117, Std Dev: 0.003
+
+Parameters: Iterations: 100, Tabu List Size: 15, Number of Neighbors: 15
+    Evaluation Scores -> Average: 320962.40, Std Dev: 16269.56, Worst (min): 300015.00, Best (max): 342665.00
+    Runtimes (s)      -> Average: 0.180, Std Dev: 0.004
+
+Parameters: Iterations: 500, Tabu List Size: 15, Number of Neighbors: 10
+    Evaluation Scores -> Average: 396980.60, Std Dev: 12950.03, Worst (min): 374927.00, Best (max): 407785.00
+    Runtimes (s)      -> Average: 0.738, Std Dev: 0.017
+
+Parameters: Iterations: 500, Tabu List Size: 15, Number of Neighbors: 25
+    Evaluation Scores -> Average: 435798.20, Std Dev: 7734.48, Worst (min): 425994.00, Best (max): 447074.00
+    Runtimes (s)      -> Average: 1.818, Std Dev: 0.028
+
+Parameters: Iterations: 500, Tabu List Size: 15, Number of Neighbors: 50
+    Evaluation Scores -> Average: 436672.60, Std Dev: 5795.84, Worst (min): 433494.00, Best (max): 446956.00
+    Runtimes (s)      -> Average: 3.667, Std Dev: 0.055
+
+Parameters: Iterations: 500, Tabu List Size: 30, Number of Neighbors: 10
+    Evaluation Scores -> Average: 415241.80, Std Dev: 17429.67, Worst (min): 393444.00, Best (max): 436170.00
+    Runtimes (s)      -> Average: 0.719, Std Dev: 0.023
+
+Parameters: Iterations: 500, Tabu List Size: 30, Number of Neighbors: 25
+    Evaluation Scores -> Average: 438275.80, Std Dev: 15692.52, Worst (min): 423304.00, Best (max): 460297.00
+    Runtimes (s)      -> Average: 1.803, Std Dev: 0.052
+
+Parameters: Iterations: 500, Tabu List Size: 30, Number of Neighbors: 50
+    Evaluation Scores -> Average: 453410.20, Std Dev: 10671.27, Worst (min): 438825.00, Best (max): 463036.00
+    Runtimes (s)      -> Average: 3.650, Std Dev: 0.070
+
+Parameters: Iterations: 500, Tabu List Size: 50, Number of Neighbors: 10
+    Evaluation Scores -> Average: 415418.80, Std Dev: 4865.98, Worst (min): 410481.00, Best (max): 422969.00
+    Runtimes (s)      -> Average: 0.715, Std Dev: 0.009
+
+Parameters: Iterations: 500, Tabu List Size: 50, Number of Neighbors: 25
+    Evaluation Scores -> Average: 442682.80, Std Dev: 16322.18, Worst (min): 423777.00, Best (max): 462884.00
+    Runtimes (s)      -> Average: 1.799, Std Dev: 0.031
+
+Parameters: Iterations: 500, Tabu List Size: 50, Number of Neighbors: 50
+    Evaluation Scores -> Average: 456193.00, Std Dev: 14051.60, Worst (min): 437336.00, Best (max): 475878.00
+    Runtimes (s)      -> Average: 3.624, Std Dev: 0.028
+
+Parameters: Iterations: 1000, Tabu List Size: 5, Number of Neighbors: 5
+    Evaluation Scores -> Average: 425961.80, Std Dev: 12927.99, Worst (min): 415152.00, Best (max): 447837.00
+    Runtimes (s)      -> Average: 0.739, Std Dev: 0.009
+
+Parameters: Iterations: 1000, Tabu List Size: 5, Number of Neighbors: 10
+    Evaluation Scores -> Average: 436100.20, Std Dev: 15080.25, Worst (min): 425589.00, Best (max): 459197.00
+    Runtimes (s)      -> Average: 1.475, Std Dev: 0.014
+
+Parameters: Iterations: 1000, Tabu List Size: 5, Number of Neighbors: 15
+    Evaluation Scores -> Average: 454408.20, Std Dev: 13788.82, Worst (min): 432939.00, Best (max): 468908.00
+    Runtimes (s)      -> Average: 2.161, Std Dev: 0.021
+
+Parameters: Iterations: 1000, Tabu List Size: 10, Number of Neighbors: 5
+    Evaluation Scores -> Average: 415290.60, Std Dev: 18831.18, Worst (min): 383491.00, Best (max): 429561.00
+    Runtimes (s)      -> Average: 0.736, Std Dev: 0.019
+
+Parameters: Iterations: 1000, Tabu List Size: 10, Number of Neighbors: 10
+    Evaluation Scores -> Average: 440056.80, Std Dev: 18093.61, Worst (min): 420320.00, Best (max): 464884.00
+    Runtimes (s)      -> Average: 1.481, Std Dev: 0.027
+
+Parameters: Iterations: 1000, Tabu List Size: 10, Number of Neighbors: 15
+    Evaluation Scores -> Average: 450598.60, Std Dev: 15672.30, Worst (min): 427001.00, Best (max): 465362.00
+    Runtimes (s)      -> Average: 2.243, Std Dev: 0.053
+
+Parameters: Iterations: 1000, Tabu List Size: 15, Number of Neighbors: 5
+    Evaluation Scores -> Average: 425388.80, Std Dev: 11471.98, Worst (min): 415334.00, Best (max): 444480.00
+    Runtimes (s)      -> Average: 0.761, Std Dev: 0.006
+
+Parameters: Iterations: 1000, Tabu List Size: 15, Number of Neighbors: 10
+    Evaluation Scores -> Average: 429822.40, Std Dev: 16298.82, Worst (min): 406057.00, Best (max): 444056.00
+    Runtimes (s)      -> Average: 1.480, Std Dev: 0.029
+
+Parameters: Iterations: 1000, Tabu List Size: 15, Number of Neighbors: 15
+    Evaluation Scores -> Average: 437866.00, Std Dev: 10482.04, Worst (min): 423950.00, Best (max): 452343.00
+    Runtimes (s)      -> Average: 2.252, Std Dev: 0.016
+
+Parameters: Iterations: 5000, Tabu List Size: 5, Number of Neighbors: 5
+    Evaluation Scores -> Average: 460528.40, Std Dev: 10748.91, Worst (min): 447919.00, Best (max): 470476.00
+    Runtimes (s)      -> Average: 3.938, Std Dev: 0.017
+
+Parameters: Iterations: 5000, Tabu List Size: 5, Number of Neighbors: 10
+    Evaluation Scores -> Average: 463490.60, Std Dev: 14623.32, Worst (min): 444363.00, Best (max): 479760.00
+    Runtimes (s)      -> Average: 7.670, Std Dev: 0.089
+
+Parameters: Iterations: 5000, Tabu List Size: 5, Number of Neighbors: 15
+    Evaluation Scores -> Average: 467433.80, Std Dev: 13368.18, Worst (min): 453012.00, Best (max): 486761.00
+    Runtimes (s)      -> Average: 11.292, Std Dev: 0.097
+
+Parameters: Iterations: 5000, Tabu List Size: 10, Number of Neighbors: 5
+    Evaluation Scores -> Average: 454889.00, Std Dev: 12419.66, Worst (min): 442767.00, Best (max): 470838.00
+    Runtimes (s)      -> Average: 3.931, Std Dev: 0.057
+
+Parameters: Iterations: 5000, Tabu List Size: 10, Number of Neighbors: 10
+    Evaluation Scores -> Average: 461468.80, Std Dev: 7558.42, Worst (min): 454704.00, Best (max): 473403.00
+    Runtimes (s)      -> Average: 7.638, Std Dev: 0.054
+
+Parameters: Iterations: 5000, Tabu List Size: 10, Number of Neighbors: 15
+    Evaluation Scores -> Average: 467776.40, Std Dev: 11225.40, Worst (min): 450056.00, Best (max): 478768.00
+    Runtimes (s)      -> Average: 11.489, Std Dev: 0.130
+
+Parameters: Iterations: 5000, Tabu List Size: 15, Number of Neighbors: 5
+    Evaluation Scores -> Average: 454270.40, Std Dev: 16099.93, Worst (min): 430771.00, Best (max): 472086.00
+    Runtimes (s)      -> Average: 3.939, Std Dev: 0.019
+
+Parameters: Iterations: 5000, Tabu List Size: 15, Number of Neighbors: 10
+    Evaluation Scores -> Average: 456759.30, Std Dev: 7023.53, Worst (min): 445819.00, Best (max): 466694.00
+    Runtimes (s)      -> Average: 7.698, Std Dev: 0.073
+
+Parameters: Iterations: 5000, Tabu List Size: 15, Number of Neighbors: 15
+    Evaluation Scores -> Average: 448097.00, Std Dev: 15959.34, Worst (min): 432030.00, Best (max): 474319.00
+    Runtimes (s)      -> Average: 11.558, Std Dev: 0.126
+
+Parameters: Iterations: 5000, Tabu List Size: 15, Number of Neighbors: 25
+    Evaluation Scores -> Average: 461752.20, Std Dev: 11167.30, Worst (min): 452235.00, Best (max): 479885.00
+    Runtimes (s)      -> Average: 19.064, Std Dev: 0.194
+
+Parameters: Iterations: 5000, Tabu List Size: 15, Number of Neighbors: 50
+    Evaluation Scores -> Average: 470843.80, Std Dev: 10844.04, Worst (min): 461828.00, Best (max): 489171.00
+    Runtimes (s)      -> Average: 38.116, Std Dev: 0.463
+
+Parameters: Iterations: 5000, Tabu List Size: 30, Number of Neighbors: 10
+    Evaluation Scores -> Average: 460333.00, Std Dev: 6300.46, Worst (min): 454921.00, Best (max): 470144.00
+    Runtimes (s)      -> Average: 7.781, Std Dev: 0.091
+
+Parameters: Iterations: 5000, Tabu List Size: 30, Number of Neighbors: 25
+    Evaluation Scores -> Average: 462242.00, Std Dev: 14129.30, Worst (min): 444015.00, Best (max): 474157.00
+    Runtimes (s)      -> Average: 19.250, Std Dev: 0.176
+
+Parameters: Iterations: 5000, Tabu List Size: 30, Number of Neighbors: 50
+    Evaluation Scores -> Average: 471238.60, Std Dev: 6629.52, Worst (min): 460731.00, Best (max): 478712.00
+    Runtimes (s)      -> Average: 38.279, Std Dev: 0.214
+
+Parameters: Iterations: 5000, Tabu List Size: 50, Number of Neighbors: 10
+    Evaluation Scores -> Average: 462494.00, Std Dev: 7953.74, Worst (min): 453955.00, Best (max): 471171.00
+    Runtimes (s)      -> Average: 7.783, Std Dev: 0.107
+
+Parameters: Iterations: 5000, Tabu List Size: 50, Number of Neighbors: 25
+    Evaluation Scores -> Average: 466627.80, Std Dev: 16396.62, Worst (min): 439411.00, Best (max): 483087.00
+    Runtimes (s)      -> Average: 19.375, Std Dev: 0.145
+
+Parameters: Iterations: 5000, Tabu List Size: 50, Number of Neighbors: 50
+    Evaluation Scores -> Average: 464577.80, Std Dev: 19137.21, Worst (min): 433158.00, Best (max): 481574.00
+    Runtimes (s)      -> Average: 38.554, Std Dev: 0.356
+
+Parameters: Iterations: 10000, Tabu List Size: 5, Number of Neighbors: 5
+    Evaluation Scores -> Average: 471075.20, Std Dev: 3958.06, Worst (min): 465879.00, Best (max): 475496.00
+    Runtimes (s)      -> Average: 7.834, Std Dev: 0.065
+
+Parameters: Iterations: 10000, Tabu List Size: 5, Number of Neighbors: 10
+    Evaluation Scores -> Average: 456116.80, Std Dev: 14030.64, Worst (min): 439356.00, Best (max): 468448.00
+    Runtimes (s)      -> Average: 15.399, Std Dev: 0.142
+
+Parameters: Iterations: 10000, Tabu List Size: 5, Number of Neighbors: 15
+    Evaluation Scores -> Average: 463854.40, Std Dev: 5092.39, Worst (min): 455306.00, Best (max): 468124.00
+    Runtimes (s)      -> Average: 23.012, Std Dev: 0.155
+
+Parameters: Iterations: 10000, Tabu List Size: 10, Number of Neighbors: 5
+    Evaluation Scores -> Average: 464256.00, Std Dev: 16293.18, Worst (min): 437720.00, Best (max): 482227.00
+    Runtimes (s)      -> Average: 7.809, Std Dev: 0.085
+
+Parameters: Iterations: 10000, Tabu List Size: 10, Number of Neighbors: 10
+    Evaluation Scores -> Average: 466095.20, Std Dev: 10446.50, Worst (min): 451468.00, Best (max): 476515.00
+    Runtimes (s)      -> Average: 15.444, Std Dev: 0.228
+
+Parameters: Iterations: 10000, Tabu List Size: 10, Number of Neighbors: 15
+    Evaluation Scores -> Average: 464839.40, Std Dev: 7719.94, Worst (min): 451665.00, Best (max): 471471.00
+    Runtimes (s)      -> Average: 23.019, Std Dev: 0.235
+
+Parameters: Iterations: 10000, Tabu List Size: 15, Number of Neighbors: 5
+    Evaluation Scores -> Average: 458876.40, Std Dev: 5676.99, Worst (min): 450783.00, Best (max): 465244.00
+    Runtimes (s)      -> Average: 7.983, Std Dev: 0.132
+
+Parameters: Iterations: 10000, Tabu List Size: 15, Number of Neighbors: 10
+    Evaluation Scores -> Average: 466469.40, Std Dev: 5618.67, Worst (min): 459365.00, Best (max): 473620.00
+    Runtimes (s)      -> Average: 15.355, Std Dev: 0.173
+
+Parameters: Iterations: 10000, Tabu List Size: 15, Number of Neighbors: 15
+    Evaluation Scores -> Average: 474397.60, Std Dev: 6285.21, Worst (min): 468429.00, Best (max): 482106.00
+    Runtimes (s)      -> Average: 22.876, Std Dev: 0.111
+
+Parameters: Iterations: 25000, Tabu List Size: 15, Number of Neighbors: 10
+    Evaluation Scores -> Average: 472475.60, Std Dev: 9117.70, Worst (min): 459401.00, Best (max): 482291.00
+    Runtimes (s)      -> Average: 38.849, Std Dev: 0.394
+
+Parameters: Iterations: 25000, Tabu List Size: 15, Number of Neighbors: 25
+    Evaluation Scores -> Average: 475026.40, Std Dev: 9671.39, Worst (min): 459565.00, Best (max): 484833.00
+    Runtimes (s)      -> Average: 95.406, Std Dev: 0.538
+
+Parameters: Iterations: 25000, Tabu List Size: 15, Number of Neighbors: 50
+    Evaluation Scores -> Average: 467606.40, Std Dev: 13440.74, Worst (min): 446534.00, Best (max): 481552.00
+    Runtimes (s)      -> Average: 191.022, Std Dev: 1.081
+
+Parameters: Iterations: 25000, Tabu List Size: 30, Number of Neighbors: 10
+    Evaluation Scores -> Average: 461667.60, Std Dev: 6344.13, Worst (min): 454037.00, Best (max): 469155.00
+    Runtimes (s)      -> Average: 38.998, Std Dev: 0.190
+
+Parameters: Iterations: 25000, Tabu List Size: 30, Number of Neighbors: 25
+    Evaluation Scores -> Average: 469470.00, Std Dev: 16824.64, Worst (min): 445102.00, Best (max): 491274.00
+    Runtimes (s)      -> Average: 95.858, Std Dev: 0.527
+
+Parameters: Iterations: 25000, Tabu List Size: 30, Number of Neighbors: 50
+    Evaluation Scores -> Average: 476169.40, Std Dev: 4386.12, Worst (min): 470249.00, Best (max): 482615.00
+    Runtimes (s)      -> Average: 192.228, Std Dev: 1.202
+
+Parameters: Iterations: 25000, Tabu List Size: 50, Number of Neighbors: 10
+    Evaluation Scores -> Average: 466273.60, Std Dev: 6340.63, Worst (min): 459224.00, Best (max): 472281.00
+    Runtimes (s)      -> Average: 39.319, Std Dev: 0.372
+
+Parameters: Iterations: 25000, Tabu List Size: 50, Number of Neighbors: 25
+    Evaluation Scores -> Average: 473628.60, Std Dev: 9376.03, Worst (min): 460717.00, Best (max): 485449.00
+    Runtimes (s)      -> Average: 96.852, Std Dev: 0.593
+
+Parameters: Iterations: 25000, Tabu List Size: 50, Number of Neighbors: 50
+    Evaluation Scores -> Average: 480119.80, Std Dev: 10324.42, Worst (min): 470808.00, Best (max): 497646.00
+    Runtimes (s)      -> Average: 192.350, Std Dev: 0.721
+
+Parameters: Iterations: 50000, Tabu List Size: 15, Number of Neighbors: 10
+    Evaluation Scores -> Average: 469459.80, Std Dev: 19242.01, Worst (min): 443891.00, Best (max): 490426.00
+    Runtimes (s)      -> Average: 77.699, Std Dev: 0.789
+
+Parameters: Iterations: 50000, Tabu List Size: 15, Number of Neighbors: 25
+    Evaluation Scores -> Average: 469761.20, Std Dev: 8416.21, Worst (min): 460037.00, Best (max): 482051.00
+    Runtimes (s)      -> Average: 192.175, Std Dev: 0.583
+
+Parameters: Iterations: 50000, Tabu List Size: 15, Number of Neighbors: 50
+    Evaluation Scores -> Average: 475122.60, Std Dev: 12319.94, Worst (min): 462320.00, Best (max): 491745.00
+    Runtimes (s)      -> Average: 381.930, Std Dev: 3.268
+
+Parameters: Iterations: 50000, Tabu List Size: 30, Number of Neighbors: 10
+    Evaluation Scores -> Average: 472641.60, Std Dev: 11880.43, Worst (min): 455590.00, Best (max): 482799.00
+    Runtimes (s)      -> Average: 77.911, Std Dev: 0.394
+
+Parameters: Iterations: 50000, Tabu List Size: 30, Number of Neighbors: 25
+    Evaluation Scores -> Average: 476018.00, Std Dev: 12206.60, Worst (min): 465454.00, Best (max): 491505.00
+    Runtimes (s)      -> Average: 193.088, Std Dev: 0.558
+
+Parameters: Iterations: 50000, Tabu List Size: 30, Number of Neighbors: 50
+    Evaluation Scores -> Average: 470991.60, Std Dev: 3068.21, Worst (min): 465724.00, Best (max): 473035.00
+    Runtimes (s)      -> Average: 384.574, Std Dev: 1.527
+
+Parameters: Iterations: 50000, Tabu List Size: 50, Number of Neighbors: 10
+    Evaluation Scores -> Average: 478954.00, Std Dev: 3780.92, Worst (min): 475740.00, Best (max): 484188.00
+    Runtimes (s)      -> Average: 78.671, Std Dev: 0.563
+
+Parameters: Iterations: 50000, Tabu List Size: 50, Number of Neighbors: 25
+    Evaluation Scores -> Average: 470218.00, Std Dev: 13851.86, Worst (min): 459481.00, Best (max): 491198.00
+    Runtimes (s)      -> Average: 193.452, Std Dev: 1.390
+
+Parameters: Iterations: 50000, Tabu List Size: 50, Number of Neighbors: 50
+    Evaluation Scores -> Average: 466741.40, Std Dev: 9578.74, Worst (min): 454709.00, Best (max): 477001.00
+    Runtimes (s)      -> Average: 386.464, Std Dev: 2.447
+
+Overall Results Across All Runs
+-------------------------------
+Total Runs: 360
+Overall Evaluation Score -> Average: 436115.98, Std Dev: 61237.82, Worst (min): 181891.00, Best (max): 497646.00
+Overall Runtime (s)      -> Average: 46.994, Std Dev: 88.757
