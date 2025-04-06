@@ -3,6 +3,8 @@ import random
 
 from copy import deepcopy
 
+# Utility Functions
+
 def evaluateSolution(dataTable, solution):
     """
     Evaluates the solution by calculating the total saved latency for all requests.
@@ -186,52 +188,128 @@ def generatePerturbation(dataTable, solution, perturbation_strength=2):
 
 # Genetic Algorithm Utility Functions
 
-#Make k adaptive so higher pressure in later generations and lower in earlier generations
 def adaptive_k(gen_number, max_gens, pop_size):
+    """
+    Calculates an adaptive k value for the tournament selection process in a genetic algorithm.
+
+    Args:
+        gen_number: The current generation number.
+        max_gens: The maximum number of generations.
+        pop_size: The size of the population.
+
+    Returns:
+        An integer representing the adaptive k value.
+    """
+
     start_k = 2
     end_k = int(pop_size * 0.15)
     return int(start_k + (end_k - start_k) * (gen_number / max_gens))
 
-#Tournament Selection
-def select_parents(population, fitness_scores,k=3):
+def select_parents(population, fitness_scores, k=3):
+    """
+    Selects parents from the population using tournament selection.
+
+    Args:
+        population: The population from which to select parents.
+        fitness_scores: The fitness scores of the population.
+        k: The number of individuals to select for the tournament.
+
+    Returns:
+        A list of selected parents.
+    """
+
     selected = []
     for _ in range(len(population)):
+        # Randomly select k individuals from the population
         tournament = random.sample(list(zip(population, fitness_scores)), k)
+        # Select the individual with the highest fitness score
         winner = max(tournament, key=lambda x: x[1])[0]
+        # Add the winner to the selected list
         selected.append(winner)
     return selected
 
 def crossover(parents):
+    """
+    Performs crossover between pairs of parents to create offspring.
+
+    Args:
+        parents: A list of parent solutions to perform crossover on.
+
+    Returns:
+        A list of offspring solutions.
+    """
+
     offspring = []
     for i in range(0, len(parents), 2):
+        # Ensure there is a pair of parents to crossover
         if i + 1 < len(parents):
+            # Fetch the two parents
             parent1, parent2 = parents[i], parents[i + 1]
+            # Select a random split point for crossover
             split = random.randint(0, len(parent1))
+            # Create two children by combining parts of the parents
             child1 = {**parent1, **{k: parent2[k] for k in list(parent2.keys())[split:]}}
             child2 = {**parent2, **{k: parent1[k] for k in list(parent1.keys())[split:]}}
+            # Add the children to the offspring list
             offspring.extend([child1, child2])
     return offspring
 
-def mutate(population, mutation_rate, graph, fitness_scores):
+def mutate(dataTable, population, mutation_rate, fitness_scores):
+    """
+    Applies mutation to the population based on the fitness scores and mutation rate.
+
+    Args:
+        dataTable: The graph structure containing video and cache information.
+        population: The population to mutate.
+        mutation_rate: The rate at which mutations occur.
+        fitness_scores: The fitness scores of the population.
+
+    Returns:
+        None
+    """
+
+    # Calculate the maximum fitness score to adapt the mutation rate
     max_fitness = max(fitness_scores) if fitness_scores else 1
 
     for i, solution in enumerate(population):
+        # Calculate the adaptive mutation rate based on fitness
         adaptive_rate = mutation_rate * (1 - fitness_scores[i] / max_fitness)
+
+        # If the random number is less than the adaptive mutation rate, apply mutation
         if random.random() < adaptive_rate:
+            # Randomly select a cache ID to mutate
             cache_id = random.choice(list(solution.keys()))
 
-            if random.random() < 0.5 and graph.videos:
+            # 50% chance to add a video
+            if random.random() < 0.5 and dataTable.videos:
+                # Fetch all available videos that are not already in the cache
                 available_videos = [
-                    v.id for v in graph.videos if v.id not in solution[cache_id]
+                    v.id for v in dataTable.videos
+                    if v.id not in solution[cache_id]
                 ]
+
+                # If there are available videos, randomly add one to the cache
                 if available_videos:
                     video_id = random.choice(available_videos)
                     solution[cache_id].append(video_id)
 
+            # 50% chance to remove a video
             elif solution[cache_id]:
                 solution[cache_id].pop(random.randint(0, len(solution[cache_id]) - 1))
 
 def elitism(population, fitness_scores, elitism_count):
+    """
+    Selects the top individuals from the population based on their fitness scores.
+
+    Args:
+        population: The population from which to select elites.
+        fitness_scores: The fitness scores of the population.
+        elitism_count: The number of elites to select.
+
+    Returns:
+        A list of elite individuals.
+    """
+
     elite_indices = sorted(range(len(fitness_scores)), key=lambda i: fitness_scores[i], reverse=True)[:elitism_count]
     elites = [population[i] for i in elite_indices]
     return elites
