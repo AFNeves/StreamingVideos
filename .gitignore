@@ -6,3 +6,8 @@
 # Python Files
 
 *.pyc
+
+# Output Files
+
+output/
+run_[0-9]*/

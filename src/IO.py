@@ -1,6 +1,9 @@
 import os
 
-from .classes import *
+try:
+    from classes import *
+except ModuleNotFoundError:
+    from .classes import *
 
 def write_output(filename, solution):
     """
