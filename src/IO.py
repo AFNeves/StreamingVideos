@@ -1,6 +1,6 @@
 import os
 
-from classes import *
+from .classes import *
 
 def write_output(filename, solution):
     """
