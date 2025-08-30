@@ -56,3 +56,15 @@ This project implements and evaluates several metaheuristic algorithms for optim
     ```
 3.  **View Test Results:**
     * Algorithm output data is written to text files in the `test/results/run_{datasetNumber}` directory.
+
+## License
+
+This project is distributed under the [MIT License](LICENSE).
+
+---
+
+This assignment was developed by:
+
+- Afonso Machado Neves, [up202108884](mailto:up202108884@up.pt)
+- João Afonso Oliveira Teixeira Santos, [up202108805](mailto:up202108805@up.pt)
+- Jose Pedro Trocado Ferreira, [up202108836](mailto:up202108836@up.pt)
